@@ -1050,8 +1050,8 @@ declare global {
             };
 
             'microsoft/mai-image-2.5/edit': {
-                input: falEndpoints.MicrosoftMaiImage25EditInput;
-                output: falEndpoints.MicrosoftMaiImage25EditOutput;
+                input: { [x in string]: any };
+                output: { [x in string]: any };
             };
 
             'microsoft/mai-image-2.5-pro/edit': {
@@ -1065,8 +1065,8 @@ declare global {
             };
 
             'microsoft/mai-image-2.5': {
-                input: falEndpoints.MicrosoftMaiImage25Input;
-                output: falEndpoints.MicrosoftMaiImage25Output;
+                input: { [x in string]: any };
+                output: { [x in string]: any };
             };
 
             'meta/muse-image/text-to-image': {
@@ -1462,6 +1462,16 @@ declare global {
             'hyper3d/lowpoly/image-to-3d': {
                 input: falEndpoints.Hyper3dLowpolyImageTo3dInput;
                 output: falEndpoints.Hyper3dLowpolyImageTo3dOutput;
+            };
+
+            'hunyuan-3d/v3.6/text-to-3d': {
+                input: falEndpoints.Hunyuan3dV36TextTo3dInput;
+                output: falEndpoints.Hunyuan3dV36TextTo3dOutput;
+            };
+
+            'hunyuan-3d/v3.6/image-to-3d': {
+                input: falEndpoints.Hunyuan3dV36ImageTo3dInput;
+                output: falEndpoints.Hunyuan3dV36ImageTo3dOutput;
             };
 
             'hitem3d/hi3d/v3.0/multi-view-to-3d': {
@@ -1960,8 +1970,8 @@ declare global {
             };
 
             'fal-ai/vidu/q1/start-end-to-video': {
-                input: falEndpoints.ViduQ1StartEndToVideoInput;
-                output: falEndpoints.ViduQ1StartEndToVideoOutput;
+                input: { [x in string]: any };
+                output: { [x in string]: any };
             };
 
             'fal-ai/vidu/q1/reference-to-video': {
@@ -5889,11 +5899,6 @@ declare global {
                 output: falEndpoints.Deepfilternet3Output;
             };
 
-            'fal-ai/decart/lucy-5b/image-to-video': {
-                input: { [x in string]: any };
-                output: { [x in string]: any };
-            };
-
             'fal-ai/ddcolor': {
                 input: falEndpoints.DdcolorInput;
                 output: falEndpoints.DdcolorOutput;
@@ -6152,26 +6157,6 @@ declare global {
             'elevenlabs/music/v2': {
                 input: falEndpoints.ElevenlabsMusicV2Input;
                 output: falEndpoints.ElevenlabsMusicV2Output;
-            };
-
-            'decart/lucy2-vton/realtime': {
-                input: { [x in string]: any };
-                output: { [x in string]: any };
-            };
-
-            'decart/lucy-restyle': {
-                input: falEndpoints.DecartLucyRestyleInput;
-                output: falEndpoints.DecartLucyRestyleOutput;
-            };
-
-            'decart/lucy-2-6/realtime': {
-                input: { [x in string]: any };
-                output: { [x in string]: any };
-            };
-
-            'decart/lucy-2-5/realtime': {
-                input: { [x in string]: any };
-                output: { [x in string]: any };
             };
 
             'clarityai/crystal-video-upscaler': {

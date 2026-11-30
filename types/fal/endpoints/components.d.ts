@@ -362,6 +362,20 @@ export interface VocabularyEntry {
     word: string;
 }
 
+export interface ViewImage {
+    /**
+     * Image Url
+     * @description Image of the object from this view. JPG or PNG, 128-5000 px per side.
+     */
+    image_url: string;
+    /**
+     * View
+     * @description Camera view of the image.
+     * @enum {string}
+     */
+    view: 'back' | 'left' | 'right' | 'top' | 'bottom' | 'left_front' | 'right_front';
+}
+
 export interface VideoFormat {
     /**
      * Bitrate
