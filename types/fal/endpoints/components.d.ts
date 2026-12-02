@@ -3283,6 +3283,33 @@ export interface SeedDream50ProLayer {
     z_index: number;
 }
 
+export interface SeedAudioStem {
+    audio: AudioFile;
+    /**
+     * Description
+     * @description Description of the track's content.
+     */
+    description: string;
+    /**
+     * Type
+     * @description Track type, e.g. speaker, sfx or bgm.
+     */
+    type: string;
+}
+
+export interface SeedAudio15Glossary {
+    /**
+     * Source
+     * @description Term in the source language.
+     */
+    source: string;
+    /**
+     * Target
+     * @description Translation to use for the term.
+     */
+    target: string;
+}
+
 export interface Seed2MiniMessage {
     /**
      * Content
@@ -5969,24 +5996,24 @@ export interface GrokToolsConfiguration {
     /**
      * @description xAI-managed web search; off unless enabled is set true.
      * @default {
-     *       "enabled": false,
+     *       "allowed_domains": null,
      *       "enable_image_understanding": null,
-     *       "excluded_domains": null,
      *       "location": null,
-     *       "allowed_domains": null
+     *       "enabled": false,
+     *       "excluded_domains": null
      *     }
      */
     web_search?: GrokWebSearchTool;
     /**
      * @description xAI-managed X search; off unless enabled is set true.
      * @default {
-     *       "enabled": false,
-     *       "enable_image_understanding": null,
-     *       "enable_video_understanding": null,
+     *       "allowed_x_handles": null,
      *       "to_date": null,
      *       "excluded_x_handles": null,
      *       "from_date": null,
-     *       "allowed_x_handles": null
+     *       "enable_image_understanding": null,
+     *       "enable_video_understanding": null,
+     *       "enabled": false
      *     }
      */
     x_search?: GrokXSearchTool;

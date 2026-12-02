@@ -149,6 +149,11 @@ declare global {
                 output: falEndpoints.VeedSubtitlesOutput;
             };
 
+            'veed/reframe': {
+                input: falEndpoints.VeedReframeInput;
+                output: falEndpoints.VeedReframeOutput;
+            };
+
             'veed/lipsync/v2': {
                 input: falEndpoints.VeedLipsyncV2Input;
                 output: falEndpoints.VeedLipsyncV2Output;
@@ -1970,8 +1975,8 @@ declare global {
             };
 
             'fal-ai/vidu/q1/start-end-to-video': {
-                input: { [x in string]: any };
-                output: { [x in string]: any };
+                input: falEndpoints.ViduQ1StartEndToVideoInput;
+                output: falEndpoints.ViduQ1StartEndToVideoOutput;
             };
 
             'fal-ai/vidu/q1/reference-to-video': {
@@ -4994,26 +4999,6 @@ declare global {
                 output: falEndpoints.HeygenAvatar3DigitalTwinOutput;
             };
 
-            'fal-ai/gpt-image-1.5/edit': {
-                input: falEndpoints.GptImage15EditInput;
-                output: falEndpoints.GptImage15EditOutput;
-            };
-
-            'fal-ai/gpt-image-1.5': {
-                input: falEndpoints.GptImage15Input;
-                output: falEndpoints.GptImage15Output;
-            };
-
-            'fal-ai/gpt-image-1-mini/edit': {
-                input: falEndpoints.GptImage1MiniEditInput;
-                output: falEndpoints.GptImage1MiniEditOutput;
-            };
-
-            'fal-ai/gpt-image-1-mini': {
-                input: falEndpoints.GptImage1MiniInput;
-                output: falEndpoints.GptImage1MiniOutput;
-            };
-
             'fal-ai/gemini-tts': {
                 input: falEndpoints.GeminiTtsInput;
                 output: falEndpoints.GeminiTtsOutput;
@@ -5964,26 +5949,6 @@ declare global {
                 output: falEndpoints.BytedanceSeedreamV45EditOutput;
             };
 
-            'fal-ai/bytedance/seedance/v1/pro/text-to-video': {
-                input: falEndpoints.BytedanceSeedanceV1ProTextToVideoInput;
-                output: falEndpoints.BytedanceSeedanceV1ProTextToVideoOutput;
-            };
-
-            'fal-ai/bytedance/seedance/v1/pro/image-to-video': {
-                input: falEndpoints.BytedanceSeedanceV1ProImageToVideoInput;
-                output: falEndpoints.BytedanceSeedanceV1ProImageToVideoOutput;
-            };
-
-            'fal-ai/bytedance/seedance/v1/pro/fast/text-to-video': {
-                input: falEndpoints.BytedanceSeedanceV1ProFastTextToVideoInput;
-                output: falEndpoints.BytedanceSeedanceV1ProFastTextToVideoOutput;
-            };
-
-            'fal-ai/bytedance/seedance/v1/pro/fast/image-to-video': {
-                input: falEndpoints.BytedanceSeedanceV1ProFastImageToVideoInput;
-                output: falEndpoints.BytedanceSeedanceV1ProFastImageToVideoOutput;
-            };
-
             'fal-ai/bytedance/seed/v2/mini': {
                 input: falEndpoints.BytedanceSeedV2MiniInput;
                 output: falEndpoints.BytedanceSeedV2MiniOutput;
@@ -6343,6 +6308,26 @@ declare global {
                 output: falEndpoints.BytedanceSeedTtsV3Output;
             };
 
+            'bytedance/seed-audio-1.5/video-translation': {
+                input: falEndpoints.BytedanceSeedAudio15VideoTranslationInput;
+                output: falEndpoints.BytedanceSeedAudio15VideoTranslationOutput;
+            };
+
+            'bytedance/seed-audio-1.5/video-dubbing': {
+                input: falEndpoints.BytedanceSeedAudio15VideoDubbingInput;
+                output: falEndpoints.BytedanceSeedAudio15VideoDubbingOutput;
+            };
+
+            'bytedance/seed-audio-1.5/text-to-audio': {
+                input: falEndpoints.BytedanceSeedAudio15TextToAudioInput;
+                output: falEndpoints.BytedanceSeedAudio15TextToAudioOutput;
+            };
+
+            'bytedance/seed-audio-1.5/stem-separation': {
+                input: falEndpoints.BytedanceSeedAudio15StemSeparationInput;
+                output: falEndpoints.BytedanceSeedAudio15StemSeparationOutput;
+            };
+
             'bytedance/seed-audio-1.0': {
                 input: falEndpoints.BytedanceSeedAudio10Input;
                 output: falEndpoints.BytedanceSeedAudio10Output;
@@ -6391,6 +6376,11 @@ declare global {
             'bria/video/background-removal': {
                 input: falEndpoints.BriaVideoBackgroundRemovalInput;
                 output: falEndpoints.BriaVideoBackgroundRemovalOutput;
+            };
+
+            'bria/upscale/image/exact': {
+                input: falEndpoints.BriaUpscaleImageExactInput;
+                output: falEndpoints.BriaUpscaleImageExactOutput;
             };
 
             'bria/upscale/creative': {
