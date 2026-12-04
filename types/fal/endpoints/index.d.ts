@@ -1229,6 +1229,11 @@ declare global {
                 output: falEndpoints.LightricksLtx25HdrOutput;
             };
 
+            'lightricks/ltx-2.5/compositing': {
+                input: falEndpoints.LightricksLtx25CompositingInput;
+                output: falEndpoints.LightricksLtx25CompositingOutput;
+            };
+
             'lightricks/ltx-2.5/audio-to-video/pro': {
                 input: falEndpoints.LightricksLtx25AudioToVideoProInput;
                 output: falEndpoints.LightricksLtx25AudioToVideoProOutput;
@@ -5894,11 +5899,6 @@ declare global {
                 output: falEndpoints.CreativeUpscalerOutput;
             };
 
-            'fal-ai/creatify/aurora': {
-                input: falEndpoints.CreatifyAuroraInput;
-                output: falEndpoints.CreatifyAuroraOutput;
-            };
-
             'fal-ai/cohere-transcribe': {
                 input: falEndpoints.CohereTranscribeInput;
                 output: falEndpoints.CohereTranscribeOutput;
@@ -6686,6 +6686,26 @@ declare global {
             'blackforestlabs/flux-3/draft-enhance': {
                 input: falEndpoints.BlackforestlabsFlux3DraftEnhanceInput;
                 output: falEndpoints.BlackforestlabsFlux3DraftEnhanceOutput;
+            };
+
+            'blackforestlabs/flux-3.1/text-to-image': {
+                input: falEndpoints.BlackforestlabsFlux31TextToImageInput;
+                output: falEndpoints.BlackforestlabsFlux31TextToImageOutput;
+            };
+
+            'blackforestlabs/flux-3.1/fast/text-to-image': {
+                input: falEndpoints.BlackforestlabsFlux31FastTextToImageInput;
+                output: falEndpoints.BlackforestlabsFlux31FastTextToImageOutput;
+            };
+
+            'blackforestlabs/flux-3.1/fast/edit-image': {
+                input: falEndpoints.BlackforestlabsFlux31FastEditImageInput;
+                output: falEndpoints.BlackforestlabsFlux31FastEditImageOutput;
+            };
+
+            'blackforestlabs/flux-3.1/edit-image': {
+                input: falEndpoints.BlackforestlabsFlux31EditImageInput;
+                output: falEndpoints.BlackforestlabsFlux31EditImageOutput;
             };
 
             'blackforestlabs/flux-3-max/text-to-video': {

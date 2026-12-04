@@ -3924,7 +3924,7 @@ export interface PromptObject_1 {
      * Bounding Boxes
      * @description Bounding boxes defining the location of the object in the image.
      */
-    bounding_boxes?: BoundingBox_1[];
+    bounding_boxes?: BoundingBox[];
     /**
      * Clothing
      * @description The clothing of the object in the image.
@@ -4392,7 +4392,7 @@ export interface OCRBoundingBox {
      * Quad Boxes
      * @description List of quadrilateral boxes
      */
-    quad_boxes: BoundingBox[];
+    quad_boxes: BoundingBox_1[];
 }
 
 export interface ObjectRLE {
@@ -5996,10 +5996,10 @@ export interface GrokToolsConfiguration {
     /**
      * @description xAI-managed web search; off unless enabled is set true.
      * @default {
-     *       "allowed_domains": null,
-     *       "enable_image_understanding": null,
      *       "location": null,
+     *       "enable_image_understanding": null,
      *       "enabled": false,
+     *       "allowed_domains": null,
      *       "excluded_domains": null
      *     }
      */
@@ -6007,13 +6007,13 @@ export interface GrokToolsConfiguration {
     /**
      * @description xAI-managed X search; off unless enabled is set true.
      * @default {
-     *       "allowed_x_handles": null,
      *       "to_date": null,
-     *       "excluded_x_handles": null,
-     *       "from_date": null,
      *       "enable_image_understanding": null,
+     *       "allowed_x_handles": null,
+     *       "from_date": null,
+     *       "enabled": false,
      *       "enable_video_understanding": null,
-     *       "enabled": false
+     *       "excluded_x_handles": null
      *     }
      */
     x_search?: GrokXSearchTool;
@@ -8732,7 +8732,7 @@ export interface BoundingBoxes {
      * Bboxes
      * @description List of bounding boxes
      */
-    bboxes: BoundingBox_1[];
+    bboxes: BoundingBox[];
 }
 
 export interface BoundingBox_2 {
@@ -8741,22 +8741,6 @@ export interface BoundingBox_2 {
 }
 
 export interface BoundingBox_1 {
-    box: Box;
-    /**
-     * Description
-     * @description What to draw in this box: the object and its look.
-     * @example a red fox with thick orange fur and a white-tipped tail
-     */
-    description: string;
-    /**
-     * Label
-     * @description Short name for the object in this box, e.g. `fox`. Write `<fox>` in the prompt to tie the box to those words; a box the prompt doesn't name is added to the scene. Defaults to `obj_<n>`.
-     * @example fox
-     */
-    label?: string;
-}
-
-export interface BoundingBox {
     /**
      * H
      * @description Height of the bounding box
@@ -8782,6 +8766,22 @@ export interface BoundingBox {
      * @description Y-coordinate of the top-left corner
      */
     y: number;
+}
+
+export interface BoundingBox {
+    box: Box;
+    /**
+     * Description
+     * @description What to draw in this box: the object and its look.
+     * @example a red fox with thick orange fur and a white-tipped tail
+     */
+    description: string;
+    /**
+     * Label
+     * @description Short name for the object in this box, e.g. `fox`. Write `<fox>` in the prompt to tie the box to those words; a box the prompt doesn't name is added to the scene. Defaults to `obj_<n>`.
+     * @example fox
+     */
+    label?: string;
 }
 
 export interface BBoxPromptBase {
