@@ -4816,6 +4816,19 @@ export interface LyricsLine {
     words?: LyricsWord[];
 }
 
+export interface LTX25ShotEditKeyframe {
+    /**
+     * Image Url
+     * @description URL of an edited still of the source video. Its aspect ratio must be within 1% of the source video's, and it must be at most 15 MB once converted to PNG.
+     */
+    image_url: string;
+    /**
+     * Time
+     * @description Seconds from the start of the source video. Rounded to the nearest source frame.
+     */
+    time: number;
+}
+
 export interface LTX25ReframeRectangle {
     height?: number;
     width?: number;

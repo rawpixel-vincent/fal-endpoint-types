@@ -264,6 +264,21 @@ declare global {
                 output: falEndpoints.Tripo3dP1ImageTo3dOutput;
             };
 
+            'tripo3d/h3.5/text-to-3d': {
+                input: falEndpoints.Tripo3dH35TextTo3dInput;
+                output: falEndpoints.Tripo3dH35TextTo3dOutput;
+            };
+
+            'tripo3d/h3.5/multiview-to-3d': {
+                input: falEndpoints.Tripo3dH35MultiviewTo3dInput;
+                output: falEndpoints.Tripo3dH35MultiviewTo3dOutput;
+            };
+
+            'tripo3d/h3.5/image-to-3d': {
+                input: falEndpoints.Tripo3dH35ImageTo3dInput;
+                output: falEndpoints.Tripo3dH35ImageTo3dOutput;
+            };
+
             'tripo3d/h3.1/text-to-3d': {
                 input: falEndpoints.Tripo3dH31TextTo3dInput;
                 output: falEndpoints.Tripo3dH31TextTo3dOutput;
@@ -1209,6 +1224,11 @@ declare global {
                 output: falEndpoints.LightricksLtx25TextToVideoFastOutput;
             };
 
+            'lightricks/ltx-2.5/shot-edit': {
+                input: falEndpoints.LightricksLtx25ShotEditInput;
+                output: falEndpoints.LightricksLtx25ShotEditOutput;
+            };
+
             'lightricks/ltx-2.5/reframe': {
                 input: falEndpoints.LightricksLtx25ReframeInput;
                 output: falEndpoints.LightricksLtx25ReframeOutput;
@@ -1372,6 +1392,16 @@ declare global {
             'kling/v4/flash/image-to-video': {
                 input: falEndpoints.KlingV4FlashImageToVideoInput;
                 output: falEndpoints.KlingV4FlashImageToVideoOutput;
+            };
+
+            'kandinsky/video-sr/v2': {
+                input: falEndpoints.KandinskyVideoSrV2Input;
+                output: falEndpoints.KandinskyVideoSrV2Output;
+            };
+
+            'kandinsky/image-sr/v2': {
+                input: falEndpoints.KandinskyImageSrV2Input;
+                output: falEndpoints.KandinskyImageSrV2Output;
             };
 
             'ideogram/vector/text-to-vector': {
@@ -2482,6 +2512,11 @@ declare global {
             'fal-ai/rife/video': {
                 input: falEndpoints.RifeVideoInput;
                 output: falEndpoints.RifeVideoOutput;
+            };
+
+            'fal-ai/rife/exr': {
+                input: falEndpoints.RifeExrInput;
+                output: falEndpoints.RifeExrOutput;
             };
 
             'fal-ai/rife': {
@@ -6721,6 +6756,11 @@ declare global {
             'blackforestlabs/flux-3-max/image-to-video': {
                 input: falEndpoints.BlackforestlabsFlux3MaxImageToVideoInput;
                 output: falEndpoints.BlackforestlabsFlux3MaxImageToVideoOutput;
+            };
+
+            'baidu/unlimited-svg': {
+                input: falEndpoints.BaiduUnlimitedSvgInput;
+                output: falEndpoints.BaiduUnlimitedSvgOutput;
             };
 
             'async/tts-pro/v1.0': {
