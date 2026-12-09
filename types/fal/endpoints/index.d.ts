@@ -1104,6 +1104,21 @@ declare global {
                 output: falEndpoints.MeshyV7RetextureOutput;
             };
 
+            'meshy/v7.5/text-to-3d': {
+                input: falEndpoints.MeshyV75TextTo3dInput;
+                output: falEndpoints.MeshyV75TextTo3dOutput;
+            };
+
+            'meshy/v7.5/multi-image-to-3d': {
+                input: falEndpoints.MeshyV75MultiImageTo3dInput;
+                output: falEndpoints.MeshyV75MultiImageTo3dOutput;
+            };
+
+            'meshy/v7.5/image-to-3d': {
+                input: falEndpoints.MeshyV75ImageTo3dInput;
+                output: falEndpoints.MeshyV75ImageTo3dOutput;
+            };
+
             'meshy/v7.1/text-to-3d': {
                 input: falEndpoints.MeshyV71TextTo3dInput;
                 output: falEndpoints.MeshyV71TextTo3dOutput;
@@ -1622,6 +1637,46 @@ declare global {
             'google/nano-banana-lite': {
                 input: falEndpoints.GoogleNanoBananaLiteInput;
                 output: falEndpoints.GoogleNanoBananaLiteOutput;
+            };
+
+            'google/nano-banana-3/video-to-image': {
+                input: falEndpoints.GoogleNanoBanana3VideoToImageInput;
+                output: falEndpoints.GoogleNanoBanana3VideoToImageOutput;
+            };
+
+            'google/nano-banana-3/upsample': {
+                input: falEndpoints.GoogleNanoBanana3UpsampleInput;
+                output: falEndpoints.GoogleNanoBanana3UpsampleOutput;
+            };
+
+            'google/nano-banana-3/svg-layering': {
+                input: falEndpoints.GoogleNanoBanana3SvgLayeringInput;
+                output: falEndpoints.GoogleNanoBanana3SvgLayeringOutput;
+            };
+
+            'google/nano-banana-3/segment': {
+                input: falEndpoints.GoogleNanoBanana3SegmentInput;
+                output: falEndpoints.GoogleNanoBanana3SegmentOutput;
+            };
+
+            'google/nano-banana-3/layer-decomposition': {
+                input: falEndpoints.GoogleNanoBanana3LayerDecompositionInput;
+                output: falEndpoints.GoogleNanoBanana3LayerDecompositionOutput;
+            };
+
+            'google/nano-banana-3/edit': {
+                input: falEndpoints.GoogleNanoBanana3EditInput;
+                output: falEndpoints.GoogleNanoBanana3EditOutput;
+            };
+
+            'google/nano-banana-3/dense-perception': {
+                input: falEndpoints.GoogleNanoBanana3DensePerceptionInput;
+                output: falEndpoints.GoogleNanoBanana3DensePerceptionOutput;
+            };
+
+            'google/nano-banana-3': {
+                input: falEndpoints.GoogleNanoBanana3Input;
+                output: falEndpoints.GoogleNanoBanana3Output;
             };
 
             'google/nano-banana-2.1/edit': {
@@ -2609,6 +2664,11 @@ declare global {
                 output: falEndpoints.Recraft20bOutput;
             };
 
+            'fal-ai/recast-pro': {
+                input: falEndpoints.RecastProInput;
+                output: falEndpoints.RecastProOutput;
+            };
+
             'fal-ai/qwen-image/image-to-image': {
                 input: falEndpoints.QwenImageImageToImageInput;
                 output: falEndpoints.QwenImageImageToImageOutput;
@@ -3457,16 +3517,6 @@ declare global {
             'fal-ai/meshy/v6/image-to-3d': {
                 input: falEndpoints.MeshyV6ImageTo3dInput;
                 output: falEndpoints.MeshyV6ImageTo3dOutput;
-            };
-
-            'fal-ai/meshy/v6-preview/text-to-3d': {
-                input: falEndpoints.MeshyV6PreviewTextTo3dInput;
-                output: falEndpoints.MeshyV6PreviewTextTo3dOutput;
-            };
-
-            'fal-ai/meshy/v6-preview/image-to-3d': {
-                input: falEndpoints.MeshyV6PreviewImageTo3dInput;
-                output: falEndpoints.MeshyV6PreviewImageTo3dOutput;
             };
 
             'fal-ai/meshy/rigging/multi-animation': {
@@ -6808,9 +6858,69 @@ declare global {
                 output: falEndpoints.AlibabaQwenImage3EditOutput;
             };
 
+            'alibaba/qwen-audio-3.1-tts/plus': {
+                input: falEndpoints.AlibabaQwenAudio31TtsPlusInput;
+                output: falEndpoints.AlibabaQwenAudio31TtsPlusOutput;
+            };
+
+            'alibaba/qwen-audio-3.1-tts/flash': {
+                input: falEndpoints.AlibabaQwenAudio31TtsFlashInput;
+                output: falEndpoints.AlibabaQwenAudio31TtsFlashOutput;
+            };
+
             'alibaba/qwen-audio-3-tts': {
                 input: falEndpoints.AlibabaQwenAudio3TtsInput;
                 output: falEndpoints.AlibabaQwenAudio3TtsOutput;
+            };
+
+            'alibaba/happy-wan/text-to-video': {
+                input: falEndpoints.AlibabaHappyWanTextToVideoInput;
+                output: falEndpoints.AlibabaHappyWanTextToVideoOutput;
+            };
+
+            'alibaba/happy-wan/reference-to-video': {
+                input: falEndpoints.AlibabaHappyWanReferenceToVideoInput;
+                output: falEndpoints.AlibabaHappyWanReferenceToVideoOutput;
+            };
+
+            'alibaba/happy-wan/prime/text-to-video': {
+                input: falEndpoints.AlibabaHappyWanPrimeTextToVideoInput;
+                output: falEndpoints.AlibabaHappyWanPrimeTextToVideoOutput;
+            };
+
+            'alibaba/happy-wan/prime/reference-to-video': {
+                input: falEndpoints.AlibabaHappyWanPrimeReferenceToVideoInput;
+                output: falEndpoints.AlibabaHappyWanPrimeReferenceToVideoOutput;
+            };
+
+            'alibaba/happy-wan/prime/image-to-video': {
+                input: falEndpoints.AlibabaHappyWanPrimeImageToVideoInput;
+                output: falEndpoints.AlibabaHappyWanPrimeImageToVideoOutput;
+            };
+
+            'alibaba/happy-wan/prime/extend-video': {
+                input: falEndpoints.AlibabaHappyWanPrimeExtendVideoInput;
+                output: falEndpoints.AlibabaHappyWanPrimeExtendVideoOutput;
+            };
+
+            'alibaba/happy-wan/prime/edit-video': {
+                input: falEndpoints.AlibabaHappyWanPrimeEditVideoInput;
+                output: falEndpoints.AlibabaHappyWanPrimeEditVideoOutput;
+            };
+
+            'alibaba/happy-wan/image-to-video': {
+                input: falEndpoints.AlibabaHappyWanImageToVideoInput;
+                output: falEndpoints.AlibabaHappyWanImageToVideoOutput;
+            };
+
+            'alibaba/happy-wan/extend-video': {
+                input: falEndpoints.AlibabaHappyWanExtendVideoInput;
+                output: falEndpoints.AlibabaHappyWanExtendVideoOutput;
+            };
+
+            'alibaba/happy-wan/edit-video': {
+                input: falEndpoints.AlibabaHappyWanEditVideoInput;
+                output: falEndpoints.AlibabaHappyWanEditVideoOutput;
             };
 
             'alibaba/happy-horse/video-edit': {

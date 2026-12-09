@@ -4630,6 +4630,13 @@ export interface MusicAudioReference {
     strength?: 'low' | 'medium' | 'high' | 'xhigh';
 }
 
+export interface MultiViewThumbnails {
+    back?: File;
+    front?: File;
+    left?: File;
+    right?: File;
+}
+
 export interface Moodboard {
     /**
      * Id
@@ -4642,6 +4649,27 @@ export interface Moodboard {
      * @default 0.23
      */
     strength?: number;
+}
+
+export interface ModelUrlsWith3MF {
+    '3mf'?: File;
+    blend?: File;
+    fbx?: File;
+    glb?: File;
+    obj?: File;
+    stl?: File;
+    usdz?: File;
+}
+
+export interface ModelUrlsV75 {
+    '3mf'?: File;
+    blend?: File;
+    fbx?: File;
+    glb?: File;
+    obj?: File;
+    pre_remeshed_glb?: File;
+    stl?: File;
+    usdz?: File;
 }
 
 export interface ModelUrls_3 {
@@ -4860,6 +4888,17 @@ export interface LTX25ReframeAnchor {
         | 'top_right'
         | 'bottom_left'
         | 'bottom_right';
+}
+
+export interface LowPolyModel {
+    model_glb: File;
+    model_urls: ModelUrls_2;
+    /**
+     * Task Id
+     * @description Meshy low-poly task ID.
+     */
+    task_id: string;
+    thumbnail?: File;
 }
 
 export interface LoudnormSummary {
@@ -6009,24 +6048,24 @@ export interface GrokToolsConfiguration {
     /**
      * @description xAI-managed web search; off unless enabled is set true.
      * @default {
-     *       "location": null,
-     *       "enable_image_understanding": null,
-     *       "enabled": false,
+     *       "excluded_domains": null,
      *       "allowed_domains": null,
-     *       "excluded_domains": null
+     *       "enabled": false,
+     *       "location": null,
+     *       "enable_image_understanding": null
      *     }
      */
     web_search?: GrokWebSearchTool;
     /**
      * @description xAI-managed X search; off unless enabled is set true.
      * @default {
-     *       "to_date": null,
-     *       "enable_image_understanding": null,
-     *       "allowed_x_handles": null,
-     *       "from_date": null,
-     *       "enabled": false,
      *       "enable_video_understanding": null,
-     *       "excluded_x_handles": null
+     *       "excluded_x_handles": null,
+     *       "from_date": null,
+     *       "allowed_x_handles": null,
+     *       "enabled": false,
+     *       "enable_image_understanding": null,
+     *       "to_date": null
      *     }
      */
     x_search?: GrokXSearchTool;
