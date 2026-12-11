@@ -464,6 +464,21 @@ declare global {
                 output: falEndpoints.SmoretalkaiRembgEnhanceOutput;
             };
 
+            'sand-ai/magi-2/text-to-video': {
+                input: falEndpoints.SandaiMagi2TextToVideoInput;
+                output: falEndpoints.SandaiMagi2TextToVideoOutput;
+            };
+
+            'sand-ai/magi-2/reference-to-video': {
+                input: falEndpoints.SandaiMagi2ReferenceToVideoInput;
+                output: falEndpoints.SandaiMagi2ReferenceToVideoOutput;
+            };
+
+            'sand-ai/magi-2/image-to-video': {
+                input: falEndpoints.SandaiMagi2ImageToVideoInput;
+                output: falEndpoints.SandaiMagi2ImageToVideoOutput;
+            };
+
             'rundiffusion-fal/rundiffusion-photo-flux': {
                 input: falEndpoints.RundiffusionfalRundiffusionPhotoFluxInput;
                 output: falEndpoints.RundiffusionfalRundiffusionPhotoFluxOutput;
@@ -552,6 +567,11 @@ declare global {
             'recraft/v4.1/flash/text-to-image': {
                 input: falEndpoints.RecraftV41FlashTextToImageInput;
                 output: falEndpoints.RecraftV41FlashTextToImageOutput;
+            };
+
+            'recraft/remove-background': {
+                input: falEndpoints.RecraftRemoveBackgroundInput;
+                output: falEndpoints.RecraftRemoveBackgroundOutput;
             };
 
             'pixverse/v6/max/text-to-video': {
@@ -5929,6 +5949,11 @@ declare global {
                 output: falEndpoints.ElevenlabsSpeechToTextOutput;
             };
 
+            'fal-ai/elevenlabs/sound-effects/v2': {
+                input: falEndpoints.ElevenlabsSoundEffectsV2Input;
+                output: falEndpoints.ElevenlabsSoundEffectsV2Output;
+            };
+
             'fal-ai/elevenlabs/music': {
                 input: falEndpoints.ElevenlabsMusicInput;
                 output: falEndpoints.ElevenlabsMusicOutput;
@@ -6320,8 +6345,16 @@ declare global {
             };
 
             'bytedance/seedance-2.5/text-to-video': Endpoints['bytedance/seedance-2.5/us/text-to-video'];
-            'bytedance/seedance-2.5/reference-to-video': Endpoints['bytedance/seedance-2.5/us/reference-to-video'];
-            'bytedance/seedance-2.5/image-to-video': Endpoints['bytedance/seedance-2.5/us/image-to-video'];
+
+            'bytedance/seedance-2.5/reference-to-video': {
+                input: falEndpoints.BytedanceSeedance25ReferenceToVideoInput;
+                output: falEndpoints.BytedanceSeedance25ReferenceToVideoOutput;
+            };
+
+            'bytedance/seedance-2.5/image-to-video': {
+                input: falEndpoints.BytedanceSeedance25ImageToVideoInput;
+                output: falEndpoints.BytedanceSeedance25ImageToVideoOutput;
+            };
 
             'bytedance/seedance-2.5/flash/text-to-video': {
                 input: falEndpoints.BytedanceSeedance25FlashTextToVideoInput;
@@ -6773,14 +6806,44 @@ declare global {
                 output: falEndpoints.BlackforestlabsFlux3DraftEnhanceOutput;
             };
 
+            'blackforestlabs/flux-3.1/text-to-video': {
+                input: falEndpoints.BlackforestlabsFlux31TextToVideoInput;
+                output: falEndpoints.BlackforestlabsFlux31TextToVideoOutput;
+            };
+
             'blackforestlabs/flux-3.1/text-to-image': {
                 input: falEndpoints.BlackforestlabsFlux31TextToImageInput;
                 output: falEndpoints.BlackforestlabsFlux31TextToImageOutput;
             };
 
+            'blackforestlabs/flux-3.1/reference-to-video': {
+                input: falEndpoints.BlackforestlabsFlux31ReferenceToVideoInput;
+                output: falEndpoints.BlackforestlabsFlux31ReferenceToVideoOutput;
+            };
+
+            'blackforestlabs/flux-3.1/image-to-video': {
+                input: falEndpoints.BlackforestlabsFlux31ImageToVideoInput;
+                output: falEndpoints.BlackforestlabsFlux31ImageToVideoOutput;
+            };
+
+            'blackforestlabs/flux-3.1/fast/text-to-video': {
+                input: falEndpoints.BlackforestlabsFlux31FastTextToVideoInput;
+                output: falEndpoints.BlackforestlabsFlux31FastTextToVideoOutput;
+            };
+
             'blackforestlabs/flux-3.1/fast/text-to-image': {
                 input: falEndpoints.BlackforestlabsFlux31FastTextToImageInput;
                 output: falEndpoints.BlackforestlabsFlux31FastTextToImageOutput;
+            };
+
+            'blackforestlabs/flux-3.1/fast/reference-to-video': {
+                input: falEndpoints.BlackforestlabsFlux31FastReferenceToVideoInput;
+                output: falEndpoints.BlackforestlabsFlux31FastReferenceToVideoOutput;
+            };
+
+            'blackforestlabs/flux-3.1/fast/image-to-video': {
+                input: falEndpoints.BlackforestlabsFlux31FastImageToVideoInput;
+                output: falEndpoints.BlackforestlabsFlux31FastImageToVideoOutput;
             };
 
             'blackforestlabs/flux-3.1/fast/edit-image': {
@@ -6871,6 +6934,26 @@ declare global {
             'alibaba/qwen-audio-3-tts': {
                 input: falEndpoints.AlibabaQwenAudio3TtsInput;
                 output: falEndpoints.AlibabaQwenAudio3TtsOutput;
+            };
+
+            'alibaba/happy-wan/us/prime/text-to-video': {
+                input: falEndpoints.AlibabaHappyWanUsPrimeTextToVideoInput;
+                output: falEndpoints.AlibabaHappyWanUsPrimeTextToVideoOutput;
+            };
+
+            'alibaba/happy-wan/us/prime/reference-to-video': {
+                input: falEndpoints.AlibabaHappyWanUsPrimeReferenceToVideoInput;
+                output: falEndpoints.AlibabaHappyWanUsPrimeReferenceToVideoOutput;
+            };
+
+            'alibaba/happy-wan/us/prime/image-to-video': {
+                input: falEndpoints.AlibabaHappyWanUsPrimeImageToVideoInput;
+                output: falEndpoints.AlibabaHappyWanUsPrimeImageToVideoOutput;
+            };
+
+            'alibaba/happy-wan/us/prime/extend-video': {
+                input: falEndpoints.AlibabaHappyWanUsPrimeExtendVideoInput;
+                output: falEndpoints.AlibabaHappyWanUsPrimeExtendVideoOutput;
             };
 
             'alibaba/happy-wan/text-to-video': {

@@ -4514,6 +4514,29 @@ export interface Object {
     y_min: number;
 }
 
+export interface NanoBananaUsage {
+    /**
+     * Cost
+     * @description The list-price cost of the request in USD, before any account-specific pricing.
+     */
+    cost: number;
+    /**
+     * Input Tokens
+     * @description Input tokens across all input types, billed at one rate.
+     */
+    input_tokens: number;
+    /**
+     * Output Image Tokens
+     * @description Billed output image tokens.
+     */
+    output_image_tokens: number;
+    /**
+     * Output Text Tokens
+     * @description Billed output text tokens, including reasoning tokens.
+     */
+    output_text_tokens: number;
+}
+
 export interface MusicV2CompositionPlan {
     /**
      * Chunks
@@ -6048,24 +6071,24 @@ export interface GrokToolsConfiguration {
     /**
      * @description xAI-managed web search; off unless enabled is set true.
      * @default {
-     *       "excluded_domains": null,
-     *       "allowed_domains": null,
+     *       "enable_image_understanding": null,
      *       "enabled": false,
      *       "location": null,
-     *       "enable_image_understanding": null
+     *       "excluded_domains": null,
+     *       "allowed_domains": null
      *     }
      */
     web_search?: GrokWebSearchTool;
     /**
      * @description xAI-managed X search; off unless enabled is set true.
      * @default {
-     *       "enable_video_understanding": null,
-     *       "excluded_x_handles": null,
      *       "from_date": null,
-     *       "allowed_x_handles": null,
+     *       "to_date": null,
      *       "enabled": false,
+     *       "allowed_x_handles": null,
      *       "enable_image_understanding": null,
-     *       "to_date": null
+     *       "enable_video_understanding": null,
+     *       "excluded_x_handles": null
      *     }
      */
     x_search?: GrokXSearchTool;
