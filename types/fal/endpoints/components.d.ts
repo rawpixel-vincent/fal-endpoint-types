@@ -5122,7 +5122,7 @@ export interface LoRAInput_8 {
 export interface LoRAInput_7 {
     /**
      * Path
-     * @description HTTPS URL of the LoRA weights. Only .safetensors files are accepted.
+     * @description HTTPS URL of the LoRA weights: the `training_artifact` of the Krea 3 trainer.
      */
     path: string;
     /**
