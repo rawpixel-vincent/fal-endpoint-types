@@ -376,6 +376,21 @@ export interface ViewImage {
     view: 'back' | 'left' | 'right' | 'top' | 'bottom' | 'left_front' | 'right_front';
 }
 
+export interface VideoReferenceV7 {
+    /**
+     * Ref Name
+     * @description A unique name for this reference. Use @ref_name in the prompt to refer to it.
+     * @example motion
+     */
+    ref_name?: string;
+    /**
+     * Video Url
+     * @description URL of the reference video (MP4 or MOV, 3 to 30 seconds, at most 1920px per side, at most 50MB)
+     * @example https://v3.fal.media/files/rabbit/88-jI3VWXU4Q8kSNrWo3c_output.mp4
+     */
+    video_url: string;
+}
+
 export interface VideoFormat {
     /**
      * Bitrate
@@ -3331,6 +3346,11 @@ export interface SAM3DObjectMetadata {
      */
     camera_pose?: number[][];
     /**
+     * Layout
+     * @description Layout post-optimization output, when the run produced one
+     */
+    layout?: { [x: string]: any } | null;
+    /**
      * Object Index
      * @description Index of the object in the scene
      */
@@ -3360,9 +3380,9 @@ export interface SAM3DBodyPersonMetadata {
     bbox: number[];
     /**
      * Body Pose Params
-     * @description Per-joint body pose parameters (axis-angle form) from the MHR model.
+     * @description Body pose parameters from the MHR model, flattened (axis-angle per joint).
      */
-    body_pose_params?: number[][];
+    body_pose_params?: number[];
     /**
      * Expr Params
      * @description MHR facial-expression parameters.
@@ -3380,9 +3400,9 @@ export interface SAM3DBodyPersonMetadata {
     global_rot?: { [x: string]: any }[];
     /**
      * Hand Pose Params
-     * @description Per-joint hand pose parameters (axis-angle form) from the MHR model.
+     * @description Hand pose parameters from the MHR model, flattened (axis-angle per joint).
      */
-    hand_pose_params?: number[][];
+    hand_pose_params?: number[];
     /**
      * Keypoints 2D
      * @description 2D keypoints [[x, y], ...] - 70 MHR body keypoints in image coordinates. See `SAM3DBodyMetadata.keypoint_names` for the ordered name of each index.
@@ -4913,6 +4933,38 @@ export interface LTX25ReframeAnchor {
         | 'bottom_right';
 }
 
+export interface LTX25LayoutToRenderKeyframe {
+    /**
+     * Image Url
+     * @description URL of a still guiding the render at this timestamp. Its aspect ratio must be within 1% of the source video's, and it must be at most 15 MB once converted to PNG.
+     */
+    image_url: string;
+    /**
+     * Strength
+     * @description How strongly this still guides the render at its frame.
+     * @default 1
+     */
+    strength?: number;
+    /**
+     * Time
+     * @description Seconds from the start of the source video. Rounded to the nearest source frame.
+     */
+    time: number;
+}
+
+export interface LTX25AlphaGenKeyframe {
+    /**
+     * Mask Url
+     * @description URL of a rough mask selecting the subject on this frame (white to keep, black to exclude). Converted to an 8-bit RGB PNG with no alpha channel, at most 15 MB, matching the video's aspect ratio within 1%.
+     */
+    mask_url: string;
+    /**
+     * Time
+     * @description Seconds from the start of the source video. Rounded to the nearest source frame.
+     */
+    time: number;
+}
+
 export interface LowPolyModel {
     model_glb: File;
     model_urls: ModelUrls_2;
@@ -5714,6 +5766,21 @@ export interface ImageSize {
     width?: number;
 }
 
+export interface ImageReferenceV7 {
+    /**
+     * Image Url
+     * @description URL of the reference image
+     * @example https://v3.fal.media/files/zebra/qL93Je8ezvzQgDOEzTjKF_KhGKZTEebZcDw6T5rwQPK_output.png
+     */
+    image_url: string;
+    /**
+     * Ref Name
+     * @description A unique name for this reference. Use @ref_name in the prompt to refer to it.
+     * @example subject
+     */
+    ref_name?: string;
+}
+
 export interface ImageReference {
     /**
      * Image Url
@@ -6071,11 +6138,11 @@ export interface GrokToolsConfiguration {
     /**
      * @description xAI-managed web search; off unless enabled is set true.
      * @default {
+     *       "allowed_domains": null,
      *       "enable_image_understanding": null,
      *       "enabled": false,
-     *       "location": null,
      *       "excluded_domains": null,
-     *       "allowed_domains": null
+     *       "location": null
      *     }
      */
     web_search?: GrokWebSearchTool;
@@ -6083,12 +6150,12 @@ export interface GrokToolsConfiguration {
      * @description xAI-managed X search; off unless enabled is set true.
      * @default {
      *       "from_date": null,
-     *       "to_date": null,
+     *       "excluded_x_handles": null,
+     *       "enable_video_understanding": null,
      *       "enabled": false,
      *       "allowed_x_handles": null,
      *       "enable_image_understanding": null,
-     *       "enable_video_understanding": null,
-     *       "excluded_x_handles": null
+     *       "to_date": null
      *     }
      */
     x_search?: GrokXSearchTool;
@@ -9153,6 +9220,20 @@ export interface AudioSetting {
      * @enum {integer}
      */
     sample_rate?: 8000 | 16000 | 22050 | 24000 | 32000 | 44100;
+}
+
+export interface AudioReferenceV7 {
+    /**
+     * Audio Url
+     * @description URL of the reference audio (MP3, M4A, or WAV, 3 to 30 seconds, at most 15MB)
+     */
+    audio_url: string;
+    /**
+     * Ref Name
+     * @description A unique name for this reference. Use @ref_name in the prompt to refer to it.
+     * @example sound
+     */
+    ref_name?: string;
 }
 
 export interface AudioInpaintValidation {

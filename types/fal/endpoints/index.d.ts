@@ -574,6 +574,21 @@ declare global {
                 output: falEndpoints.RecraftRemoveBackgroundOutput;
             };
 
+            'pixverse/v7/text-to-video': {
+                input: falEndpoints.PixverseV7TextToVideoInput;
+                output: falEndpoints.PixverseV7TextToVideoOutput;
+            };
+
+            'pixverse/v7/reference-to-video': {
+                input: falEndpoints.PixverseV7ReferenceToVideoInput;
+                output: falEndpoints.PixverseV7ReferenceToVideoOutput;
+            };
+
+            'pixverse/v7/image-to-video': {
+                input: falEndpoints.PixverseV7ImageToVideoInput;
+                output: falEndpoints.PixverseV7ImageToVideoOutput;
+            };
+
             'pixverse/v6/max/text-to-video': {
                 input: falEndpoints.PixverseV6MaxTextToVideoInput;
                 output: falEndpoints.PixverseV6MaxTextToVideoOutput;
@@ -1089,26 +1104,6 @@ declare global {
                 output: falEndpoints.MicrosoftMaiImage27EditOutput;
             };
 
-            'microsoft/mai-image-2.5/edit': {
-                input: { [x in string]: any };
-                output: { [x in string]: any };
-            };
-
-            'microsoft/mai-image-2.5-pro/edit': {
-                input: { [x in string]: any };
-                output: { [x in string]: any };
-            };
-
-            'microsoft/mai-image-2.5-pro': {
-                input: { [x in string]: any };
-                output: { [x in string]: any };
-            };
-
-            'microsoft/mai-image-2.5': {
-                input: { [x in string]: any };
-                output: { [x in string]: any };
-            };
-
             'meta/muse-image/text-to-image': {
                 input: falEndpoints.MetaMuseImageTextToImageInput;
                 output: falEndpoints.MetaMuseImageTextToImageOutput;
@@ -1269,6 +1264,11 @@ declare global {
                 output: falEndpoints.LightricksLtx25ReframeOutput;
             };
 
+            'lightricks/ltx-2.5/layout-to-render': {
+                input: falEndpoints.LightricksLtx25LayoutToRenderInput;
+                output: falEndpoints.LightricksLtx25LayoutToRenderOutput;
+            };
+
             'lightricks/ltx-2.5/image-to-video/pro': {
                 input: falEndpoints.LightricksLtx25ImageToVideoProInput;
                 output: falEndpoints.LightricksLtx25ImageToVideoProOutput;
@@ -1427,6 +1427,21 @@ declare global {
             'kling/v4/flash/image-to-video': {
                 input: falEndpoints.KlingV4FlashImageToVideoInput;
                 output: falEndpoints.KlingV4FlashImageToVideoOutput;
+            };
+
+            'kling/v4.5-preview/text-to-video': {
+                input: falEndpoints.KlingV45PreviewTextToVideoInput;
+                output: falEndpoints.KlingV45PreviewTextToVideoOutput;
+            };
+
+            'kling/v4.5-preview/image-to-video': {
+                input: falEndpoints.KlingV45PreviewImageToVideoInput;
+                output: falEndpoints.KlingV45PreviewImageToVideoOutput;
+            };
+
+            'kling/v4.5-preview/draft-to-video': {
+                input: falEndpoints.KlingV45PreviewDraftToVideoInput;
+                output: falEndpoints.KlingV45PreviewDraftToVideoOutput;
             };
 
             'kandinsky/video-sr/v2': {
@@ -6234,6 +6249,11 @@ declare global {
                 output: falEndpoints.ElevenlabsMusicV2Output;
             };
 
+            'descript/lipsync/v2.5': {
+                input: falEndpoints.DescriptLipsyncV25Input;
+                output: falEndpoints.DescriptLipsyncV25Output;
+            };
+
             'clarityai/crystal-video-upscaler': {
                 input: falEndpoints.ClarityaiCrystalVideoUpscalerInput;
                 output: falEndpoints.ClarityaiCrystalVideoUpscalerOutput;
@@ -6419,6 +6439,16 @@ declare global {
             'bytedance/seedance-2.0/fast/image-to-video': {
                 input: falEndpoints.BytedanceSeedance20FastImageToVideoInput;
                 output: falEndpoints.BytedanceSeedance20FastImageToVideoOutput;
+            };
+
+            'bytedance/seed3d/v3/texture': {
+                input: falEndpoints.BytedanceSeed3dV3TextureInput;
+                output: falEndpoints.BytedanceSeed3dV3TextureOutput;
+            };
+
+            'bytedance/seed3d/v3': {
+                input: falEndpoints.BytedanceSeed3dV3Input;
+                output: falEndpoints.BytedanceSeed3dV3Output;
             };
 
             'bytedance/seed-tts/v3': {
