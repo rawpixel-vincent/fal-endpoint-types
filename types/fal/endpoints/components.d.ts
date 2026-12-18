@@ -2907,13 +2907,16 @@ export interface SpeechToTextWord {
 
 export interface SpeakerConfig_1 {
     /**
-     * Speaker ID
-     * @description Speaker alias used in each turn.
+     * Speaker Id
+     * @description Alias used to identify this speaker in the prompt. Use this alias as a prefix in the prompt field, e.g. 'Alice: Hello! Bob: Hi there!'. Must be alphanumeric with no whitespace.
+     * @example Speaker1
+     * @example Alice
+     * @example Narrator
      */
     speaker_id: string;
     /**
      * Voice
-     * @description Prebuilt voice for this speaker.
+     * @description Voice preset for this speaker.
      * @enum {string}
      */
     voice:
@@ -2951,16 +2954,13 @@ export interface SpeakerConfig_1 {
 
 export interface SpeakerConfig {
     /**
-     * Speaker Id
-     * @description Alias used to identify this speaker in the prompt. Use this alias as a prefix in the prompt field, e.g. 'Alice: Hello! Bob: Hi there!'. Must be alphanumeric with no whitespace.
-     * @example Speaker1
-     * @example Alice
-     * @example Narrator
+     * Speaker ID
+     * @description Speaker alias used in each turn.
      */
     speaker_id: string;
     /**
      * Voice
-     * @description Voice preset for this speaker.
+     * @description Prebuilt voice for this speaker.
      * @enum {string}
      */
     voice:
@@ -4759,6 +4759,17 @@ export interface ModelUrls {
     usdz?: File;
 }
 
+export interface MeshyT3ModelUrls {
+    '3mf'?: File;
+    blend?: File;
+    fbx?: File;
+    glb?: File;
+    mtl?: File;
+    obj?: File;
+    stl?: File;
+    usdz?: File;
+}
+
 export interface MeshStats {
     /**
      * Num Faces
@@ -6140,8 +6151,8 @@ export interface GrokToolsConfiguration {
      * @default {
      *       "allowed_domains": null,
      *       "enable_image_understanding": null,
-     *       "enabled": false,
      *       "excluded_domains": null,
+     *       "enabled": false,
      *       "location": null
      *     }
      */
@@ -6151,10 +6162,10 @@ export interface GrokToolsConfiguration {
      * @default {
      *       "from_date": null,
      *       "excluded_x_handles": null,
-     *       "enable_video_understanding": null,
+     *       "enable_image_understanding": null,
      *       "enabled": false,
      *       "allowed_x_handles": null,
-     *       "enable_image_understanding": null,
+     *       "enable_video_understanding": null,
      *       "to_date": null
      *     }
      */

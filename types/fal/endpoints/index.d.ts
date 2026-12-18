@@ -619,6 +619,11 @@ declare global {
                 output: falEndpoints.PixelcutLoopingVideoOutput;
             };
 
+            'pixelcut/expand': {
+                input: falEndpoints.PixelcutExpandInput;
+                output: falEndpoints.PixelcutExpandOutput;
+            };
+
             'pixelcut/background-removal': {
                 input: falEndpoints.PixelcutBackgroundRemovalInput;
                 output: falEndpoints.PixelcutBackgroundRemovalOutput;
@@ -1019,6 +1024,11 @@ declare global {
                 output: falEndpoints.MinimaxH3MaxExtendVideoOutput;
             };
 
+            'minimax/h3-max/director/start-session': {
+                input: falEndpoints.MinimaxH3MaxDirectorStartSessionInput;
+                output: falEndpoints.MinimaxH3MaxDirectorStartSessionOutput;
+            };
+
             'minimax/h3-max/director': {
                 input: { [x in string]: any };
                 output: { [x in string]: any };
@@ -1104,6 +1114,31 @@ declare global {
                 output: falEndpoints.MicrosoftMaiImage27EditOutput;
             };
 
+            'meta/muse-video-2/video-to-video': {
+                input: falEndpoints.MetaMuseVideo2VideoToVideoInput;
+                output: falEndpoints.MetaMuseVideo2VideoToVideoOutput;
+            };
+
+            'meta/muse-video-2/text-to-video': {
+                input: falEndpoints.MetaMuseVideo2TextToVideoInput;
+                output: falEndpoints.MetaMuseVideo2TextToVideoOutput;
+            };
+
+            'meta/muse-video-2/reference-to-video': {
+                input: falEndpoints.MetaMuseVideo2ReferenceToVideoInput;
+                output: falEndpoints.MetaMuseVideo2ReferenceToVideoOutput;
+            };
+
+            'meta/muse-video-2/image-to-video': {
+                input: falEndpoints.MetaMuseVideo2ImageToVideoInput;
+                output: falEndpoints.MetaMuseVideo2ImageToVideoOutput;
+            };
+
+            'meta/muse-video-2/continue-video': {
+                input: falEndpoints.MetaMuseVideo2ContinueVideoInput;
+                output: falEndpoints.MetaMuseVideo2ContinueVideoOutput;
+            };
+
             'meta/muse-image/text-to-image': {
                 input: falEndpoints.MetaMuseImageTextToImageInput;
                 output: falEndpoints.MetaMuseImageTextToImageOutput;
@@ -1112,6 +1147,16 @@ declare global {
             'meta/muse-image/edit': {
                 input: falEndpoints.MetaMuseImageEditInput;
                 output: falEndpoints.MetaMuseImageEditOutput;
+            };
+
+            'meta/muse-image-2/edit': {
+                input: falEndpoints.MetaMuseImage2EditInput;
+                output: falEndpoints.MetaMuseImage2EditOutput;
+            };
+
+            'meta/muse-image-2': {
+                input: falEndpoints.MetaMuseImage2Input;
+                output: falEndpoints.MetaMuseImage2Output;
             };
 
             'meshy/v7/retexture': {
@@ -1157,6 +1202,16 @@ declare global {
             'meshy/v6-lite/retexture': {
                 input: falEndpoints.MeshyV6LiteRetextureInput;
                 output: falEndpoints.MeshyV6LiteRetextureOutput;
+            };
+
+            'meshy/t3-preview/text-to-3d': {
+                input: falEndpoints.MeshyT3PreviewTextTo3dInput;
+                output: falEndpoints.MeshyT3PreviewTextTo3dOutput;
+            };
+
+            'meshy/t3-preview/image-to-3d': {
+                input: falEndpoints.MeshyT3PreviewImageTo3dInput;
+                output: falEndpoints.MeshyT3PreviewImageTo3dOutput;
             };
 
             'meshy/t2/text-to-3d': {
@@ -1324,11 +1379,6 @@ declare global {
                 output: falEndpoints.KreaV3TextToImageOutput;
             };
 
-            'krea/v3/realtime': {
-                input: { [x in string]: any };
-                output: { [x in string]: any };
-            };
-
             'krea/v3/edit/lora': {
                 input: falEndpoints.KreaV3EditLoraInput;
                 output: falEndpoints.KreaV3EditLoraOutput;
@@ -1462,11 +1512,6 @@ declare global {
             'ideogram/vector/image-to-vector': {
                 input: falEndpoints.IdeogramVectorImageToVectorInput;
                 output: falEndpoints.IdeogramVectorImageToVectorOutput;
-            };
-
-            'ideogram/v4/trainer': {
-                input: { [x in string]: any };
-                output: { [x in string]: any };
             };
 
             'ideogram/v4/tiling/lora': {
@@ -5127,11 +5172,6 @@ declare global {
             'fal-ai/gemini-tts': {
                 input: falEndpoints.GeminiTtsInput;
                 output: falEndpoints.GeminiTtsOutput;
-            };
-
-            'fal-ai/gemini-3.1-flash-tts': {
-                input: falEndpoints.Gemini31FlashTtsInput;
-                output: falEndpoints.Gemini31FlashTtsOutput;
             };
 
             'fal-ai/gemini-3.1-flash-image-preview/edit': {

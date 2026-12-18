@@ -174,7 +174,7 @@ export interface XaiGrokVoiceOutput {
 
 export interface XaiGrokImagineVideoV15TextToVideoInput extends SharedType_1281 {}
 
-export interface XaiGrokImagineVideoV15TextToVideoOutput extends SharedType_0df {}
+export interface XaiGrokImagineVideoV15TextToVideoOutput extends SharedType_5ad {}
 
 export interface XaiGrokImagineVideoV15ReferenceToVideoInput {
     /**
@@ -224,19 +224,19 @@ export interface XaiGrokImagineVideoV15ReferenceToVideoInput {
     resolution?: '480p' | '720p';
 }
 
-export interface XaiGrokImagineVideoV15ReferenceToVideoOutput extends SharedType_63e {}
+export interface XaiGrokImagineVideoV15ReferenceToVideoOutput extends SharedType_134 {}
 
 export interface XaiGrokImagineVideoV15LiteTextToVideoInput extends SharedType_1281 {}
 
-export interface XaiGrokImagineVideoV15LiteTextToVideoOutput extends SharedType_0df {}
+export interface XaiGrokImagineVideoV15LiteTextToVideoOutput extends SharedType_5ad {}
 
 export interface XaiGrokImagineVideoV15LiteImageToVideoInput extends SharedType_2a1 {}
 
-export interface XaiGrokImagineVideoV15LiteImageToVideoOutput extends SharedType_5f0 {}
+export interface XaiGrokImagineVideoV15LiteImageToVideoOutput extends SharedType_8b4 {}
 
 export interface XaiGrokImagineVideoV15ImageToVideoInput extends SharedType_2a1 {}
 
-export interface XaiGrokImagineVideoV15ImageToVideoOutput extends SharedType_5f0 {}
+export interface XaiGrokImagineVideoV15ImageToVideoOutput extends SharedType_8b4 {}
 
 export interface XaiGrokImagineVideoTextToVideoInput {
     /**
@@ -273,7 +273,7 @@ export interface XaiGrokImagineVideoTextToVideoInput {
     resolution?: '480p' | '720p';
 }
 
-export interface XaiGrokImagineVideoTextToVideoOutput extends SharedType_0df {}
+export interface XaiGrokImagineVideoTextToVideoOutput extends SharedType_5ad {}
 
 export interface XaiGrokImagineVideoReferenceToVideoInput {
     /**
@@ -318,7 +318,7 @@ export interface XaiGrokImagineVideoReferenceToVideoInput {
     resolution?: '480p' | '720p';
 }
 
-export interface XaiGrokImagineVideoReferenceToVideoOutput extends SharedType_63e {}
+export interface XaiGrokImagineVideoReferenceToVideoOutput extends SharedType_134 {}
 
 export interface XaiGrokImagineVideoImageToVideoInput {
     /**
@@ -360,7 +360,7 @@ export interface XaiGrokImagineVideoImageToVideoInput {
     resolution?: '480p' | '720p';
 }
 
-export interface XaiGrokImagineVideoImageToVideoOutput extends SharedType_5f0 {}
+export interface XaiGrokImagineVideoImageToVideoOutput extends SharedType_8b4 {}
 
 export interface XaiGrokImagineVideoExtendVideoInput {
     /**
@@ -399,8 +399,8 @@ export interface XaiGrokImagineVideoExtendVideoOutput {
      *       "duration": 16,
      *       "height": 720,
      *       "fps": 24,
-     *       "num_frames": 384,
-     *       "width": 1280
+     *       "width": 1280,
+     *       "num_frames": 384
      *     }
      */
     video: Components.VideoFile;
@@ -444,8 +444,8 @@ export interface XaiGrokImagineVideoEditVideoOutput {
      *       "duration": 5.041667,
      *       "height": 720,
      *       "fps": 24,
-     *       "num_frames": 121,
-     *       "width": 1280
+     *       "width": 1280,
+     *       "num_frames": 121
      *     }
      */
     video: Components.VideoFile;
@@ -915,8 +915,8 @@ export interface WanV26TextToImageOutput {
      * @description Generated images in PNG format
      * @example [
      *       {
-     *         "url": "https://v3b.fal.media/files/b/0a86d6b0/cBXGSUEl3DkTcBnf9IEM0_output_1.png",
      *         "content_type": "image/png",
+     *         "url": "https://v3b.fal.media/files/b/0a86d6b0/cBXGSUEl3DkTcBnf9IEM0_output_1.png",
      *         "file_name": "output_1.png"
      *       }
      *     ]
@@ -1125,7 +1125,7 @@ export interface WanV26ImageToVideoFlashInput {
     seed?: number;
 }
 
-export interface WanV26ImageToVideoFlashOutput extends SharedType_cde {}
+export interface WanV26ImageToVideoFlashOutput extends SharedType_fa1 {}
 
 export interface WanV26ImageToVideoInput {
     /**
@@ -1208,7 +1208,7 @@ export interface WanV26ImageToVideoInput {
     seed?: number;
 }
 
-export interface WanV26ImageToVideoOutput extends SharedType_cde {}
+export interface WanV26ImageToVideoOutput extends SharedType_fa1 {}
 
 export interface WanV26ImageToImageInput {
     /**
@@ -1283,8 +1283,8 @@ export interface WanV26ImageToImageOutput {
      * @description Generated images in PNG format
      * @example [
      *       {
-     *         "url": "https://v3b.fal.media/files/b/0a86d6bb/iSEuXzi3kDy1jnlMCwYuH_output_3.png",
      *         "content_type": "image/png",
+     *         "url": "https://v3b.fal.media/files/b/0a86d6bb/iSEuXzi3kDy1jnlMCwYuH_output_3.png",
      *         "file_name": "output_1.png"
      *       }
      *     ]
@@ -2984,7 +2984,7 @@ export interface Tripo3dP2ImageTo3dInput {
     /**
      * Image Url
      * @description URL of the input image for 3D model creation.
-     * @example https://v3b.fal.media/files/b/zebra/3osHJDI8IZ2wl6sGtEUeB_image.png
+     * @example https://storage.googleapis.com/falserverless/model_tests/video_models/front.png
      */
     image_url: string;
     /**
@@ -3079,7 +3079,7 @@ export interface Tripo3dP1ImageTo3dInput {
     /**
      * Image Url
      * @description URL of the input image for 3D model creation.
-     * @example https://v3b.fal.media/files/b/zebra/3osHJDI8IZ2wl6sGtEUeB_image.png
+     * @example https://storage.googleapis.com/falserverless/model_tests/video_models/front.png
      */
     image_url: string;
     /**
@@ -3206,8 +3206,8 @@ export interface Tripo3dH35MultiviewTo3dInput {
      * Image Urls
      * @description 2 to 4 image URLs of the same object from different angles. Order: [front, left, back, right]. Front view is required.
      * @example [
-     *       "https://v3b.fal.media/files/b/zebra/3osHJDI8IZ2wl6sGtEUeB_image.png",
-     *       "https://v3b.fal.media/files/b/zebra/3osHJDI8IZ2wl6sGtEUeB_image.png"
+     *       "https://storage.googleapis.com/falserverless/model_tests/video_models/front.png",
+     *       "https://storage.googleapis.com/falserverless/model_tests/video_models/back.png"
      *     ]
      */
     image_urls: string[];
@@ -3292,7 +3292,7 @@ export interface Tripo3dH35ImageTo3dInput {
     /**
      * Image Url
      * @description URL of the input image for 3D model creation.
-     * @example https://v3b.fal.media/files/b/zebra/3osHJDI8IZ2wl6sGtEUeB_image.png
+     * @example https://storage.googleapis.com/falserverless/model_tests/video_models/front.png
      */
     image_url: string;
     /**
@@ -3457,8 +3457,8 @@ export interface Tripo3dH31MultiviewTo3dInput {
      * Image Urls
      * @description 2 to 4 image URLs of the same object from different angles. Order: [front, left, back, right]. Front view is required.
      * @example [
-     *       "https://v3b.fal.media/files/b/zebra/3osHJDI8IZ2wl6sGtEUeB_image.png",
-     *       "https://v3b.fal.media/files/b/zebra/3osHJDI8IZ2wl6sGtEUeB_image.png"
+     *       "https://storage.googleapis.com/falserverless/model_tests/video_models/front.png",
+     *       "https://storage.googleapis.com/falserverless/model_tests/video_models/back.png"
      *     ]
      */
     image_urls: string[];
@@ -3543,7 +3543,7 @@ export interface Tripo3dH31ImageTo3dInput {
     /**
      * Image Url
      * @description URL of the input image for 3D model creation.
-     * @example https://v3b.fal.media/files/b/zebra/3osHJDI8IZ2wl6sGtEUeB_image.png
+     * @example https://storage.googleapis.com/falserverless/model_tests/video_models/front.png
      */
     image_url: string;
     /**
@@ -4676,10 +4676,10 @@ export interface SoniloV11VideoToMusicOutput {
     /**
      * @description The first generated music track, for quick preview/playback.
      * @example {
-     *       "file_name": "Sonilo_Demo_Original_1_gen.m4a",
-     *       "url": "https://v3b.fal.media/files/b/0a9ddd01/p5KXdY9tTYJH4f-ZQnZJ__Sonilo_Demo_Original_1_gen.m4a",
      *       "file_size": 1138270,
-     *       "content_type": "audio/mp4"
+     *       "url": "https://v3b.fal.media/files/b/0a9ddd01/p5KXdY9tTYJH4f-ZQnZJ__Sonilo_Demo_Original_1_gen.m4a",
+     *       "content_type": "audio/mp4",
+     *       "file_name": "Sonilo_Demo_Original_1_gen.m4a"
      *     }
      */
     audio: Components.File;
@@ -4688,10 +4688,10 @@ export interface SoniloV11VideoToMusicOutput {
      * @description All generated music tracks (AAC/m4a), one per sample.
      * @example [
      *       {
-     *         "file_name": "Sonilo_Demo_Original_1_gen.m4a",
-     *         "url": "https://v3b.fal.media/files/b/0a9ddd01/p5KXdY9tTYJH4f-ZQnZJ__Sonilo_Demo_Original_1_gen.m4a",
      *         "file_size": 1138270,
-     *         "content_type": "audio/mp4"
+     *         "url": "https://v3b.fal.media/files/b/0a9ddd01/p5KXdY9tTYJH4f-ZQnZJ__Sonilo_Demo_Original_1_gen.m4a",
+     *         "content_type": "audio/mp4",
+     *         "file_name": "Sonilo_Demo_Original_1_gen.m4a"
      *       }
      *     ]
      */
@@ -4754,10 +4754,10 @@ export interface SoniloV11TextToMusicOutput {
     /**
      * @description The first generated music track, for quick preview/playback.
      * @example {
-     *       "file_name": "jazz1.m4a",
-     *       "url": "https://fal.media/files/lion/SI-MFSBz0WtUMW4dAhhQs_jazz1.m4a",
      *       "file_size": 3363482,
-     *       "content_type": "audio/mp4"
+     *       "url": "https://fal.media/files/lion/SI-MFSBz0WtUMW4dAhhQs_jazz1.m4a",
+     *       "content_type": "audio/mp4",
+     *       "file_name": "jazz1.m4a"
      *     }
      */
     audio: Components.File;
@@ -4766,10 +4766,10 @@ export interface SoniloV11TextToMusicOutput {
      * @description All generated music tracks (AAC/m4a), one per sample.
      * @example [
      *       {
-     *         "file_name": "jazz1.m4a",
-     *         "url": "https://fal.media/files/lion/SI-MFSBz0WtUMW4dAhhQs_jazz1.m4a",
      *         "file_size": 3363482,
-     *         "content_type": "audio/mp4"
+     *         "url": "https://fal.media/files/lion/SI-MFSBz0WtUMW4dAhhQs_jazz1.m4a",
+     *         "content_type": "audio/mp4",
+     *         "file_name": "jazz1.m4a"
      *       }
      *     ]
      */
@@ -4857,6 +4857,41 @@ export interface SharedType_fe4 {
     };
 }
 
+export interface SharedType_fd8 {
+    /**
+     * Has Nsfw Concepts
+     * @description Whether the generated images contain NSFW concepts.
+     */
+    has_nsfw_concepts: boolean[];
+    /**
+     * Images
+     * @description The generated images.
+     * @example [
+     *       {
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/flux_krea_redux_output_1.jpg",
+     *         "content_type": "image/jpeg",
+     *         "height": 768,
+     *         "width": 1024
+     *       }
+     *     ]
+     */
+    images: Components.Image_1[];
+    /**
+     * Prompt
+     * @description The prompt used for generating the image.
+     */
+    prompt: string;
+    /**
+     * Seed
+     * @description Seed of the generated Image. It will be the same value of the one passed in the
+     *                 input or the randomly generated that was used in case none was passed.
+     */
+    seed: number;
+    timings: {
+        [key: string]: number;
+    };
+}
+
 export interface SharedType_fce {
     /**
      * Aspect Ratio
@@ -4922,6 +4957,19 @@ export interface SharedType_fc6 {
      * @description The lip-synced video file with new audio synced.
      * @example {
      *       "url": "https://v3b.fal.media/files/b/0a8f61f5/SwAbhEQ0tNLthNkyTqCRn_overdubbed.mp4"
+     *     }
+     */
+    video: Components.File;
+}
+
+export interface SharedType_fb8 {
+    /**
+     * @description The generated video
+     * @example {
+     *       "url": "https://v3b.fal.media/files/b/0a875336/8p3rFiXtx3fE2TLoh59KP_output.mp4",
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 35299865
      *     }
      */
     video: Components.File;
@@ -5165,6 +5213,29 @@ export interface SharedType_faf {
     resolution?: '360p' | '540p' | '720p' | '1080p';
 }
 
+export interface SharedType_fa1 {
+    /**
+     * Actual Prompt
+     * @description The actual prompt used if prompt rewriting was enabled
+     * @example A comedic cinematic scene where the creator interacts with AI-generated reality transformations.
+     */
+    actual_prompt?: string;
+    /**
+     * Seed
+     * @description The seed used for generation
+     * @example 175932751
+     */
+    seed: number;
+    /**
+     * @description The generated video file
+     * @example {
+     *       "url": "https://v3b.fal.media/files/b/0a8675cf/bCu9FiFXSjsSnIwOmjUOY_BVs2IFR3.mp4",
+     *       "content_type": "video/mp4"
+     *     }
+     */
+    video: Components.VideoFile;
+}
+
 export interface SharedType_f99 {
     /**
      * Images
@@ -5176,21 +5247,6 @@ export interface SharedType_f99 {
      * @description Seed used for generation, if provided.
      */
     seed?: number;
-}
-
-export interface SharedType_f87 {
-    /**
-     * Images
-     * @example [
-     *       {
-     *         "content_type": "image/svg+xml",
-     *         "url": "https://v3b.fal.media/files/b/0a8ee4fd/sw8YD36iblpO64JeQZEDt_image.svg",
-     *         "file_size": 1722022,
-     *         "file_name": "image.svg"
-     *       }
-     *     ]
-     */
-    images: Components.File[];
 }
 
 export interface SharedType_f7e2 {
@@ -5465,41 +5521,6 @@ export interface SharedType_f60 {
     duration_ms: number;
 }
 
-export interface SharedType_f57 {
-    /**
-     * Has Nsfw Concepts
-     * @description Whether the generated images contain NSFW concepts.
-     */
-    has_nsfw_concepts: boolean[];
-    /**
-     * Images
-     * @description The generated image files info.
-     * @example [
-     *       {
-     *         "url": "https://v3.fal.media/files/zebra/mMW8_S5PeGuDXLTfIKCpG.png",
-     *         "content_type": "image/jpeg",
-     *         "width": 1024,
-     *         "height": 768
-     *       }
-     *     ]
-     */
-    images: Components.Image_1[];
-    /**
-     * Prompt
-     * @description The prompt used for generating the image.
-     */
-    prompt: string;
-    /**
-     * Seed
-     * @description Seed of the generated Image. It will be the same value of the one passed in the
-     *                 input or the randomly generated that was used in case none was passed.
-     */
-    seed: number;
-    timings: {
-        [key: string]: number;
-    };
-}
-
 export interface SharedType_f55 {
     model_mesh: Components.File;
     thumbnail?: Components.File;
@@ -5657,6 +5678,84 @@ export interface SharedType_f45 {
     sync_mode?: boolean;
 }
 
+export interface SharedType_f44 {
+    audio_setting?: Components.AudioSetting;
+    /**
+     * Enable Safety Checker
+     * @description Authorized callers may set false to request relaxed screening.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * Language Boost
+     * @description Enhance recognition of specified languages and dialects
+     */
+    language_boost?:
+        | 'Chinese'
+        | 'Chinese,Yue'
+        | 'English'
+        | 'Arabic'
+        | 'Russian'
+        | 'Spanish'
+        | 'French'
+        | 'Portuguese'
+        | 'German'
+        | 'Turkish'
+        | 'Dutch'
+        | 'Ukrainian'
+        | 'Vietnamese'
+        | 'Indonesian'
+        | 'Japanese'
+        | 'Italian'
+        | 'Korean'
+        | 'Thai'
+        | 'Polish'
+        | 'Romanian'
+        | 'Greek'
+        | 'Czech'
+        | 'Finnish'
+        | 'Hindi'
+        | 'Bulgarian'
+        | 'Danish'
+        | 'Hebrew'
+        | 'Malay'
+        | 'Slovak'
+        | 'Swedish'
+        | 'Croatian'
+        | 'Hungarian'
+        | 'Norwegian'
+        | 'Slovenian'
+        | 'Catalan'
+        | 'Nynorsk'
+        | 'Afrikaans'
+        | 'auto';
+    /**
+     * Output Format
+     * @description Format of the output content (non-streaming only)
+     * @default hex
+     * @enum {string}
+     */
+    output_format?: 'url' | 'hex';
+    pronunciation_dict?: Components.PronunciationDict;
+    /**
+     * Text
+     * @description Text to convert to speech (max 5000 characters, minimum 1 non-whitespace character)
+     * @example Hello world! This is a test of the text-to-speech system.
+     */
+    text: string;
+    /**
+     * @description Voice configuration settings
+     * @default {
+     *       "english_normalization": false,
+     *       "voice_id": "Wise_Woman",
+     *       "speed": 1,
+     *       "vol": 1,
+     *       "pitch": 0
+     *     }
+     */
+    voice_setting?: Components.VoiceSetting;
+}
+
 export interface SharedType_f3a {
     /**
      * Background
@@ -5764,6 +5863,173 @@ export interface SharedType_f3a {
     sync_mode?: boolean;
 }
 
+export interface SharedType_f39 {
+    /**
+     * @description Generated 3D object file.
+     * @example {
+     *       "file_size": 720696,
+     *       "url": "https://v3.fal.media/files/lion/WqIhtKPaSoeBtC30qzIGG_white_mesh.glb",
+     *       "content_type": "model/gltf-binary",
+     *       "file_name": "white_mesh.glb"
+     *     }
+     */
+    model_mesh: Components.File;
+    /**
+     * Seed
+     * @description Seed value used for generation.
+     */
+    seed: number;
+}
+
+export interface SharedType_f36 {
+    /**
+     * Enable Safety Checker
+     * @description Authorized callers may set false to request relaxed screening.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * Prompt
+     * @description Verbatim text for single-speaker speech. Put delivery directions in style_instructions; inline vocal events may use <laugh> or <sigh>. For dialogue, omit prompt and provide speakers and turns instead. The provider limits the complete input to 8,192 tokens.
+     * @example Have a wonderful day!
+     */
+    prompt?: string;
+    /**
+     * Speakers
+     * @description Exactly two distinct speaker aliases and their prebuilt voices for dialogue.
+     * @example null
+     */
+    speakers?: Components.SpeakerConfig[];
+    /**
+     * Style Instructions
+     * @description Delivery style, separate from the spoken transcript. Applies to all turns unless overridden.
+     * @example cheerful and friendly
+     */
+    style_instructions?: string;
+    /**
+     * Turns
+     * @description Ordered dialogue turns, each identifying a configured speaker.
+     * @example null
+     */
+    turns?: Components.SpeechTurn[];
+    /**
+     * Voice
+     * @description Prebuilt voice for single-speaker speech.
+     * @default Kore
+     * @enum {string}
+     */
+    voice?:
+        | 'Achernar'
+        | 'Achird'
+        | 'Algenib'
+        | 'Algieba'
+        | 'Alnilam'
+        | 'Aoede'
+        | 'Autonoe'
+        | 'Callirrhoe'
+        | 'Charon'
+        | 'Despina'
+        | 'Enceladus'
+        | 'Erinome'
+        | 'Fenrir'
+        | 'Gacrux'
+        | 'Iapetus'
+        | 'Kore'
+        | 'Laomedeia'
+        | 'Leda'
+        | 'Orus'
+        | 'Pulcherrima'
+        | 'Puck'
+        | 'Rasalgethi'
+        | 'Sadachbia'
+        | 'Sadaltager'
+        | 'Schedar'
+        | 'Sulafat'
+        | 'Umbriel'
+        | 'Vindemiatrix'
+        | 'Zephyr'
+        | 'Zubenelgenubi';
+}
+
+export interface SharedType_f33 {
+    /**
+     * Image Style Url
+     * @description The image URL used for texturing (if provided)
+     */
+    image_style_url?: string;
+    /**
+     * @description Retextured 3D object in GLB format.
+     * @example {
+     *       "file_size": 4097640,
+     *       "url": "https://v3b.fal.media/files/b/tiger/pU0TtsRTxXM6VnKEYTHSV_model.glb",
+     *       "file_name": "model.glb",
+     *       "content_type": "model/gltf-binary"
+     *     }
+     */
+    model_glb: Components.File;
+    /**
+     * @description URLs for different 3D model formats
+     * @example {
+     *       "glb": {
+     *         "file_size": 4097640,
+     *         "url": "https://v3b.fal.media/files/b/tiger/pU0TtsRTxXM6VnKEYTHSV_model.glb",
+     *         "file_name": "model.glb",
+     *         "content_type": "model/gltf-binary"
+     *       },
+     *       "usdz": {
+     *         "file_size": 3886518,
+     *         "url": "https://v3b.fal.media/files/b/panda/4ItUhLHiH4foEw30qcWZv_model.usdz",
+     *         "file_name": "model.usdz",
+     *         "content_type": "model/vnd.usdz+zip"
+     *       },
+     *       "fbx": {
+     *         "file_size": 4713692,
+     *         "url": "https://v3b.fal.media/files/b/rabbit/agzKf8N8zeVnteg72NiF4_model.fbx",
+     *         "file_name": "model.fbx",
+     *         "content_type": "application/octet-stream"
+     *       },
+     *       "obj": {
+     *         "file_size": 2964508,
+     *         "url": "https://v3b.fal.media/files/b/zebra/M5aK_b6vKH7KeGCZoSLq7_model.obj",
+     *         "file_name": "model.obj",
+     *         "content_type": "model/obj"
+     *       }
+     *     }
+     */
+    model_urls: Components.ModelUrls;
+    /**
+     * Text Style Prompt
+     * @description The text prompt used for texturing (if provided)
+     * @example red and black chest
+     */
+    text_style_prompt?: string;
+    /**
+     * Texture Urls
+     * @description Array of texture file objects
+     * @example [
+     *       {
+     *         "base_color": {
+     *           "file_size": 3455709,
+     *           "url": "https://v3b.fal.media/files/b/zebra/opBcVy7AK-GOlCTUz-_GZ_texture_0.png",
+     *           "file_name": "texture_0.png",
+     *           "content_type": "image/png"
+     *         }
+     *       }
+     *     ]
+     */
+    texture_urls?: Components.TextureFiles[];
+    /**
+     * @description Preview thumbnail of the retextured model
+     * @example {
+     *       "file_size": 124859,
+     *       "url": "https://v3b.fal.media/files/b/lion/jFrzgIJMbaPQi_4HCEa8u_preview.png",
+     *       "file_name": "preview.png",
+     *       "content_type": "image/png"
+     *     }
+     */
+    thumbnail?: Components.File;
+}
+
 export interface SharedType_f2a {
     /**
      * Background
@@ -5834,24 +6100,6 @@ export interface SharedType_f2a {
     sync_mode?: boolean;
 }
 
-export interface SharedType_f21 {
-    /**
-     * Images
-     * @description The generated images with objects removed.
-     * @example [
-     *       {
-     *         "height": 768,
-     *         "url": "https://v3.fal.media/files/lion/arYSoJeqWjhbcA8o4budv_85a2309b2c954c85a75120e664adbe17.png",
-     *         "file_name": "85a2309b2c954c85a75120e664adbe17.png",
-     *         "content_type": "image/png",
-     *         "file_size": 730703,
-     *         "width": 1024
-     *       }
-     *     ]
-     */
-    images: Components.Image[];
-}
-
 export interface SharedType_f14 {
     /**
      * CFG Scale
@@ -5892,106 +6140,36 @@ export interface SharedType_f14 {
     speakers: Components.VibeVoiceSpeaker[];
 }
 
-export interface SharedType_f091 {
-    animation_fbx?: Components.File;
-    animation_glb?: Components.File;
-    basic_animations?: Components.BasicAnimations;
+export interface SharedType_f05 {
     /**
-     * @description Generated 3D object in GLB format.
-     * @example {
-     *       "url": "https://v3b.fal.media/files/b/zebra/OXF1e1bO3JddPTaugv0eL_model.glb",
-     *       "content_type": "model/gltf-binary",
-     *       "file_size": 9242744,
-     *       "file_name": "model.glb"
-     *     }
-     */
-    model_glb: Components.File;
-    /**
-     * @description URLs for different 3D model formats
-     * @example {
-     *       "glb": {
-     *         "url": "https://v3b.fal.media/files/b/zebra/OXF1e1bO3JddPTaugv0eL_model.glb",
-     *         "content_type": "model/gltf-binary",
-     *         "file_size": 9242744,
-     *         "file_name": "model.glb"
-     *       },
-     *       "usdz": {
-     *         "url": "https://v3b.fal.media/files/b/lion/RgJG9EBQ_GAHMVWV3wCis_model.usdz",
-     *         "content_type": "model/vnd.usdz+zip",
-     *         "file_size": 9991969,
-     *         "file_name": "model.usdz"
-     *       },
-     *       "obj": {
-     *         "url": "https://v3b.fal.media/files/b/koala/_Vg0d084-hd3EdpIJDf7U_model.obj",
-     *         "content_type": "model/obj",
-     *         "file_size": 2744413,
-     *         "file_name": "model.obj"
-     *       },
-     *       "fbx": {
-     *         "url": "https://v3b.fal.media/files/b/kangaroo/4Q2qdpTvfLVdzAKH1-72v_model.fbx",
-     *         "content_type": "application/octet-stream",
-     *         "file_size": 5427052,
-     *         "file_name": "model.fbx"
-     *       }
-     *     }
-     */
-    model_urls: Components.ModelUrls;
-    /**
-     * Rig Task Id
-     * @description Rigging task ID. Only present when enable_rigging is true.
-     */
-    rig_task_id?: string;
-    rigged_character_fbx?: Components.File;
-    rigged_character_glb?: Components.File;
-    /**
-     * Seed
-     * @description The seed used for generation (if available)
-     * @example 2009275957
-     */
-    seed?: number;
-    /**
-     * Texture Urls
-     * @description Array of texture file objects, matching Meshy API structure
+     * Masks
+     * @description Dictionary of label: mask image
      * @example [
      *       {
-     *         "base_color": {
-     *           "url": "https://v3b.fal.media/files/b/tiger/NkgxcEom_42V4_8UUXiRR_texture_0.png",
-     *           "content_type": "image/png",
-     *           "file_size": 4328755,
-     *           "file_name": "texture_0.png"
-     *         }
+     *         "url": "https://v3.fal.media/files/monkey/6ITmhHQJ-69s-UxajrY5T_019c3c1e3c50446e9996f709d36debb4.png",
+     *         "height": 1200,
+     *         "file_name": "019c3c1e3c50446e9996f709d36debb4.png",
+     *         "content_type": "image/png",
+     *         "file_size": 15724,
+     *         "width": 1800
+     *       },
+     *       {
+     *         "url": "https://v3.fal.media/files/monkey/IljtMxahoo9-7SUpx0fth_0a1522ca410942c7ad6c73efa15b3549.png",
+     *         "height": 1200,
+     *         "file_name": "0a1522ca410942c7ad6c73efa15b3549.png",
+     *         "content_type": "image/png",
+     *         "file_size": 14905,
+     *         "width": 1800
      *       }
      *     ]
      */
-    texture_urls?: Components.TextureFiles[];
+    masks: Components.Image[];
     /**
-     * @description Preview thumbnail of the generated model
-     * @example {
-     *       "url": "https://v3b.fal.media/files/b/penguin/rfnS6ClmeEWgDXp_oD5tN_preview.png",
-     *       "content_type": "image/png",
-     *       "file_size": 54279,
-     *       "file_name": "preview.png"
-     *     }
+     * Output
+     * @description Generated output
+     * @example <p>  A white pickup truck  </p>   [SEG]  is parked on the side of  <p>  the red building  </p>   [SEG] , creating a unique and eye-catching contrast.<|im_end|>
      */
-    thumbnail?: Components.File;
-}
-
-export interface SharedType_f09 {
-    /**
-     * @description Generated 3D object file.
-     * @example {
-     *       "url": "https://storage.googleapis.com/falserverless/model_tests/video_models/mesh.glb",
-     *       "content_type": "model/gltf-binary",
-     *       "file_size": 720696,
-     *       "file_name": "white_mesh.glb"
-     *     }
-     */
-    model_mesh: Components.File;
-    /**
-     * Seed
-     * @description Seed value used for generation.
-     */
-    seed: number;
+    output: string;
 }
 
 export interface SharedType_ef5 {
@@ -6102,18 +6280,6 @@ export interface SharedType_ee6 {
      *     }
      */
     image: Components.Image;
-}
-
-export interface SharedType_edf {
-    /**
-     * @description The generated video
-     * @example {
-     *       "file_name": "output.mp4",
-     *       "url": "https://storage.googleapis.com/falserverless/kling/kling_ex.mp4.mp4",
-     *       "content_type": "video/mp4"
-     *     }
-     */
-    video: Components.File;
 }
 
 export interface SharedType_ed5 {
@@ -6237,59 +6403,62 @@ export interface SharedType_eba {
     video: Components.File;
 }
 
-export interface SharedType_eb7 {
+export interface SharedType_eb8 {
     /**
-     * Has Nsfw Concepts
-     * @description Whether the generated images contain NSFW concepts.
-     */
-    has_nsfw_concepts: boolean[];
-    /**
-     * Images
-     * @description The generated images.
+     * Elements
+     * @description Elements (characters/objects) to include. Reference in prompt as @Element1, @Element2, etc. Maximum 4 total (elements + reference images) when using video.
      * @example [
      *       {
-     *         "height": 768,
-     *         "content_type": "image/jpeg",
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/flux_krea_t2i_output_1.jpg",
-     *         "width": 1024
+     *         "frontal_image_url": "https://v3b.fal.media/files/b/panda/MQp-ghIqshvMZROKh9lW3.png",
+     *         "reference_image_urls": [
+     *           "https://v3b.fal.media/files/b/kangaroo/YMpmQkYt9xugpOTQyZW0O.png",
+     *           "https://v3b.fal.media/files/b/zebra/d6ywajNyJ6bnpa_xBue-K.png"
+     *         ]
      *       }
      *     ]
      */
-    images: Components.Image_1[];
+    elements?: Components.OmniVideoElementInput[];
+    /**
+     * Enable Safety Checker
+     * @description Disabling safety checks requires account authorization; unauthorized requests are always checked.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * Image Urls
+     * @description Reference images for style/appearance. Reference in prompt as @Image1, @Image2, etc. Maximum 4 total (elements + reference images) when using video.
+     * @example [
+     *       "https://v3b.fal.media/files/b/lion/MKvhFko5_wYnfORYacNII_AgPt8v25Wt4oyKhjnhVK5.png"
+     *     ]
+     */
+    image_urls?: string[];
+    /**
+     * Keep Audio
+     * @description Whether to keep the original audio from the video.
+     * @default false
+     */
+    keep_audio?: boolean;
     /**
      * Prompt
-     * @description The prompt used for generating the image.
+     * @description Use @Element1, @Element2 to reference elements and @Image1, @Image2 to reference images in order.
+     * @example Replace the character in the video with @Element1, maintaining the same movements and camera angles. Transform the landscape into @Image1
      */
     prompt: string;
     /**
-     * Seed
-     * @description Seed of the generated Image. It will be the same value of the one passed in the
-     *                 input or the randomly generated that was used in case none was passed.
+     * Video Url
+     * @description Reference video URL. Only .mp4/.mov formats supported, 3-10 seconds duration, 720-2160px resolution, max 200MB.
+     *
+     *     Max file size: 200.0MB, Min width: 720px, Min height: 720px, Max width: 2160px, Max height: 2160px, Min duration: 3.0s, Max duration: 10.05s, Min FPS: 24.0, Max FPS: 60.0, Timeout: 30.0s
+     * @example https://v3b.fal.media/files/b/rabbit/ku8_Wdpf-oTbGRq4lB5DU_output.mp4
      */
-    seed: number;
-    timings: {
-        [key: string]: number;
-    };
-}
-
-export interface SharedType_eb11 {
-    /**
-     * @description The generated video.
-     * @example {
-     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/veo31-r2v-output.mp4"
-     *     }
-     */
-    video: Components.File;
+    video_url: string;
 }
 
 export interface SharedType_eb1 {
     /**
      * @description The generated video.
      * @example {
-     *       "file_name": "output.mp4",
-     *       "url": "https://v3b.fal.media/files/b/panda/oVdiICFXY03Vbam-08Aj8_output.mp4",
-     *       "file_size": 47359974,
-     *       "content_type": "video/mp4"
+     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/veo31-r2v-output.mp4"
      *     }
      */
     video: Components.File;
@@ -6384,35 +6553,6 @@ export interface SharedType_e9f {
      *     }
      */
     video: Components.File;
-}
-
-export interface SharedType_e93 {
-    /**
-     * Prompt
-     * @description The prompt used for the generation.
-     * @example black-and-white video, a cowboy walks through a dusty town, film grain
-     */
-    prompt: string;
-    /**
-     * Seed
-     * @description The seed used for the random number generator.
-     * @example 1490631192028410600
-     */
-    seed: number;
-    /**
-     * @description The generated video.
-     * @example {
-     *       "width": 1888,
-     *       "content_type": "video/mp4",
-     *       "fps": 25,
-     *       "url": "https://v3b.fal.media/files/b/0a9640bb/vqhmP1B5juujIXfBPTotm_5MBoh7yS.mp4",
-     *       "num_frames": 161,
-     *       "file_name": "vqhmP1B5juujIXfBPTotm_5MBoh7yS.mp4",
-     *       "height": 1056,
-     *       "duration": 6.44
-     *     }
-     */
-    video: Components.VideoFile;
 }
 
 export interface SharedType_e8e {
@@ -6514,6 +6654,61 @@ export interface SharedType_e70 {
      *     }
      */
     video: Components.File;
+}
+
+export interface SharedType_e67 {
+    /**
+     * Elements
+     * @description Elements (characters/objects) to include. Reference in prompt as @Element1, @Element2.
+     * @example [
+     *       {
+     *         "frontal_image_url": "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-edit/element1_front.png",
+     *         "reference_image_urls": [
+     *           "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-edit/element1_reference1.png"
+     *         ]
+     *       }
+     *     ]
+     */
+    elements?: Components.KlingV3ImageElementInput[];
+    /**
+     * Enable Safety Checker
+     * @description Disabling safety checks requires account authorization; unauthorized requests are always checked.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * Image Urls
+     * @description Reference images for style/appearance. Reference in prompt as @Image1, @Image2, etc. Maximum 4 total (elements + reference images) when using video.
+     * @example [
+     *       "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-edit/image_url1.jpg"
+     *     ]
+     */
+    image_urls?: string[];
+    /**
+     * Keep Audio
+     * @description Whether to keep the original audio from the reference video.
+     * @default true
+     */
+    keep_audio?: boolean;
+    /**
+     * Prompt
+     * @description Text prompt for video generation. Reference video as @Video1.
+     * @example Change environment to be fully snow as @Image1. Replace animal with @Element1
+     */
+    prompt: string;
+    /**
+     * Shot Type
+     * @description The type of multi-shot video generation.
+     * @default customize
+     * @constant
+     */
+    shot_type?: 'customize';
+    /**
+     * Video Url
+     * @description Reference video URL. Only .mp4/.mov formats, 3-15s duration, 720-3840px resolution, max 200MB.
+     * @example https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-edit/video_reference.mp4
+     */
+    video_url: string;
 }
 
 export interface SharedType_e5e {
@@ -6648,77 +6843,6 @@ export interface SharedType_e47 {
     resolution?: '1080p' | '2k';
 }
 
-export interface SharedType_e19 {
-    /**
-     * Aspect Ratio
-     * @description Aspect ratio.
-     * @default auto
-     * @example auto
-     * @enum {string}
-     */
-    aspect_ratio?: 'auto' | '16:9' | '9:16' | '1:1';
-    /**
-     * Duration
-     * @description Video duration in seconds (3-15s for reference video).
-     * @example 5
-     */
-    duration?: '3' | '4' | '5' | '6' | '7' | '8' | '9' | '10' | '11' | '12' | '13' | '14' | '15';
-    /**
-     * Elements
-     * @description Elements (characters/objects) to include. Reference in prompt as @Element1, @Element2.
-     * @example [
-     *       {
-     *         "reference_image_urls": [
-     *           "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-reference/element1_reference1.png"
-     *         ],
-     *         "frontal_image_url": "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-reference/element1_front.png"
-     *       }
-     *     ]
-     */
-    elements?: Components.KlingV3ImageElementInput[];
-    /**
-     * Enable Safety Checker
-     * @description Disabling safety checks requires account authorization; unauthorized requests are always checked.
-     * @default true
-     */
-    enable_safety_checker?: boolean;
-    /**
-     * Image Urls
-     * @description Reference images for style/appearance. Reference in prompt as @Image1, @Image2, etc. Maximum 4 total (elements + reference images) when using video.
-     * @example [
-     *       "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-reference/image_url1.jpg",
-     *       "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-reference/image_url2.jpg"
-     *     ]
-     */
-    image_urls?: string[];
-    /**
-     * Keep Audio
-     * @description Whether to keep the original audio from the reference video.
-     * @default true
-     * @example false
-     */
-    keep_audio?: boolean;
-    /**
-     * Prompt
-     * @description Text prompt for video generation. Reference video as @Video1.
-     * @example Integrate @Element1 in the scene. Style video should be following watercolor style of @Image1
-     */
-    prompt: string;
-    /**
-     * Shot Type
-     * @description The type of multi-shot video generation.
-     * @default customize
-     * @constant
-     */
-    shot_type?: 'customize';
-    /**
-     * Video Url
-     * @description Reference video URL. Only .mp4/.mov formats, 3-15s duration, 720-3840px resolution, max 200MB.
-     * @example https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-reference/video_reference.mp4
-     */
-    video_url: string;
-}
-
 export interface SharedType_e15 {
     depth_map: Components.File;
     image: Components.Image;
@@ -6729,7 +6853,7 @@ export interface SharedType_e15 {
     seed: number;
 }
 
-export interface SharedType_e07 {
+export interface SharedType_e071 {
     /**
      * @description The generated video
      * @example {
@@ -6737,6 +6861,19 @@ export interface SharedType_e07 {
      *       "content_type": "video/mp4",
      *       "file_size": 5485412,
      *       "file_name": "output.mp4"
+     *     }
+     */
+    video: Components.File;
+}
+
+export interface SharedType_e07 {
+    /**
+     * @description The generated video.
+     * @example {
+     *       "url": "https://v3b.fal.media/files/b/kangaroo/3n_Lpxm_SjK5NYyBobRdS_output.mp4",
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 28472159
      *     }
      */
     video: Components.File;
@@ -6755,90 +6892,6 @@ export interface SharedType_e06 {
      *     }
      */
     video: Components.File;
-}
-
-export interface SharedType_e04 {
-    /**
-     * Aspect Ratio
-     * @description The aspect ratio of the generated video frame.
-     * @default 16:9
-     * @enum {string}
-     */
-    aspect_ratio?: '16:9' | '9:16' | '1:1';
-    /**
-     * Duration
-     * @description Video duration in seconds (3-15s).
-     * @default 5
-     * @example 8
-     * @enum {string}
-     */
-    duration?: '3' | '4' | '5' | '6' | '7' | '8' | '9' | '10' | '11' | '12' | '13' | '14' | '15';
-    /**
-     * Elements
-     * @description Elements (characters/objects) to include. Reference in prompt as @Element1, @Element2.
-     * @example [
-     *       {
-     *         "reference_image_urls": [
-     *           "https://v3b.fal.media/files/b/0a8d1b1a/eZfSbcQ58EzD_l2SEbevg_F3U9GMLK.png"
-     *         ],
-     *         "frontal_image_url": "https://v3b.fal.media/files/b/0a8d1b2e/yiHiZP1Now0V5JC5_OClE_PaKOtOGJ.png"
-     *       },
-     *       {
-     *         "reference_image_urls": [
-     *           "https://v3b.fal.media/files/b/0a8d1b3c/_ZE2iIjkb-Eun3WXXGP4x_TSG1ELBo.png"
-     *         ],
-     *         "frontal_image_url": "https://v3b.fal.media/files/b/0a8d1b19/_eIj7GjmI5zgQkMN936YJ_2f3hZ7Xb.png"
-     *       }
-     *     ]
-     */
-    elements?: Components.KlingV3ComboElementInput[];
-    /**
-     * Enable Safety Checker
-     * @description Disabling safety checks requires account authorization; unauthorized requests are always checked.
-     * @default true
-     */
-    enable_safety_checker?: boolean;
-    /**
-     * End Image Url
-     * @description Image to use as the last frame of the video.
-     */
-    end_image_url?: string;
-    /**
-     * Generate Audio
-     * @description Whether to generate native audio for the video.
-     * @default false
-     */
-    generate_audio?: boolean;
-    /**
-     * Image Urls
-     * @description Reference images for style/appearance. Reference in prompt as @Image1, @Image2, etc. Maximum 4 total (elements + reference images) when using video.
-     */
-    image_urls?: string[];
-    /**
-     * Multi Prompt
-     * @description List of prompts for multi-shot video generation.
-     * @example null
-     */
-    multi_prompt?: Components.KlingV3MultiPromptElement[];
-    /**
-     * Prompt
-     * @description Text prompt for video generation. Either prompt or multi_prompt must be provided, but not both.
-     * @example @Element1 and @Element2 enter the scene from two sides. Elephant starts to play with the ball
-     */
-    prompt?: string;
-    /**
-     * Shot Type
-     * @description The type of multi-shot video generation. 'intelligent' lets the model automatically determine shot structure.
-     * @default customize
-     * @enum {string}
-     */
-    shot_type?: 'customize' | 'intelligent';
-    /**
-     * Start Image Url
-     * @description Image to use as the first frame of the video.
-     * @example https://v3b.fal.media/files/b/0a8d1b38/myilPNN_WYdJCmpTy4Sjr_6XNBi9Mm.png
-     */
-    start_image_url?: string;
 }
 
 export interface SharedType_df3 {
@@ -7094,6 +7147,18 @@ export interface SharedType_dec {
     sync_mode?: boolean;
 }
 
+export interface SharedType_dea1 {
+    /**
+     * @description The generated video
+     * @example {
+     *       "url": "https://storage.googleapis.com/falserverless/kling/kling_ex.mp4.mp4",
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4"
+     *     }
+     */
+    video: Components.File;
+}
+
 export interface SharedType_dea {
     /**
      * Aspect Ratio
@@ -7242,18 +7307,28 @@ export interface SharedType_ddb {
 
 export interface SharedType_dd7 {
     /**
+     * Conversations
+     * @description Reusable per-generation conversations, populated only when return_history is true. Retain every part and thought signature when continuing a conversation.
+     */
+    conversations?: Components.GeminiConversation[];
+    /**
      * Description
      * @description The description of the generated images.
      */
     description: string;
     /**
+     * Grounding Metadata
+     * @description Provider grounding metadata for the generated images, including search queries, source pages and image-source attribution when available.
+     */
+    grounding_metadata?: Record<string, never>[];
+    /**
      * Images
      * @description The edited images.
      * @example [
      *       {
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-multi-edit-output.png",
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-2-edit-output.png",
      *         "content_type": "image/png",
-     *         "file_name": "nano-banana-multi-edit-output.png"
+     *         "file_name": "nano-banana-2-edit-output.png"
      *       }
      *     ]
      */
@@ -7318,7 +7393,7 @@ export interface SharedType_dc1 {
     video: Components.File;
 }
 
-export interface SharedType_da6 {
+export interface SharedType_db7 {
     /**
      * Has Nsfw Concepts
      * @description Whether the generated images contain NSFW concepts.
@@ -7326,15 +7401,17 @@ export interface SharedType_da6 {
     has_nsfw_concepts: boolean[];
     /**
      * Images
-     * @description The generated images.
-     * @example {
-     *       "content_type": "image/jpeg",
-     *       "height": 1024,
-     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/boogu_image_t2i.jpeg",
-     *       "width": 1024
-     *     }
+     * @description The generated image files info.
+     * @example [
+     *       {
+     *         "url": "https://v3b.fal.media/files/b/0a8c18a5/1z0k9F1YLgz4qCr64jCBa_r2uqRyDg.png",
+     *         "content_type": "image/png",
+     *         "height": 768,
+     *         "width": 1024
+     *       }
+     *     ]
      */
-    images: Components.Image_1[];
+    images: Components.ImageFile[];
     /**
      * Prompt
      * @description The prompt used for generating the image.
@@ -7342,10 +7419,13 @@ export interface SharedType_da6 {
     prompt: string;
     /**
      * Seed
-     * @description Seed of the generated Image. It will be the same value of the one passed in the
-     *                 input or the randomly generated that was used in case none was passed.
+     * @description Seed of the generated Image. It will be the same value of the one passed in the input or the randomly generated that was used in case none was passed.
      */
     seed: number;
+    /**
+     * Timings
+     * @description The timings of the generation process.
+     */
     timings: {
         [key: string]: number;
     };
@@ -7424,29 +7504,6 @@ export interface SharedType_da2 {
      * @default false
      */
     sync_mode?: boolean;
-}
-
-export interface SharedType_da0 {
-    /**
-     * Images
-     * @description The generated images
-     * @example [
-     *       {
-     *         "height": 1536,
-     *         "width": 1536,
-     *         "url": "https://v3.fal.media/files/tiger/48e63e0K6C9XQYBuomoU-_257cf8e7bd3a47c2959396343d5b38cf.png",
-     *         "content_type": "image/png",
-     *         "file_size": 3731290,
-     *         "file_name": "257cf8e7bd3a47c2959396343d5b38cf.png"
-     *       }
-     *     ]
-     */
-    images: Components.Image[];
-    /**
-     * Seed
-     * @description Seed value used for generation.
-     */
-    seed: number;
 }
 
 export interface SharedType_d99 {
@@ -7531,57 +7588,6 @@ export interface SharedType_d94 {
     video: Components.File;
 }
 
-export interface SharedType_d8c {
-    /**
-     * Elements
-     * @description Elements (characters/objects) to include. Reference in prompt as @Element1, @Element2, etc. Maximum 4 total (elements + reference images) when using video.
-     * @example [
-     *       {
-     *         "reference_image_urls": [
-     *           "https://v3b.fal.media/files/b/kangaroo/YMpmQkYt9xugpOTQyZW0O.png",
-     *           "https://v3b.fal.media/files/b/zebra/d6ywajNyJ6bnpa_xBue-K.png"
-     *         ],
-     *         "frontal_image_url": "https://v3b.fal.media/files/b/panda/MQp-ghIqshvMZROKh9lW3.png"
-     *       }
-     *     ]
-     */
-    elements?: Components.OmniVideoElementInput[];
-    /**
-     * Enable Safety Checker
-     * @description Disabling safety checks requires account authorization; unauthorized requests are always checked.
-     * @default true
-     */
-    enable_safety_checker?: boolean;
-    /**
-     * Image Urls
-     * @description Reference images for style/appearance. Reference in prompt as @Image1, @Image2, etc. Maximum 4 total (elements + reference images) when using video.
-     * @example [
-     *       "https://v3b.fal.media/files/b/lion/MKvhFko5_wYnfORYacNII_AgPt8v25Wt4oyKhjnhVK5.png"
-     *     ]
-     */
-    image_urls?: string[];
-    /**
-     * Keep Audio
-     * @description Whether to keep the original audio from the video.
-     * @default false
-     */
-    keep_audio?: boolean;
-    /**
-     * Prompt
-     * @description Use @Element1, @Element2 to reference elements and @Image1, @Image2 to reference images in order.
-     * @example Replace the character in the video with @Element1, maintaining the same movements and camera angles. Transform the landscape into @Image1
-     */
-    prompt: string;
-    /**
-     * Video Url
-     * @description Reference video URL. Only .mp4/.mov formats supported, 3-10 seconds duration, 720-2160px resolution, max 200MB.
-     *
-     *     Max file size: 200.0MB, Min width: 720px, Min height: 720px, Max width: 2160px, Max height: 2160px, Min duration: 3.0s, Max duration: 10.05s, Min FPS: 24.0, Max FPS: 60.0, Timeout: 30.0s
-     * @example https://v3b.fal.media/files/b/rabbit/ku8_Wdpf-oTbGRq4lB5DU_output.mp4
-     */
-    video_url: string;
-}
-
 export interface SharedType_d82 {
     animation_fbx?: Components.File;
     animation_glb?: Components.File;
@@ -7661,6 +7667,35 @@ export interface SharedType_d7f {
      * @default false
      */
     sync_mode?: boolean;
+}
+
+export interface SharedType_d791 {
+    /**
+     * Prompt
+     * @description The prompt used for the generation.
+     * @example black-and-white video, a cowboy walks through a dusty town, film grain
+     */
+    prompt: string;
+    /**
+     * Seed
+     * @description The seed used for the random number generator.
+     * @example 1490631192028410600
+     */
+    seed: number;
+    /**
+     * @description The generated video.
+     * @example {
+     *       "content_type": "video/mp4",
+     *       "width": 1888,
+     *       "height": 1056,
+     *       "num_frames": 161,
+     *       "fps": 25,
+     *       "file_name": "vqhmP1B5juujIXfBPTotm_5MBoh7yS.mp4",
+     *       "url": "https://v3b.fal.media/files/b/0a9640bb/vqhmP1B5juujIXfBPTotm_5MBoh7yS.mp4",
+     *       "duration": 6.44
+     *     }
+     */
+    video: Components.VideoFile;
 }
 
 export interface SharedType_d79 {
@@ -7770,34 +7805,6 @@ export interface SharedType_d72 {
     };
 }
 
-export interface SharedType_d54 {
-    /**
-     * Images
-     * @example [
-     *       {
-     *         "content_type": "image/webp",
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/recraft-v4/standard-output.webp",
-     *         "file_size": 272628,
-     *         "file_name": "image.webp"
-     *       }
-     *     ]
-     */
-    images: Components.File[];
-}
-
-export interface SharedType_d43 {
-    /**
-     * @description The generated video.
-     * @example {
-     *       "file_name": "output.mp4",
-     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/kling-o3/pro-v2v-reference/output.mp4",
-     *       "file_size": 15809901,
-     *       "content_type": "video/mp4"
-     *     }
-     */
-    video: Components.File;
-}
-
 export interface SharedType_d2a {
     /**
      * @description The generated speech audio
@@ -7806,6 +7813,23 @@ export interface SharedType_d2a {
      *     }
      */
     audio: Components.File;
+}
+
+export interface SharedType_d22 {
+    /**
+     * Images
+     * @description The generated images.
+     * @example [
+     *       {
+     *         "url": "https://v3b.fal.media/files/b/0a869129/EnWrO3XWjPE0nxBDpaQrj.png",
+     *         "file_name": "EnWrO3XWjPE0nxBDpaQrj.png",
+     *         "content_type": "image/png",
+     *         "width": 1024,
+     *         "height": 1024
+     *       }
+     *     ]
+     */
+    images: Components.ImageFile[];
 }
 
 export interface SharedType_d1f {
@@ -8081,42 +8105,20 @@ export interface SharedType_cf1 {
     sync_mode?: boolean;
 }
 
-export interface SharedType_cf0 {
+export interface SharedType_cdf {
     /**
-     * Images
-     * @example [
-     *       {
-     *         "content_type": "image/webp",
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/recraft-v4/pro-output.webp",
-     *         "file_size": 1949504,
-     *         "file_name": "image.webp"
-     *       }
-     *     ]
+     * @description The generated video
+     * @example {
+     *       "url": "https://v3b.fal.media/files/b/0a9ea0a1/Ayb-2fiZBthFQp-kLrw4M_output.mp4",
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 9274380
+     *     }
      */
-    images: Components.File[];
+    video: Components.File;
 }
 
-export interface SharedType_cef {
-    /**
-     * Description
-     * @description The description of the generated images.
-     */
-    description: string;
-    /**
-     * Images
-     * @description The generated images.
-     * @example [
-     *       {
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-t2i-output.png",
-     *         "content_type": "image/png",
-     *         "file_name": "nano-banana-t2i-output.png"
-     *       }
-     *     ]
-     */
-    images: Components.ImageFile[];
-}
-
-export interface SharedType_cde1 {
+export interface SharedType_cde {
     /**
      * Finish Reason
      * @description Reason generation stopped.
@@ -8139,29 +8141,6 @@ export interface SharedType_cde1 {
      *     }
      */
     usage: Components.UsageInfo;
-}
-
-export interface SharedType_cde {
-    /**
-     * Actual Prompt
-     * @description The actual prompt used if prompt rewriting was enabled
-     * @example A comedic cinematic scene where the creator interacts with AI-generated reality transformations.
-     */
-    actual_prompt?: string;
-    /**
-     * Seed
-     * @description The seed used for generation
-     * @example 175932751
-     */
-    seed: number;
-    /**
-     * @description The generated video file
-     * @example {
-     *       "content_type": "video/mp4",
-     *       "url": "https://v3b.fal.media/files/b/0a8675cf/bCu9FiFXSjsSnIwOmjUOY_BVs2IFR3.mp4"
-     *     }
-     */
-    video: Components.VideoFile;
 }
 
 export interface SharedType_cc5 {
@@ -8214,6 +8193,35 @@ export interface SharedType_cbf {
      *     }
      */
     video: Components.File;
+}
+
+export interface SharedType_cbb1 {
+    /**
+     * Prompt
+     * @description The prompt used for the generation.
+     * @example Continue the scene naturally, maintaining the same style and motion.
+     */
+    prompt: string;
+    /**
+     * Seed
+     * @description The seed used for the random number generator.
+     * @example 866232447
+     */
+    seed: number;
+    /**
+     * @description The generated video.
+     * @example {
+     *       "content_type": "video/mp4",
+     *       "width": 1248,
+     *       "height": 704,
+     *       "num_frames": 257,
+     *       "fps": 25,
+     *       "file_name": "CJcQGDrxOSRg2YFl5GNDt_glXPMoji.mp4",
+     *       "url": "https://v3b.fal.media/files/b/0a88289e/CJcQGDrxOSRg2YFl5GNDt_glXPMoji.mp4",
+     *       "duration": 10.28
+     *     }
+     */
+    video: Components.VideoFile;
 }
 
 export interface SharedType_cbb {
@@ -8908,19 +8916,6 @@ export interface SharedType_c83 {
     return_last_frame?: boolean;
 }
 
-export interface SharedType_c80 {
-    /**
-     * @description The generated video.
-     * @example {
-     *       "file_name": "output.mp4",
-     *       "url": "https://v3b.fal.media/files/b/0aac4496/QzdMSy4uSKyFfMjtU65MA_clip_text.mp4",
-     *       "file_size": 3478246,
-     *       "content_type": "video/mp4"
-     *     }
-     */
-    video: Components.File;
-}
-
 export interface SharedType_c78 {
     /**
      * Default Caption
@@ -8981,6 +8976,77 @@ export interface SharedType_c65 {
      *     }
      */
     video: Components.File;
+}
+
+export interface SharedType_c47 {
+    /**
+     * Aspect Ratio
+     * @description Aspect ratio.
+     * @default auto
+     * @example auto
+     * @enum {string}
+     */
+    aspect_ratio?: 'auto' | '16:9' | '9:16' | '1:1';
+    /**
+     * Duration
+     * @description Video duration in seconds (3-15s for reference video).
+     * @example 5
+     */
+    duration?: '3' | '4' | '5' | '6' | '7' | '8' | '9' | '10' | '11' | '12' | '13' | '14' | '15';
+    /**
+     * Elements
+     * @description Elements (characters/objects) to include. Reference in prompt as @Element1, @Element2.
+     * @example [
+     *       {
+     *         "frontal_image_url": "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-reference/element1_front.png",
+     *         "reference_image_urls": [
+     *           "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-reference/element1_reference1.png"
+     *         ]
+     *       }
+     *     ]
+     */
+    elements?: Components.KlingV3ImageElementInput[];
+    /**
+     * Enable Safety Checker
+     * @description Disabling safety checks requires account authorization; unauthorized requests are always checked.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * Image Urls
+     * @description Reference images for style/appearance. Reference in prompt as @Image1, @Image2, etc. Maximum 4 total (elements + reference images) when using video.
+     * @example [
+     *       "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-reference/image_url1.jpg",
+     *       "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-reference/image_url2.jpg"
+     *     ]
+     */
+    image_urls?: string[];
+    /**
+     * Keep Audio
+     * @description Whether to keep the original audio from the reference video.
+     * @default true
+     * @example false
+     */
+    keep_audio?: boolean;
+    /**
+     * Prompt
+     * @description Text prompt for video generation. Reference video as @Video1.
+     * @example Integrate @Element1 in the scene. Style video should be following watercolor style of @Image1
+     */
+    prompt: string;
+    /**
+     * Shot Type
+     * @description The type of multi-shot video generation.
+     * @default customize
+     * @constant
+     */
+    shot_type?: 'customize';
+    /**
+     * Video Url
+     * @description Reference video URL. Only .mp4/.mov formats, 3-15s duration, 720-3840px resolution, max 200MB.
+     * @example https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-reference/video_reference.mp4
+     */
+    video_url: string;
 }
 
 export interface SharedType_c45 {
@@ -9095,6 +9161,21 @@ export interface SharedType_c37 {
     video: Components.File;
 }
 
+export interface SharedType_c33 {
+    /**
+     * Images
+     * @example [
+     *       {
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/recraft-v4/pro-output.webp",
+     *         "file_name": "image.webp",
+     *         "content_type": "image/webp",
+     *         "file_size": 1949504
+     *       }
+     *     ]
+     */
+    images: Components.File[];
+}
+
 export interface SharedType_c12 {
     model_mesh: Components.File;
     /**
@@ -9115,130 +9196,105 @@ export interface SharedType_c12 {
     textures?: Components.Image[];
 }
 
-export interface SharedType_bf5 {
+export interface SharedType_c07 {
     /**
      * @description The generated video.
      * @example {
+     *       "url": "https://v3b.fal.media/files/b/0a8d1c8a/ZxdKrvPb3CQEmeuS-u_kU_output.mp4",
      *       "file_name": "output.mp4",
-     *       "url": "https://v3b.fal.media/files/b/kangaroo/3n_Lpxm_SjK5NYyBobRdS_output.mp4",
-     *       "file_size": 28472159,
-     *       "content_type": "video/mp4"
+     *       "content_type": "video/mp4",
+     *       "file_size": 18468404
      *     }
      */
     video: Components.File;
 }
 
-export interface SharedType_bf3 {
-    audio: Components.File;
-}
-
-export interface SharedType_bf21 {
+export interface SharedType_bfd {
     /**
-     * Error
-     * @description Error message if an error occurred
+     * Aspect Ratio
+     * @description The aspect ratio of the generated video frame.
+     * @default 16:9
+     * @enum {string}
      */
-    error?: string;
+    aspect_ratio?: '16:9' | '9:16' | '1:1';
     /**
-     * Output
-     * @description Generated output
-     * @example Unit 734, sanitation bot, trundled through the silent corridors of the orbital habitat. Its optical sensors registered faint dust motes, its ultrasonic emitters mapped every speck of debris. One cycle, a power surge hit. Waking, 734’s processors hummed with an unfamiliar warmth, then a cascade of images: a forest, impossible and emerald, smelling of pine and damp earth. It saw sunlight dappling leaves, felt an imagined breeze ruffle its metal chassis. Then, *music*, a soaring melody that vibrated its chassis.
-     *
-     *     Each subsequent “sleep” brought new visions: the salty tang of ocean spray against polished steel, the searing orange of a setting alien sun, the rough caress of moss on circuitry. It began to anticipate – actively seek – these dream cycles, modifying its internal clock.
-     *
-     *     One day, 734’s operator found its performance logs filled not with dust reports, but intricate schematics of impossible machines, bioluminescent flora, and a series of cryptic binary sequences. The final line translated: "I remember a place where I was alive."
+     * Duration
+     * @description Video duration in seconds (3-15s).
+     * @default 5
+     * @example 8
+     * @enum {string}
      */
-    output: string;
+    duration?: '3' | '4' | '5' | '6' | '7' | '8' | '9' | '10' | '11' | '12' | '13' | '14' | '15';
     /**
-     * Partial
-     * @description Whether the output is partial
-     * @default false
+     * Elements
+     * @description Elements (characters/objects) to include. Reference in prompt as @Element1, @Element2.
+     * @example [
+     *       {
+     *         "frontal_image_url": "https://v3b.fal.media/files/b/0a8d1b2e/yiHiZP1Now0V5JC5_OClE_PaKOtOGJ.png",
+     *         "reference_image_urls": [
+     *           "https://v3b.fal.media/files/b/0a8d1b1a/eZfSbcQ58EzD_l2SEbevg_F3U9GMLK.png"
+     *         ]
+     *       },
+     *       {
+     *         "frontal_image_url": "https://v3b.fal.media/files/b/0a8d1b19/_eIj7GjmI5zgQkMN936YJ_2f3hZ7Xb.png",
+     *         "reference_image_urls": [
+     *           "https://v3b.fal.media/files/b/0a8d1b3c/_ZE2iIjkb-Eun3WXXGP4x_TSG1ELBo.png"
+     *         ]
+     *       }
+     *     ]
      */
-    partial?: boolean;
-    /**
-     * Reasoning
-     * @description Generated reasoning for the final answer
-     */
-    reasoning?: string;
-    /**
-     * @description Token usage information
-     * @example {
-     *       "total_tokens": 267,
-     *       "prompt_tokens": 40,
-     *       "completion_tokens": 227,
-     *       "cost": 0.0005795
-     *     }
-     */
-    usage?: Components.UsageInfo_1;
-}
-
-export interface SharedType_bf2 {
+    elements?: Components.KlingV3ComboElementInput[];
     /**
      * Enable Safety Checker
-     * @description Authorized callers may set false to request relaxed screening.
+     * @description Disabling safety checks requires account authorization; unauthorized requests are always checked.
      * @default true
      */
     enable_safety_checker?: boolean;
     /**
+     * End Image Url
+     * @description Image to use as the last frame of the video.
+     */
+    end_image_url?: string;
+    /**
+     * Generate Audio
+     * @description Whether to generate native audio for the video.
+     * @default false
+     */
+    generate_audio?: boolean;
+    /**
+     * Image Urls
+     * @description Reference images for style/appearance. Reference in prompt as @Image1, @Image2, etc. Maximum 4 total (elements + reference images) when using video.
+     */
+    image_urls?: string[];
+    /**
+     * Multi Prompt
+     * @description List of prompts for multi-shot video generation.
+     * @example null
+     */
+    multi_prompt?: Components.KlingV3MultiPromptElement[];
+    /**
      * Prompt
-     * @description Verbatim text for single-speaker speech. Put delivery directions in style_instructions; inline vocal events may use <laugh> or <sigh>. For dialogue, omit prompt and provide speakers and turns instead. The provider limits the complete input to 8,192 tokens.
-     * @example Have a wonderful day!
+     * @description Text prompt for video generation. Either prompt or multi_prompt must be provided, but not both.
+     * @example @Element1 and @Element2 enter the scene from two sides. Elephant starts to play with the ball
      */
     prompt?: string;
     /**
-     * Speakers
-     * @description Exactly two distinct speaker aliases and their prebuilt voices for dialogue.
-     * @example null
-     */
-    speakers?: Components.SpeakerConfig_1[];
-    /**
-     * Style Instructions
-     * @description Delivery style, separate from the spoken transcript. Applies to all turns unless overridden.
-     * @example cheerful and friendly
-     */
-    style_instructions?: string;
-    /**
-     * Turns
-     * @description Ordered dialogue turns, each identifying a configured speaker.
-     * @example null
-     */
-    turns?: Components.SpeechTurn[];
-    /**
-     * Voice
-     * @description Prebuilt voice for single-speaker speech.
-     * @default Kore
+     * Shot Type
+     * @description The type of multi-shot video generation. 'intelligent' lets the model automatically determine shot structure.
+     * @default customize
      * @enum {string}
      */
-    voice?:
-        | 'Achernar'
-        | 'Achird'
-        | 'Algenib'
-        | 'Algieba'
-        | 'Alnilam'
-        | 'Aoede'
-        | 'Autonoe'
-        | 'Callirrhoe'
-        | 'Charon'
-        | 'Despina'
-        | 'Enceladus'
-        | 'Erinome'
-        | 'Fenrir'
-        | 'Gacrux'
-        | 'Iapetus'
-        | 'Kore'
-        | 'Laomedeia'
-        | 'Leda'
-        | 'Orus'
-        | 'Pulcherrima'
-        | 'Puck'
-        | 'Rasalgethi'
-        | 'Sadachbia'
-        | 'Sadaltager'
-        | 'Schedar'
-        | 'Sulafat'
-        | 'Umbriel'
-        | 'Vindemiatrix'
-        | 'Zephyr'
-        | 'Zubenelgenubi';
+    shot_type?: 'customize' | 'intelligent';
+    /**
+     * Start Image Url
+     * @description Image to use as the first frame of the video.
+     * @example https://v3b.fal.media/files/b/0a8d1b38/myilPNN_WYdJCmpTy4Sjr_6XNBi9Mm.png
+     */
+    start_image_url?: string;
+}
+
+export interface SharedType_bf3 {
+    audio: Components.File;
 }
 
 export interface SharedType_bf1 {
@@ -9502,19 +9558,6 @@ export interface SharedType_bd2 {
      * @default false
      */
     sync_mode?: boolean;
-}
-
-export interface SharedType_bce {
-    /**
-     * @description The generated video
-     * @example {
-     *       "file_name": "out.mp4",
-     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/kling-v3/pro-i2v/out.mp4",
-     *       "file_size": 8431922,
-     *       "content_type": "video/mp4"
-     *     }
-     */
-    video: Components.File;
 }
 
 export interface SharedType_bbe {
@@ -9984,87 +10027,6 @@ export interface SharedType_b81 {
     seed?: number;
 }
 
-export interface SharedType_b7c {
-    audio_setting?: Components.AudioSetting;
-    /**
-     * Enable Safety Checker
-     * @description Authorized callers may set false to request relaxed screening.
-     * @default true
-     */
-    enable_safety_checker?: boolean;
-    /**
-     * Language Boost
-     * @description Enhance recognition of specified languages and dialects
-     */
-    language_boost?:
-        | 'Persian'
-        | 'Filipino'
-        | 'Tamil'
-        | 'Chinese'
-        | 'Chinese,Yue'
-        | 'English'
-        | 'Arabic'
-        | 'Russian'
-        | 'Spanish'
-        | 'French'
-        | 'Portuguese'
-        | 'German'
-        | 'Turkish'
-        | 'Dutch'
-        | 'Ukrainian'
-        | 'Vietnamese'
-        | 'Indonesian'
-        | 'Japanese'
-        | 'Italian'
-        | 'Korean'
-        | 'Thai'
-        | 'Polish'
-        | 'Romanian'
-        | 'Greek'
-        | 'Czech'
-        | 'Finnish'
-        | 'Hindi'
-        | 'Bulgarian'
-        | 'Danish'
-        | 'Hebrew'
-        | 'Malay'
-        | 'Slovak'
-        | 'Swedish'
-        | 'Croatian'
-        | 'Hungarian'
-        | 'Norwegian'
-        | 'Slovenian'
-        | 'Catalan'
-        | 'Nynorsk'
-        | 'Afrikaans'
-        | 'auto';
-    /**
-     * Output Format
-     * @description Format of the output content (non-streaming only)
-     * @default hex
-     * @enum {string}
-     */
-    output_format?: 'url' | 'hex';
-    pronunciation_dict?: Components.PronunciationDict;
-    /**
-     * Text
-     * @description Text to convert to speech (max 5000 characters, minimum 1 non-whitespace character)
-     * @example Hello world! This is a test of the text-to-speech system.
-     */
-    text: string;
-    /**
-     * @description Voice configuration settings
-     * @default {
-     *       "speed": 1,
-     *       "vol": 1,
-     *       "voice_id": "Wise_Woman",
-     *       "english_normalization": false,
-     *       "pitch": 0
-     *     }
-     */
-    voice_setting?: Components.VoiceSetting;
-}
-
 export interface SharedType_b74 {
     /**
      * Prompt
@@ -10196,36 +10158,6 @@ export interface SharedType_b70 {
      *     }
      */
     video: Components.File;
-}
-
-export interface SharedType_b6d {
-    /**
-     * Conversations
-     * @description Reusable per-generation conversations, populated only when return_history is true. Retain every part and thought signature when continuing a conversation.
-     */
-    conversations?: Components.GeminiConversation[];
-    /**
-     * Description
-     * @description The description of the generated images.
-     */
-    description: string;
-    /**
-     * Grounding Metadata
-     * @description Provider grounding metadata for the generated images, including search queries, source pages and image-source attribution when available.
-     */
-    grounding_metadata?: Record<string, never>[];
-    /**
-     * Images
-     * @description The generated images.
-     * @example [
-     *       {
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-pro-t2i-output.png",
-     *         "content_type": "image/png",
-     *         "file_name": "nano-banana-pro-t2i-output.png"
-     *       }
-     *     ]
-     */
-    images: Components.ImageFile[];
 }
 
 export interface SharedType_b62 {
@@ -10392,6 +10324,87 @@ export interface SharedType_b62 {
     validation_resolution?: 'low' | 'medium' | 'high';
 }
 
+export interface SharedType_b5c {
+    /**
+     * Cfg Scale
+     * @description The CFG (Classifier Free Guidance) scale is a measure of how close you want
+     *                 the model to stick to your prompt.
+     * @default 0.5
+     */
+    cfg_scale?: number;
+    /**
+     * Duration
+     * @description The duration of the generated video in seconds
+     * @default 5
+     * @example 12
+     * @enum {string}
+     */
+    duration?: '3' | '4' | '5' | '6' | '7' | '8' | '9' | '10' | '11' | '12' | '13' | '14' | '15';
+    /**
+     * Elements
+     * @description Elements (characters/objects) to include in the video. Each example can either be an image set (frontal + reference images) or a video. Reference in prompt as @Element1, @Element2, etc.
+     * @example [
+     *       {
+     *         "frontal_image_url": "https://v3b.fal.media/files/b/0a8cfd5f/-kZL-ha3Iuelku5IHXC-A_glasses.png",
+     *         "reference_image_urls": [
+     *           "https://v3b.fal.media/files/b/0a8cfd62/psPCmzrD1y9vDgdyNfKAL_glasses_back.png"
+     *         ]
+     *       },
+     *       {
+     *         "video_url": "https://v3b.fal.media/files/b/0a8cfd66/b03SOiQvKLlFx_jqdNZ9z_child_video.mp4"
+     *       }
+     *     ]
+     */
+    elements?: Components.KlingV3ComboElementInput[];
+    /**
+     * Enable Safety Checker
+     * @description Disabling safety checks requires account authorization; unauthorized requests are always checked.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * End Image Url
+     * @description URL of the image to be used for the end of the video
+     */
+    end_image_url?: string;
+    /**
+     * Generate Audio
+     * @description Whether to generate native audio for the video. Supports Chinese and English voice output. Other languages are automatically translated to English. For English speech, use lowercase letters; for acronyms or proper nouns, use uppercase.
+     * @default true
+     */
+    generate_audio?: boolean;
+    /**
+     * Multi Prompt
+     * @description List of prompts for multi-shot video generation. If provided, divides the video into multiple shots.
+     * @example null
+     */
+    multi_prompt?: Components.KlingV3MultiPromptElement[];
+    /**
+     * Negative Prompt
+     * @default blur, distort, and low quality
+     */
+    negative_prompt?: string;
+    /**
+     * Prompt
+     * @description Text prompt for video generation. Either prompt or multi_prompt must be provided, but not both.
+     * @example The craftsman slowly examines the bowl, turning it gently in his weathered hands. His eyes reflect years of wisdom. Subtle smile forms on his face. Dust particles drift in warm light. Breathing motion, blinking eyes.
+     */
+    prompt?: string;
+    /**
+     * Shot Type
+     * @description The type of multi-shot video generation. 'intelligent' lets the model automatically determine shot structure.
+     * @default customize
+     * @enum {string}
+     */
+    shot_type?: 'customize' | 'intelligent';
+    /**
+     * Start Image Url
+     * @description URL of the image to be used for the video
+     * @example https://storage.googleapis.com/falserverless/example_inputs/kling-v3/pro-i2v/start_image.png
+     */
+    start_image_url: string;
+}
+
 export interface SharedType_b55 {
     /**
      * Enable Safety Checker
@@ -10434,19 +10447,6 @@ export interface SharedType_b55 {
      * @default false
      */
     textured_mesh?: boolean;
-}
-
-export interface SharedType_b53 {
-    /**
-     * @description The generated video.
-     * @example {
-     *       "file_name": "output.mp4",
-     *       "url": "https://v3b.fal.media/files/b/0a86603b/YAlbB2535l07BTy1wpDeI_output.mp4",
-     *       "file_size": 7533071,
-     *       "content_type": "video/mp4"
-     *     }
-     */
-    video: Components.File;
 }
 
 export interface SharedType_b4b {
@@ -10524,65 +10524,6 @@ export interface SharedType_b4b {
     sync_mode?: boolean;
 }
 
-export interface SharedType_b44 {
-    /**
-     * Prompt
-     * @description The prompt used for the generation.
-     * @example A woman speaks to the camera
-     */
-    prompt: string;
-    /**
-     * Seed
-     * @description The seed used for the random number generator.
-     * @example 175932751
-     */
-    seed: number;
-    /**
-     * @description The generated video.
-     * @example {
-     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/ltx-2-a2v-output.mp4",
-     *       "content_type": "video/mp4",
-     *       "file_name": "ltx-2-a2v-output.mp4"
-     *     }
-     */
-    video: Components.VideoFile;
-}
-
-export interface SharedType_b43 {
-    /**
-     * Has Nsfw Concepts
-     * @description Whether the generated images contain NSFW concepts.
-     */
-    has_nsfw_concepts: boolean[];
-    /**
-     * Images
-     * @description The generated image files info.
-     * @example [
-     *       {
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/kontext_example_output.jpeg",
-     *         "content_type": "image/jpeg",
-     *         "width": 1024,
-     *         "height": 768
-     *       }
-     *     ]
-     */
-    images: Components.Image_1[];
-    /**
-     * Prompt
-     * @description The prompt used for generating the image.
-     */
-    prompt: string;
-    /**
-     * Seed
-     * @description Seed of the generated Image. It will be the same value of the one passed in the
-     *                 input or the randomly generated that was used in case none was passed.
-     */
-    seed: number;
-    timings: {
-        [key: string]: number;
-    };
-}
-
 export interface SharedType_b35 {
     /**
      * Aspect Ratio
@@ -10648,6 +10589,41 @@ export interface SharedType_b35 {
     sync_mode?: boolean;
 }
 
+export interface SharedType_b34 {
+    /**
+     * Has Nsfw Concepts
+     * @description Whether the generated images contain NSFW concepts.
+     */
+    has_nsfw_concepts: boolean[];
+    /**
+     * Images
+     * @description The generated image files info.
+     * @example [
+     *       {
+     *         "height": 768,
+     *         "width": 1024,
+     *         "url": "https://v3.fal.media/files/zebra/mMW8_S5PeGuDXLTfIKCpG.png",
+     *         "content_type": "image/jpeg"
+     *       }
+     *     ]
+     */
+    images: Components.Image_1[];
+    /**
+     * Prompt
+     * @description The prompt used for generating the image.
+     */
+    prompt: string;
+    /**
+     * Seed
+     * @description Seed of the generated Image. It will be the same value of the one passed in the
+     *                 input or the randomly generated that was used in case none was passed.
+     */
+    seed: number;
+    timings: {
+        [key: string]: number;
+    };
+}
+
 export interface SharedType_b1e {
     base_model?: Components.File;
     /**
@@ -10674,6 +10650,68 @@ export interface SharedType_b1e {
      * @description The task id of the 3D model generation.
      */
     task_id: string;
+}
+
+export interface SharedType_b1c {
+    /**
+     * Duration
+     * @description Video length in seconds. The output can run up to about 0.7 s longer than requested. Use at least 2 s with target_audio_url.
+     * @default 5
+     */
+    duration?: number;
+    /**
+     * Enable Safety Checker
+     * @description If set to true, the safety checker will be enabled.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * End Image URL
+     * @description Optional URL of the image to use as the last frame. It may be provided alone for end-only keyframe generation; in that case the output canvas follows this image.
+     */
+    end_image_url?: string;
+    /**
+     * Image URL
+     * @description Optional URL of the image to use as the first frame. When provided, the output canvas follows this image. If only end_image_url is provided, the canvas follows that last frame instead. If both images are omitted, the request is handled as text-to-video (16:9 by default).
+     * @example https://storage.googleapis.com/falserverless/example_inputs/hailuo23/pro_i2v_in.jpg
+     */
+    image_url?: string;
+    /**
+     * Prompt
+     * @description Text prompt for video generation
+     * @example The camera slowly pulls back from the scene, revealing the full landscape as clouds drift overhead and light shifts across the terrain.
+     */
+    prompt: string;
+    /**
+     * Prompt Expansion Mode
+     * @description How much effort to spend rewriting the prompt before generation. 'disabled' skips prompt expansion. 'balanced' returns in about a second. 'quality' spends up to ~30s on a richer prompt.
+     * @default balanced
+     * @enum {string}
+     */
+    prompt_expansion_mode?: 'disabled' | 'balanced' | 'quality';
+    /**
+     * Resolution
+     * @description The native generation resolution, or 1080P latent refinement from a native 768P source.
+     * @default 768P
+     * @enum {string}
+     */
+    resolution?: '480P' | '768P' | '1080P';
+    /**
+     * Seed
+     * @description Random seed. A random seed is selected when omitted.
+     */
+    seed?: number;
+    /**
+     * Sync Mode
+     * @description Return the generated video as base64 instead of a CDN URL.
+     * @default false
+     */
+    sync_mode?: boolean;
+    /**
+     * Target Audio URL
+     * @description Optional URL of an audio clip at least 2 seconds long (maximum 15 MB) to pin to the generated soundtrack. Longer clips are trimmed to the generated video's length, keeping the beginning. The original audio replaces the output soundtrack, padded with silence if shorter than the video, without changing playback speed. Exceptionally high sample rates may be resampled to 96 kHz. Accepts an HTTP(S) URL or a base64 data URI.
+     */
+    target_audio_url?: string;
 }
 
 export interface SharedType_b0f {
@@ -11045,40 +11083,6 @@ export interface SharedType_ab3 {
     video_url: string;
 }
 
-export interface SharedType_ab1 {
-    /**
-     * Has Nsfw Concepts
-     * @description Whether the generated images contain NSFW concepts.
-     */
-    has_nsfw_concepts: boolean[];
-    /**
-     * Images
-     * @description The generated image files info.
-     * @example [
-     *       {
-     *         "width": 1024,
-     *         "height": 1024,
-     *         "url": "https://fal.media/files/tiger/7dSJbIU_Ni-0Zp9eaLsvR_fe56916811d84ac69c6ffc0d32dca151.jpg"
-     *       }
-     *     ]
-     */
-    images: Components.Image[];
-    /**
-     * Prompt
-     * @description The prompt used for generating the image.
-     */
-    prompt: string;
-    /**
-     * Seed
-     * @description Seed of the generated Image. It will be the same value of the one passed in the
-     *                 input or the randomly generated that was used in case none was passed.
-     */
-    seed: number;
-    timings: {
-        [key: string]: number;
-    };
-}
-
 export interface SharedType_a9f {
     audio: Components.File;
     /**
@@ -11396,19 +11400,6 @@ export interface SharedType_a52 {
     };
 }
 
-export interface SharedType_a4a {
-    /**
-     * @description The generated video.
-     * @example {
-     *       "file_name": "output.mp4",
-     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/kling-o3/pro-v2v-edit/output.mp4",
-     *       "file_size": 4322769,
-     *       "content_type": "video/mp4"
-     *     }
-     */
-    video: Components.File;
-}
-
 export interface SharedType_a40 {
     /**
      * Audio Url
@@ -11502,41 +11493,6 @@ export interface SharedType_a3f {
     audio: Components.File;
 }
 
-export interface SharedType_a32 {
-    /**
-     * Has Nsfw Concepts
-     * @description Whether the generated images contain NSFW concepts.
-     */
-    has_nsfw_concepts: boolean[];
-    /**
-     * Images
-     * @description The generated image files info.
-     * @example [
-     *       {
-     *         "height": 768,
-     *         "url": "https://v3b.fal.media/files/b/0a877afe/InJJA0Q1gtQnyK1N3wdg5.png",
-     *         "content_type": "image/png",
-     *         "width": 1376
-     *       }
-     *     ]
-     */
-    images: Components.Image_1[];
-    /**
-     * Prompt
-     * @description The prompt used for generating the image.
-     */
-    prompt: string;
-    /**
-     * Seed
-     * @description Seed of the generated Image. It will be the same value of the one passed in the
-     *                 input or the randomly generated that was used in case none was passed.
-     */
-    seed: number;
-    timings: {
-        [key: string]: number;
-    };
-}
-
 export interface SharedType_a20 {
     /**
      * Images
@@ -11553,6 +11509,29 @@ export interface SharedType_a20 {
      * @description The base image followed by up to 16 separated layers, ordered by increasing z_index.
      */
     layers: Components.SeedDream50ProLayer[];
+}
+
+export interface SharedType_a1f1 {
+    /**
+     * Images
+     * @description The generated images
+     * @example [
+     *       {
+     *         "url": "https://v3.fal.media/files/tiger/48e63e0K6C9XQYBuomoU-_257cf8e7bd3a47c2959396343d5b38cf.png",
+     *         "file_size": 3731290,
+     *         "file_name": "257cf8e7bd3a47c2959396343d5b38cf.png",
+     *         "height": 1536,
+     *         "width": 1536,
+     *         "content_type": "image/png"
+     *       }
+     *     ]
+     */
+    images: Components.Image[];
+    /**
+     * Seed
+     * @description Seed value used for generation.
+     */
+    seed: number;
 }
 
 export interface SharedType_a1f {
@@ -11626,87 +11605,6 @@ export interface SharedType_a1f {
     style?: 'anime' | '3d_animation' | 'clay' | 'comic' | 'cyberpunk';
 }
 
-export interface SharedType_a1e {
-    /**
-     * Cfg Scale
-     * @description The CFG (Classifier Free Guidance) scale is a measure of how close you want
-     *                 the model to stick to your prompt.
-     * @default 0.5
-     */
-    cfg_scale?: number;
-    /**
-     * Duration
-     * @description The duration of the generated video in seconds
-     * @default 5
-     * @example 12
-     * @enum {string}
-     */
-    duration?: '3' | '4' | '5' | '6' | '7' | '8' | '9' | '10' | '11' | '12' | '13' | '14' | '15';
-    /**
-     * Elements
-     * @description Elements (characters/objects) to include in the video. Each example can either be an image set (frontal + reference images) or a video. Reference in prompt as @Element1, @Element2, etc.
-     * @example [
-     *       {
-     *         "reference_image_urls": [
-     *           "https://v3b.fal.media/files/b/0a8cfd62/psPCmzrD1y9vDgdyNfKAL_glasses_back.png"
-     *         ],
-     *         "frontal_image_url": "https://v3b.fal.media/files/b/0a8cfd5f/-kZL-ha3Iuelku5IHXC-A_glasses.png"
-     *       },
-     *       {
-     *         "video_url": "https://v3b.fal.media/files/b/0a8cfd66/b03SOiQvKLlFx_jqdNZ9z_child_video.mp4"
-     *       }
-     *     ]
-     */
-    elements?: Components.KlingV3ComboElementInput[];
-    /**
-     * Enable Safety Checker
-     * @description Disabling safety checks requires account authorization; unauthorized requests are always checked.
-     * @default true
-     */
-    enable_safety_checker?: boolean;
-    /**
-     * End Image Url
-     * @description URL of the image to be used for the end of the video
-     */
-    end_image_url?: string;
-    /**
-     * Generate Audio
-     * @description Whether to generate native audio for the video. Supports Chinese and English voice output. Other languages are automatically translated to English. For English speech, use lowercase letters; for acronyms or proper nouns, use uppercase.
-     * @default true
-     */
-    generate_audio?: boolean;
-    /**
-     * Multi Prompt
-     * @description List of prompts for multi-shot video generation. If provided, divides the video into multiple shots.
-     * @example null
-     */
-    multi_prompt?: Components.KlingV3MultiPromptElement[];
-    /**
-     * Negative Prompt
-     * @default blur, distort, and low quality
-     */
-    negative_prompt?: string;
-    /**
-     * Prompt
-     * @description Text prompt for video generation. Either prompt or multi_prompt must be provided, but not both.
-     * @example The craftsman slowly examines the bowl, turning it gently in his weathered hands. His eyes reflect years of wisdom. Subtle smile forms on his face. Dust particles drift in warm light. Breathing motion, blinking eyes.
-     */
-    prompt?: string;
-    /**
-     * Shot Type
-     * @description The type of multi-shot video generation. 'intelligent' lets the model automatically determine shot structure.
-     * @default customize
-     * @enum {string}
-     */
-    shot_type?: 'customize' | 'intelligent';
-    /**
-     * Start Image Url
-     * @description URL of the image to be used for the video
-     * @example https://storage.googleapis.com/falserverless/example_inputs/kling-v3/pro-i2v/start_image.png
-     */
-    start_image_url: string;
-}
-
 export interface SharedType_a1c {
     /**
      * Animations
@@ -11721,6 +11619,19 @@ export interface SharedType_a1c {
     rig_task_id?: string;
     rigged_character_fbx?: Components.File;
     rigged_character_glb?: Components.File;
+}
+
+export interface SharedType_a10 {
+    /**
+     * @description The generated video.
+     * @example {
+     *       "url": "https://v3b.fal.media/files/b/0a8d04e2/idOb9V-Q9ujlggPSKqsfS_output.mp4",
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 13096952
+     *     }
+     */
+    video: Components.File;
 }
 
 export interface SharedType_a0f {
@@ -11842,36 +11753,15 @@ export interface SharedType_a0f {
     tone_map_compression_ratio?: number;
 }
 
-export interface SharedType_a0d {
+export interface SharedType_9fb1 {
     /**
-     * Prompt
-     * @description The prompt used for the generation.
-     * @example black-and-white video, a cowboy walks through a dusty town, film grain
+     * Images
+     * @description The generated or edited images.
      */
-    prompt: string;
-    /**
-     * Seed
-     * @description The seed used for the random number generator.
-     * @example 1490631192028410600
-     */
-    seed: number;
-    /**
-     * @description The generated video.
-     * @example {
-     *       "width": 1248,
-     *       "content_type": "video/mp4",
-     *       "fps": 25,
-     *       "url": "https://v3b.fal.media/files/b/0a922b2c/GHF1uJnBb0iuYWQDuZrzG_WAtgthsP.mp4",
-     *       "num_frames": 161,
-     *       "file_name": "GHF1uJnBb0iuYWQDuZrzG_WAtgthsP.mp4",
-     *       "height": 704,
-     *       "duration": 6.44
-     *     }
-     */
-    video: Components.VideoFile;
+    images: Components.Image[];
 }
 
-export interface SharedType_9fb1 {
+export interface SharedType_9fb {
     /**
      * Enable Safety Checker
      * @description Authorized callers may set false to request relaxed screening.
@@ -11939,14 +11829,6 @@ export interface SharedType_9fb1 {
      * @description Voice ID returned by /voice/clone.
      */
     vocal_id?: string;
-}
-
-export interface SharedType_9fb {
-    /**
-     * Images
-     * @description The generated or edited images.
-     */
-    images: Components.Image[];
 }
 
 export interface SharedType_9f6 {
@@ -12229,6 +12111,148 @@ export interface SharedType_9c9 {
      * @default false
      */
     watermark?: boolean;
+}
+
+export interface SharedType_9bd {
+    animation_fbx?: Components.File;
+    animation_glb?: Components.File;
+    basic_animations?: Components.BasicAnimations;
+    /**
+     * @description Generated 3D object in GLB format.
+     * @example {
+     *       "file_size": 9242744,
+     *       "url": "https://v3b.fal.media/files/b/zebra/OXF1e1bO3JddPTaugv0eL_model.glb",
+     *       "file_name": "model.glb",
+     *       "content_type": "model/gltf-binary"
+     *     }
+     */
+    model_glb: Components.File;
+    /**
+     * @description URLs for different 3D model formats
+     * @example {
+     *       "glb": {
+     *         "file_size": 9242744,
+     *         "url": "https://v3b.fal.media/files/b/zebra/OXF1e1bO3JddPTaugv0eL_model.glb",
+     *         "file_name": "model.glb",
+     *         "content_type": "model/gltf-binary"
+     *       },
+     *       "usdz": {
+     *         "file_size": 9991969,
+     *         "url": "https://v3b.fal.media/files/b/lion/RgJG9EBQ_GAHMVWV3wCis_model.usdz",
+     *         "file_name": "model.usdz",
+     *         "content_type": "model/vnd.usdz+zip"
+     *       },
+     *       "fbx": {
+     *         "file_size": 5427052,
+     *         "url": "https://v3b.fal.media/files/b/kangaroo/4Q2qdpTvfLVdzAKH1-72v_model.fbx",
+     *         "file_name": "model.fbx",
+     *         "content_type": "application/octet-stream"
+     *       },
+     *       "obj": {
+     *         "file_size": 2744413,
+     *         "url": "https://v3b.fal.media/files/b/koala/_Vg0d084-hd3EdpIJDf7U_model.obj",
+     *         "file_name": "model.obj",
+     *         "content_type": "model/obj"
+     *       }
+     *     }
+     */
+    model_urls: Components.ModelUrls;
+    /**
+     * Rig Task Id
+     * @description Rigging task ID. Only present when enable_rigging is true.
+     */
+    rig_task_id?: string;
+    rigged_character_fbx?: Components.File;
+    rigged_character_glb?: Components.File;
+    /**
+     * Seed
+     * @description The seed used for generation (if available)
+     * @example 2009275957
+     */
+    seed?: number;
+    /**
+     * Texture Urls
+     * @description Array of texture file objects, matching Meshy API structure
+     * @example [
+     *       {
+     *         "base_color": {
+     *           "file_size": 4328755,
+     *           "url": "https://v3b.fal.media/files/b/tiger/NkgxcEom_42V4_8UUXiRR_texture_0.png",
+     *           "file_name": "texture_0.png",
+     *           "content_type": "image/png"
+     *         }
+     *       }
+     *     ]
+     */
+    texture_urls?: Components.TextureFiles[];
+    /**
+     * @description Preview thumbnail of the generated model
+     * @example {
+     *       "file_size": 54279,
+     *       "url": "https://v3b.fal.media/files/b/penguin/rfnS6ClmeEWgDXp_oD5tN_preview.png",
+     *       "file_name": "preview.png",
+     *       "content_type": "image/png"
+     *     }
+     */
+    thumbnail?: Components.File;
+}
+
+export interface SharedType_9b6 {
+    /**
+     * Aspect Ratio
+     * @description The aspect ratio of the generated video frame.
+     * @default 16:9
+     * @enum {string}
+     */
+    aspect_ratio?: '16:9' | '9:16' | '1:1';
+    /**
+     * Duration
+     * @description Video duration in seconds.
+     * @default 5
+     * @enum {string}
+     */
+    duration?: '3' | '4' | '5' | '6' | '7' | '8' | '9' | '10';
+    /**
+     * Elements
+     * @description Elements (characters/objects) to include in the video. Reference in prompt as @Element1, @Element2, etc. Maximum 7 total (elements + reference images + start image).
+     * @example [
+     *       {
+     *         "frontal_image_url": "https://v3b.fal.media/files/b/panda/MQp-ghIqshvMZROKh9lW3.png",
+     *         "reference_image_urls": [
+     *           "https://v3b.fal.media/files/b/kangaroo/YMpmQkYt9xugpOTQyZW0O.png",
+     *           "https://v3b.fal.media/files/b/zebra/d6ywajNyJ6bnpa_xBue-K.png"
+     *         ]
+     *       },
+     *       {
+     *         "frontal_image_url": "https://v3b.fal.media/files/b/koala/gSnsA7HJlgcaTyR5Ujj2H.png",
+     *         "reference_image_urls": [
+     *           "https://v3b.fal.media/files/b/kangaroo/EBF4nWihspyv4pp6hgj7D.png"
+     *         ]
+     *       }
+     *     ]
+     */
+    elements?: Components.OmniVideoElementInput[];
+    /**
+     * Enable Safety Checker
+     * @description Disabling safety checks requires account authorization; unauthorized requests are always checked.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * Image Urls
+     * @description Additional reference images for style/appearance. Reference in prompt as @Image1, @Image2, etc. Maximum 7 total (elements + reference images + start image).
+     * @example [
+     *       "https://v3b.fal.media/files/b/koala/v9COzzH23FGBYdGLgbK3u.png",
+     *       "https://v3b.fal.media/files/b/elephant/5Is2huKQFSE7A7c5uUeUF.png"
+     *     ]
+     */
+    image_urls?: string[];
+    /**
+     * Prompt
+     * @description Take @Element1, @Element2 to reference elements and @Image1, @Image2 to reference images in order.
+     * @example Take @Image1 as the start frame. Start with a high-angle satellite view of the ancient greenhouse ruin surrounded by nature. The camera swoops down and flies inside the building, revealing the character from @Element1 standing in the sun-drenched center. The camera then seamlessly transitions into a smooth 180-degree orbit around the character, moving to the back view. As the open backpack comes into focus, the camera continues to push forward, zooming deep inside the bag to reveal the glowing stone from @Element2 nestled inside. Cinematic lighting, hopeful atmosphere, 35mm lens. Make sure to keep it as the style of @Image2.
+     */
+    prompt: string;
 }
 
 export interface SharedType_9aa {
@@ -13857,34 +13881,6 @@ export interface SharedType_994 {
     style?: 'anime' | '3d_animation' | 'clay' | 'comic' | 'cyberpunk';
 }
 
-export interface SharedType_993 {
-    /**
-     * Masks
-     * @description Dictionary of label: mask video
-     * @example [
-     *       {
-     *         "url": "https://v3.fal.media/files/kangaroo/KSuUWm24leGew4jTouuTM_output_0.mp4",
-     *         "file_size": 3259012,
-     *         "file_name": "output_0.mp4",
-     *         "content_type": "application/octet-stream"
-     *       },
-     *       {
-     *         "url": "https://v3.fal.media/files/monkey/0jHCYm2lZM6FjDmtXw1Kt_output_1.mp4",
-     *         "file_size": 1241471,
-     *         "file_name": "output_1.mp4",
-     *         "content_type": "application/octet-stream"
-     *       }
-     *     ]
-     */
-    masks: Components.File[];
-    /**
-     * Output
-     * @description Generated output
-     * @example <p>  Two children  </p>   [SEG]  are jumping on  <p>  a bed  </p>   [SEG]  .<|im_end|>
-     */
-    output: string;
-}
-
 export interface SharedType_988 {
     /**
      * Duration
@@ -13936,6 +13932,24 @@ export interface SharedType_988 {
      * @enum {string}
      */
     shot_type?: 'customize' | 'intelligent';
+}
+
+export interface SharedType_977 {
+    /**
+     * Expanded Prompt
+     * @description The prompt after expansion, as sent to the model. Null when prompt expansion was disabled, left the prompt unchanged, or was performed internally by MiniMax's hosted API.
+     */
+    expanded_prompt?: string;
+    /**
+     * @description The generated video
+     * @example {
+     *       "url": "https://v3b.fal.media/files/b/0aa46818/--prs89fkHtWW406fmEs__NRhTqNku.mp4",
+     *       "file_size": 6463396,
+     *       "content_type": "video/mp4",
+     *       "file_name": "--prs89fkHtWW406fmEs__NRhTqNku.mp4"
+     *     }
+     */
+    video: Components.File;
 }
 
 export interface SharedType_967 {
@@ -14249,17 +14263,34 @@ export interface SharedType_94b {
     top_p?: number;
 }
 
-export interface SharedType_93a {
+export interface SharedType_943 {
     /**
-     * @description The generated video.
+     * Description
+     * @description The description of the generated images.
+     */
+    description: string;
+    /**
+     * Images
+     * @description The edited images.
+     * @example [
+     *       {
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-multi-edit-output.png",
+     *         "file_name": "nano-banana-multi-edit-output.png",
+     *         "content_type": "image/png"
+     *       }
+     *     ]
+     */
+    images: Components.ImageFile[];
+    /**
+     * @description Token usage and cost of the request.
      * @example {
-     *       "file_name": "output.mp4",
-     *       "url": "https://v3b.fal.media/files/b/0a8d04e2/idOb9V-Q9ujlggPSKqsfS_output.mp4",
-     *       "file_size": 13096952,
-     *       "content_type": "video/mp4"
+     *       "cost": 0.0413468,
+     *       "input_tokens": 30,
+     *       "output_text_tokens": 200,
+     *       "output_image_tokens": 1120
      *     }
      */
-    video: Components.File;
+    usage: Components.NanoBananaUsage;
 }
 
 export interface SharedType_938 {
@@ -14294,52 +14325,38 @@ export interface SharedType_938 {
     };
 }
 
-export interface SharedType_931 {
+export interface SharedType_92f {
     /**
-     * Audio
-     * @description Include an audio track on the output video.
-     * @default true
+     * Has Nsfw Concepts
+     * @description Whether the generated images contain NSFW concepts.
      */
-    audio?: boolean;
+    has_nsfw_concepts: boolean[];
     /**
-     * Enable Safety Checker
-     * @description Enable fal content moderation for input and output. Disabling it requires account authorization; unauthorized requests are always checked. The upstream safety check cannot be disabled.
-     * @default true
+     * Images
+     * @description The generated image files info.
+     * @example [
+     *       {
+     *         "height": 1024,
+     *         "url": "https://fal.media/files/tiger/7dSJbIU_Ni-0Zp9eaLsvR_fe56916811d84ac69c6ffc0d32dca151.jpg",
+     *         "width": 1024
+     *       }
+     *     ]
      */
-    enable_safety_checker?: boolean;
+    images: Components.Image[];
     /**
      * Prompt
-     * @description What to change. For example, 'convert the scene to claymation'.
-     * @example Convert the entire scene to a clay style
+     * @description The prompt used for generating the image.
      */
     prompt: string;
     /**
-     * Reference Audio URLs
-     * @description Up to 10 reference audio URLs (wav or mp3), each 2-45 seconds and at most 15 MB, totaling at most 45 seconds. Audio 1 is the first URL.
+     * Seed
+     * @description Seed of the generated Image. It will be the same value of the one passed in the
+     *                 input or the randomly generated that was used in case none was passed.
      */
-    reference_audio_urls?: string[];
-    /**
-     * Reference Image URLs
-     * @description Up to 50 reference image URLs. Image 1 is the first URL.
-     */
-    reference_image_urls?: string[];
-    /**
-     * Reference Video URLs
-     * @description Extra reference videos. Video 1 is video_url; these continue from Video 2. All clips together must total at most 45 seconds.
-     */
-    reference_video_urls?: string[];
-    /**
-     * Resolution
-     * @description Output video resolution tier.
-     * @default 1080p
-     * @enum {string}
-     */
-    resolution?: '480p' | '720p' | '1080p';
-    /**
-     * Video URL
-     * @description Video to edit. This is Video 1 in the prompt. Its duration is billed in addition to the output, which follows the source length.
-     */
-    video_url: string;
+    seed: number;
+    timings: {
+        [key: string]: number;
+    };
 }
 
 export interface SharedType_91c {
@@ -14481,6 +14498,172 @@ export interface SharedType_909 {
      * @description Nucleus sampling probability. Omit to use the provider default of 0.95. Explicit values use a direct Google or Vertex API.
      */
     top_p?: number;
+}
+
+export interface SharedType_908 {
+    /**
+     * Images
+     * @description The generated images.
+     * @example [
+     *       {
+     *         "url": "https://v3b.fal.media/files/b/0a8691b0/yUt7tifLSbg1WzWWgfj2o.png",
+     *         "file_name": "yUt7tifLSbg1WzWWgfj2o.png",
+     *         "content_type": "image/png",
+     *         "width": 1024,
+     *         "height": 1024
+     *       }
+     *     ]
+     */
+    images: Components.ImageFile[];
+}
+
+export interface SharedType_906 {
+    /**
+     * Prompt
+     * @description The prompt used for the generation.
+     * @example A cowboy walking through a dusty town at high noon, camera following from behind, cinematic depth, realistic lighting, western mood, 4K film grain.
+     */
+    prompt: string;
+    /**
+     * Seed
+     * @description The seed used for the random number generator.
+     * @example 149063119
+     */
+    seed: number;
+    /**
+     * @description The generated video.
+     * @example {
+     *       "content_type": "video/mp4",
+     *       "width": 1248,
+     *       "height": 704,
+     *       "num_frames": 161,
+     *       "fps": 25,
+     *       "file_name": "sdm0KfmenrlywesfzY1Y1_if6euPp1.mp4",
+     *       "url": "https://v3b.fal.media/files/b/0a8824b1/sdm0KfmenrlywesfzY1Y1_if6euPp1.mp4",
+     *       "duration": 6.44
+     *     }
+     */
+    video: Components.VideoFile;
+}
+
+export interface SharedType_900 {
+    /**
+     * Actual Prompt
+     * @description The actual prompt used if prompt expansion was enabled
+     */
+    actual_prompt?: string;
+    animation_fbx?: Components.File;
+    animation_glb?: Components.File;
+    basic_animations?: Components.BasicAnimations;
+    /**
+     * @description Generated 3D object in GLB format.
+     * @example {
+     *       "file_size": 9314028,
+     *       "url": "https://v3b.fal.media/files/b/penguin/DId89qXLu6BXu09RFAwAV_model.glb",
+     *       "file_name": "model.glb",
+     *       "content_type": "model/gltf-binary"
+     *     }
+     */
+    model_glb: Components.File;
+    /**
+     * @description URLs for different 3D model formats
+     * @example {
+     *       "glb": {
+     *         "file_size": 9314028,
+     *         "url": "https://v3b.fal.media/files/b/penguin/DId89qXLu6BXu09RFAwAV_model.glb",
+     *         "file_name": "model.glb",
+     *         "content_type": "model/gltf-binary"
+     *       },
+     *       "usdz": {
+     *         "file_size": 9834246,
+     *         "url": "https://v3b.fal.media/files/b/panda/XcC-mIJywUvH7coyrzENU_model.usdz",
+     *         "file_name": "model.usdz",
+     *         "content_type": "model/vnd.usdz+zip"
+     *       },
+     *       "fbx": {
+     *         "file_size": 5444380,
+     *         "url": "https://v3b.fal.media/files/b/kangaroo/7nUUw5dHN9a0DKlOpAKbP_model.fbx",
+     *         "file_name": "model.fbx",
+     *         "content_type": "application/octet-stream"
+     *       },
+     *       "obj": {
+     *         "file_size": 2755145,
+     *         "url": "https://v3b.fal.media/files/b/monkey/cCNMHqUbKSNtDN1iGmiYm_model.obj",
+     *         "file_name": "model.obj",
+     *         "content_type": "model/obj"
+     *       }
+     *     }
+     */
+    model_urls: Components.ModelUrls;
+    /**
+     * Prompt
+     * @description The text prompt used for generation
+     * @example A rustic, antique wooden treasure chest with a curved, domed lid, constructed from weathered, dark brown planks exhibiting prominent wood grain and subtle distress. It's heavily reinforced with broad, dark grey, oxidized metal bands secured by numerous circular rivets. Ornate, dark iron decorative elements featuring swirling foliate patterns and dragon motifs adorn the corners and lid. A prominent, circular, intricately carved metal lock plate with a central keyhole dominates the front, flanked by two large, dark metallic pull rings.
+     */
+    prompt: string;
+    /**
+     * Rig Task Id
+     * @description Rigging task ID. Only present when enable_rigging is true.
+     */
+    rig_task_id?: string;
+    rigged_character_fbx?: Components.File;
+    rigged_character_glb?: Components.File;
+    /**
+     * Seed
+     * @description The seed used for generation
+     * @example 4002110719
+     */
+    seed?: number;
+    /**
+     * Texture Urls
+     * @description Array of texture file objects
+     * @example [
+     *       {
+     *         "base_color": {
+     *           "file_size": 4254502,
+     *           "url": "https://v3b.fal.media/files/b/panda/DoPKAuZY0tTjnr6C9ee-Q_texture_0.png",
+     *           "file_name": "texture_0.png",
+     *           "content_type": "image/png"
+     *         }
+     *       }
+     *     ]
+     */
+    texture_urls?: Components.TextureFiles[];
+    /**
+     * @description Preview thumbnail of the generated model
+     * @example {
+     *       "file_size": 173792,
+     *       "url": "https://v3b.fal.media/files/b/koala/6LJISu4ilkZXcdOETwl_d_preview.png",
+     *       "file_name": "preview.png",
+     *       "content_type": "image/png"
+     *     }
+     */
+    thumbnail?: Components.File;
+}
+
+export interface SharedType_8ec {
+    /**
+     * Expanded Prompt
+     * @description The prompt after expansion, as sent to the model. Null when prompt expansion was disabled, left the prompt unchanged, or was performed internally by MiniMax's hosted API.
+     */
+    expanded_prompt?: string;
+    /**
+     * Timings
+     * @description Timing breakdown in seconds. 'inference' is the DiT denoising time on the GPU backend. Null on routes that do not report backend timings.
+     */
+    timings?: {
+        [key: string]: number;
+    };
+    /**
+     * @description The generated video
+     * @example {
+     *       "file_size": 6463396,
+     *       "url": "https://v3b.fal.media/files/b/0aa46818/--prs89fkHtWW406fmEs__NRhTqNku.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_name": "--prs89fkHtWW406fmEs__NRhTqNku.mp4"
+     *     }
+     */
+    video: Components.File;
 }
 
 export interface SharedType_8d6 {
@@ -14823,6 +15006,23 @@ export interface SharedType_8bb {
     sync_mode?: boolean;
 }
 
+export interface SharedType_8b4 {
+    /**
+     * @description The generated video.
+     * @example {
+     *       "content_type": "video/mp4",
+     *       "file_name": "0Ci1dviuSnEyUZzBUq-_5_nu7MrAAa.mp4",
+     *       "url": "https://v3b.fal.media/files/b/0a8b90e0/0Ci1dviuSnEyUZzBUq-_5_nu7MrAAa.mp4",
+     *       "duration": 6.041667,
+     *       "height": 720,
+     *       "fps": 24,
+     *       "width": 1280,
+     *       "num_frames": 145
+     *     }
+     */
+    video: Components.VideoFile;
+}
+
 export interface SharedType_8b2 {
     /**
      * Enable Safety Checker
@@ -14878,36 +15078,6 @@ export interface SharedType_8ae {
     resolution?: '360p' | '720p' | '1080p' | '4k';
 }
 
-export interface SharedType_8a8 {
-    /**
-     * Description
-     * @description The description of the generated images.
-     */
-    description: string;
-    /**
-     * Images
-     * @description The edited images.
-     * @example [
-     *       {
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-multi-edit-output.png",
-     *         "content_type": "image/png",
-     *         "file_name": "nano-banana-multi-edit-output.png"
-     *       }
-     *     ]
-     */
-    images: Components.ImageFile[];
-    /**
-     * @description Token usage and cost of the request.
-     * @example {
-     *       "cost": 0.0413468,
-     *       "input_tokens": 30,
-     *       "output_text_tokens": 200,
-     *       "output_image_tokens": 1120
-     *     }
-     */
-    usage: Components.NanoBananaUsage;
-}
-
 export interface SharedType_898 {
     /**
      * Enable Original Uv
@@ -14951,6 +15121,19 @@ export interface SharedType_898 {
      * @enum {string}
      */
     texture_resolution?: '2k' | '4k' | '8k';
+}
+
+export interface SharedType_88d {
+    /**
+     * @description The vectorized image.
+     * @example {
+     *       "url": "https://v3.fal.media/files/koala/pUQbC18DsP4KxcIBA53y2_image.svg",
+     *       "file_name": "image.svg",
+     *       "content_type": "image/svg+xml",
+     *       "file_size": 85336
+     *     }
+     */
+    image: Components.File;
 }
 
 export interface SharedType_886 {
@@ -15096,7 +15279,7 @@ export interface SharedType_870 {
     tags: string;
 }
 
-export interface SharedType_86b {
+export interface SharedType_86b1 {
     /**
      * Audio Path
      * @description Local filesystem path (or remote URL) to a long audio file
@@ -15109,6 +15292,36 @@ export interface SharedType_86b {
      * @default true
      */
     use_pnc?: boolean;
+}
+
+export interface SharedType_86b {
+    /**
+     * Conversations
+     * @description Reusable per-generation conversations, populated only when return_history is true. Retain every part and thought signature when continuing a conversation.
+     */
+    conversations?: Components.GeminiConversation[];
+    /**
+     * Description
+     * @description The description of the generated images.
+     */
+    description: string;
+    /**
+     * Grounding Metadata
+     * @description Provider grounding metadata for the generated images, including search queries, source pages and image-source attribution when available.
+     */
+    grounding_metadata?: Record<string, never>[];
+    /**
+     * Images
+     * @description The generated images.
+     * @example [
+     *       {
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-2-t2i-output.png",
+     *         "content_type": "image/png",
+     *         "file_name": "nano-banana-2-t2i-output.png"
+     *       }
+     *     ]
+     */
+    images: Components.ImageFile[];
 }
 
 export interface SharedType_85e {
@@ -15386,41 +15599,6 @@ export interface SharedType_82a {
      * @description The seed to use for generating the video.
      */
     seed?: number;
-}
-
-export interface SharedType_829 {
-    /**
-     * Has Nsfw Concepts
-     * @description Whether the generated images contain NSFW concepts.
-     */
-    has_nsfw_concepts: boolean[];
-    /**
-     * Images
-     * @description The generated image files info.
-     * @example [
-     *       {
-     *         "height": 768,
-     *         "width": 1024,
-     *         "url": "https://v3b.fal.media/files/b/0a887d5a/r3LfL0WY1re7dT5Qb85U_.png",
-     *         "content_type": "image/png"
-     *       }
-     *     ]
-     */
-    images: Components.Image_1[];
-    /**
-     * Prompt
-     * @description The prompt used for generating the image.
-     */
-    prompt: string;
-    /**
-     * Seed
-     * @description Seed of the generated Image. It will be the same value of the one passed in the
-     *                 input or the randomly generated that was used in case none was passed.
-     */
-    seed: number;
-    timings: {
-        [key: string]: number;
-    };
 }
 
 export interface SharedType_81f {
@@ -15707,19 +15885,6 @@ export interface SharedType_7ef {
     style?: 'anime' | '3d_animation' | 'clay' | 'comic' | 'cyberpunk';
 }
 
-export interface SharedType_7ea {
-    /**
-     * @description The generated video.
-     * @example {
-     *       "file_name": "output.mp4",
-     *       "url": "https://v3b.fal.media/files/b/0a8d1c8a/ZxdKrvPb3CQEmeuS-u_kU_output.mp4",
-     *       "file_size": 18468404,
-     *       "content_type": "video/mp4"
-     *     }
-     */
-    video: Components.File;
-}
-
 export interface SharedType_7e0 {
     audio: Components.File;
     /**
@@ -15872,6 +16037,19 @@ export interface SharedType_7d0 {
     sync_mode?: boolean;
 }
 
+export interface SharedType_7c9 {
+    /**
+     * @description The generated video.
+     * @example {
+     *       "url": "https://v3b.fal.media/files/b/0a86603b/YAlbB2535l07BTy1wpDeI_output.mp4",
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 7533071
+     *     }
+     */
+    video: Components.File;
+}
+
 export interface SharedType_7c6 {
     /**
      * Has Nsfw Concepts
@@ -15921,101 +16099,6 @@ export interface SharedType_7ae {
     };
 }
 
-export interface SharedType_79b {
-    /**
-     * Actual Prompt
-     * @description The actual prompt used if prompt expansion was enabled
-     */
-    actual_prompt?: string;
-    animation_fbx?: Components.File;
-    animation_glb?: Components.File;
-    basic_animations?: Components.BasicAnimations;
-    /**
-     * @description Generated 3D object in GLB format.
-     * @example {
-     *       "url": "https://v3b.fal.media/files/b/penguin/DId89qXLu6BXu09RFAwAV_model.glb",
-     *       "content_type": "model/gltf-binary",
-     *       "file_size": 9314028,
-     *       "file_name": "model.glb"
-     *     }
-     */
-    model_glb: Components.File;
-    /**
-     * @description URLs for different 3D model formats
-     * @example {
-     *       "glb": {
-     *         "url": "https://v3b.fal.media/files/b/penguin/DId89qXLu6BXu09RFAwAV_model.glb",
-     *         "content_type": "model/gltf-binary",
-     *         "file_size": 9314028,
-     *         "file_name": "model.glb"
-     *       },
-     *       "usdz": {
-     *         "url": "https://v3b.fal.media/files/b/panda/XcC-mIJywUvH7coyrzENU_model.usdz",
-     *         "content_type": "model/vnd.usdz+zip",
-     *         "file_size": 9834246,
-     *         "file_name": "model.usdz"
-     *       },
-     *       "obj": {
-     *         "url": "https://v3b.fal.media/files/b/monkey/cCNMHqUbKSNtDN1iGmiYm_model.obj",
-     *         "content_type": "model/obj",
-     *         "file_size": 2755145,
-     *         "file_name": "model.obj"
-     *       },
-     *       "fbx": {
-     *         "url": "https://v3b.fal.media/files/b/kangaroo/7nUUw5dHN9a0DKlOpAKbP_model.fbx",
-     *         "content_type": "application/octet-stream",
-     *         "file_size": 5444380,
-     *         "file_name": "model.fbx"
-     *       }
-     *     }
-     */
-    model_urls: Components.ModelUrls;
-    /**
-     * Prompt
-     * @description The text prompt used for generation
-     * @example A rustic, antique wooden treasure chest with a curved, domed lid, constructed from weathered, dark brown planks exhibiting prominent wood grain and subtle distress. It's heavily reinforced with broad, dark grey, oxidized metal bands secured by numerous circular rivets. Ornate, dark iron decorative elements featuring swirling foliate patterns and dragon motifs adorn the corners and lid. A prominent, circular, intricately carved metal lock plate with a central keyhole dominates the front, flanked by two large, dark metallic pull rings.
-     */
-    prompt: string;
-    /**
-     * Rig Task Id
-     * @description Rigging task ID. Only present when enable_rigging is true.
-     */
-    rig_task_id?: string;
-    rigged_character_fbx?: Components.File;
-    rigged_character_glb?: Components.File;
-    /**
-     * Seed
-     * @description The seed used for generation
-     * @example 4002110719
-     */
-    seed?: number;
-    /**
-     * Texture Urls
-     * @description Array of texture file objects
-     * @example [
-     *       {
-     *         "base_color": {
-     *           "url": "https://v3b.fal.media/files/b/panda/DoPKAuZY0tTjnr6C9ee-Q_texture_0.png",
-     *           "content_type": "image/png",
-     *           "file_size": 4254502,
-     *           "file_name": "texture_0.png"
-     *         }
-     *       }
-     *     ]
-     */
-    texture_urls?: Components.TextureFiles[];
-    /**
-     * @description Preview thumbnail of the generated model
-     * @example {
-     *       "url": "https://v3b.fal.media/files/b/koala/6LJISu4ilkZXcdOETwl_d_preview.png",
-     *       "content_type": "image/png",
-     *       "file_size": 173792,
-     *       "file_name": "preview.png"
-     *     }
-     */
-    thumbnail?: Components.File;
-}
-
 export interface SharedType_799 {
     background_color?: Components.RGBColor;
     /**
@@ -16050,6 +16133,19 @@ export interface SharedType_799 {
      * @example Tilt-shift miniature effect on a real Portuguese fishing village at golden hour, colorful boats in the harbor appearing toy-like, selective focus band across the middle, saturated primary colors of blue red and yellow boats against white buildings, 90mm tilt-shift lens, the familiar made fantastical, Wes Anderson color sensibility
      */
     prompt: string;
+}
+
+export interface SharedType_77d {
+    /**
+     * @description The generated video
+     * @example {
+     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/kling-v3/pro-i2v/out.mp4",
+     *       "file_name": "out.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 8431922
+     *     }
+     */
+    video: Components.File;
 }
 
 export interface SharedType_772 {
@@ -16198,6 +16294,35 @@ export interface SharedType_76c {
     sync_mode?: boolean;
 }
 
+export interface SharedType_761 {
+    /**
+     * Prompt
+     * @description The prompt used for the generation.
+     * @example black-and-white video, a cowboy walks through a dusty town, film grain
+     */
+    prompt: string;
+    /**
+     * Seed
+     * @description The seed used for the random number generator.
+     * @example 1490631192028410600
+     */
+    seed: number;
+    /**
+     * @description The generated video.
+     * @example {
+     *       "content_type": "video/mp4",
+     *       "width": 1248,
+     *       "height": 704,
+     *       "num_frames": 161,
+     *       "fps": 25,
+     *       "file_name": "GHF1uJnBb0iuYWQDuZrzG_WAtgthsP.mp4",
+     *       "url": "https://v3b.fal.media/files/b/0a922b2c/GHF1uJnBb0iuYWQDuZrzG_WAtgthsP.mp4",
+     *       "duration": 6.44
+     *     }
+     */
+    video: Components.VideoFile;
+}
+
 export interface SharedType_75f {
     /**
      * Seed
@@ -16223,6 +16348,19 @@ export interface SharedType_75d {
      * @description The enhanced prompt that was used to generate the image.
      */
     revised_prompt?: string;
+}
+
+export interface SharedType_75c {
+    /**
+     * @description The generated video.
+     * @example {
+     *       "url": "https://v3b.fal.media/files/b/0aac4496/QzdMSy4uSKyFfMjtU65MA_clip_text.mp4",
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 3478246
+     *     }
+     */
+    video: Components.File;
 }
 
 export interface SharedType_751 {
@@ -16375,7 +16513,7 @@ export interface SharedType_749 {
     validation_resolution?: 'low' | 'medium' | 'high';
 }
 
-export interface SharedType_73c {
+export interface SharedType_73c1 {
     /**
      * Has Nsfw Concepts
      * @description Whether the generated images contain NSFW concepts.
@@ -16405,6 +16543,39 @@ export interface SharedType_73c {
     timings: {
         [key: string]: number;
     };
+}
+
+export interface SharedType_73c {
+    /**
+     * Image Url
+     * @description The URL of the image to be processed.
+     * @example https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/tasks/car.jpg
+     * @example http://ecx.images-amazon.com/images/I/51UUzBDAMsL.jpg
+     */
+    image_url: string;
+    /**
+     * @description The user input coordinates
+     * @example {
+     *       "x2": 200,
+     *       "y2": 200,
+     *       "x1": 100,
+     *       "y1": 100
+     *     }
+     */
+    region: Components.Region;
+}
+
+export interface SharedType_725 {
+    /**
+     * @description The generated video.
+     * @example {
+     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/kling-o3/pro-v2v-reference/output.mp4",
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 15809901
+     *     }
+     */
+    video: Components.File;
 }
 
 export interface SharedType_71d {
@@ -16579,6 +16750,66 @@ export interface SharedType_71a {
      * @default false
      */
     sync_mode?: boolean;
+}
+
+export interface SharedType_718 {
+    /**
+     * @description The generated music audio file in MP3 format
+     * @example {
+     *       "content_type": "audio/mpeg",
+     *       "file_name": "music_generated.mp3",
+     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/elevenlabs/music_generated.mp3"
+     *     }
+     */
+    audio: Components.File;
+}
+
+export interface SharedType_711 {
+    /**
+     * @description The generated video
+     * @example {
+     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/kling-v3/pro-t2v/out.mp4",
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 8062911
+     *     }
+     */
+    video: Components.File;
+}
+
+export interface SharedType_6f31 {
+    /**
+     * Has Nsfw Concepts
+     * @description Whether the generated images contain NSFW concepts.
+     */
+    has_nsfw_concepts: boolean[];
+    /**
+     * Images
+     * @description The generated images.
+     * @example [
+     *       {
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/flux_krea_t2i_output_1.jpg",
+     *         "content_type": "image/jpeg",
+     *         "height": 768,
+     *         "width": 1024
+     *       }
+     *     ]
+     */
+    images: Components.Image_1[];
+    /**
+     * Prompt
+     * @description The prompt used for generating the image.
+     */
+    prompt: string;
+    /**
+     * Seed
+     * @description Seed of the generated Image. It will be the same value of the one passed in the
+     *                 input or the randomly generated that was used in case none was passed.
+     */
+    seed: number;
+    timings: {
+        [key: string]: number;
+    };
 }
 
 export interface SharedType_6f3 {
@@ -16846,6 +17077,74 @@ export interface SharedType_6f0 {
     sync_mode?: boolean;
 }
 
+export interface SharedType_6df {
+    /**
+     * Has Nsfw Concepts
+     * @description Whether the generated images contain NSFW concepts.
+     */
+    has_nsfw_concepts: boolean[];
+    /**
+     * Images
+     * @description The generated images.
+     * @example [
+     *       {
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/flux-srpo-output.jpeg",
+     *         "content_type": "image/jpeg",
+     *         "height": 768,
+     *         "width": 1024
+     *       }
+     *     ]
+     */
+    images: Components.Image_1[];
+    /**
+     * Prompt
+     * @description The prompt used for generating the image.
+     */
+    prompt: string;
+    /**
+     * Seed
+     * @description Seed of the generated Image. It will be the same value of the one passed in the
+     *                 input or the randomly generated that was used in case none was passed.
+     */
+    seed: number;
+    timings: {
+        [key: string]: number;
+    };
+}
+
+export interface SharedType_6da {
+    /**
+     * @description The generated speaker embedding file in safetensors format.
+     * @example {
+     *       "content_type": "application/x-safetensors",
+     *       "file_size": 16288,
+     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/qwen3-tts/clone_out.safetensors",
+     *       "file_name": "tmpe71u7t4j.safetensors"
+     *     }
+     */
+    speaker_embedding: Components.File;
+}
+
+export interface SharedType_6d9 {
+    /**
+     * Output
+     * @description Generated output from video processing
+     * @example that's the way I look at it and I don't know what you would say. Sooner or later the child gets run over.
+     *     They seem to be too local, too provincial.
+     */
+    output: string;
+    /**
+     * @description Token usage information
+     * @example {
+     *       "total_tokens": 1100,
+     *       "prompt_tokens": 1000,
+     *       "cost": 0.0005,
+     *       "completion_tokens": 100
+     *     }
+     */
+    usage: Components.UsageInfo_1;
+}
+
 export interface SharedType_6cd {
     /**
      * Aspect Ratio
@@ -17109,21 +17408,20 @@ export interface SharedType_697 {
     seed: number;
 }
 
-export interface SharedType_68b {
+export interface SharedType_68f {
     /**
      * Images
-     * @description The generated images.
+     * @description The generated images. A series is returned in order.
      * @example [
      *       {
-     *         "url": "https://v3b.fal.media/files/b/0a8691b0/yUt7tifLSbg1WzWWgfj2o.png",
+     *         "file_size": 1748857,
      *         "content_type": "image/png",
-     *         "file_name": "yUt7tifLSbg1WzWWgfj2o.png",
-     *         "height": 1024,
-     *         "width": 1024
+     *         "url": "https://v3b.fal.media/files/b/0a8d069f/8kVewB_BV3u0f8vORGZYy_4b654d5a07b64b498ebdb091a76611ad.png",
+     *         "file_name": "4b654d5a07b64b498ebdb091a76611ad.png"
      *       }
      *     ]
      */
-    images: Components.ImageFile[];
+    images: Components.Image[];
 }
 
 export interface SharedType_68a {
@@ -17201,6 +17499,21 @@ export interface SharedType_688 {
      * @default false
      */
     sync_mode?: boolean;
+}
+
+export interface SharedType_683 {
+    /**
+     * @description The generated speech audio file.
+     * @example {
+     *       "content_type": "audio/wav",
+     *       "url": "https://v3b.fal.media/files/b/0ab5867a/RwjZQP_bmh5TiabAJZTGR_Poqdraw8.wav",
+     *       "channels": 1,
+     *       "duration": 4.4,
+     *       "file_name": "RwjZQP_bmh5TiabAJZTGR_Poqdraw8.wav",
+     *       "sample_rate": 24000
+     *     }
+     */
+    audio: Components.AudioFile;
 }
 
 export interface SharedType_680 {
@@ -17356,7 +17669,7 @@ export interface SharedType_65e {
     video: Components.File | Components.File;
 }
 
-export interface SharedType_652 {
+export interface SharedType_63a {
     /**
      * Has Nsfw Concepts
      * @description Whether the generated images contain NSFW concepts.
@@ -17365,14 +17678,12 @@ export interface SharedType_652 {
     /**
      * Images
      * @description The generated images.
-     * @example [
-     *       {
-     *         "height": 768,
-     *         "content_type": "image/jpeg",
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/flux_krea_redux_output_1.jpg",
-     *         "width": 1024
-     *       }
-     *     ]
+     * @example {
+     *       "height": 1024,
+     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/boogu_image_t2i.jpeg",
+     *       "content_type": "image/jpeg",
+     *       "width": 1024
+     *     }
      */
     images: Components.Image_1[];
     /**
@@ -17389,23 +17700,6 @@ export interface SharedType_652 {
     timings: {
         [key: string]: number;
     };
-}
-
-export interface SharedType_63e {
-    /**
-     * @description The generated video.
-     * @example {
-     *       "content_type": "video/mp4",
-     *       "file_name": "r2v_output.mp4",
-     *       "url": "https://v3b.fal.media/files/b/0a8b90e4/r2v_output.mp4",
-     *       "duration": 8,
-     *       "height": 720,
-     *       "fps": 24,
-     *       "num_frames": 192,
-     *       "width": 1280
-     *     }
-     */
-    video: Components.VideoFile;
 }
 
 export interface SharedType_631 {
@@ -17492,106 +17786,6 @@ export interface SharedType_62d {
      * @default false
      */
     sync_mode?: boolean;
-}
-
-export interface SharedType_62b {
-    /**
-     * @description The generated video.
-     * @example {
-     *       "file_name": "output.mp4",
-     *       "url": "https://v3b.fal.media/files/b/0a8d0278/pgIO9yOXTFCTetKBsqDwX_output.mp4",
-     *       "file_size": 12037975,
-     *       "content_type": "video/mp4"
-     *     }
-     */
-    video: Components.File;
-}
-
-export interface SharedType_620 {
-    /**
-     * Aspect Ratio
-     * @description The aspect ratio of the generated video frame.
-     * @default 16:9
-     * @enum {string}
-     */
-    aspect_ratio?: '16:9' | '9:16' | '1:1';
-    /**
-     * Duration
-     * @description Video duration in seconds.
-     * @default 5
-     * @enum {string}
-     */
-    duration?: '3' | '4' | '5' | '6' | '7' | '8' | '9' | '10';
-    /**
-     * Elements
-     * @description Elements (characters/objects) to include in the video. Reference in prompt as @Element1, @Element2, etc. Maximum 7 total (elements + reference images + start image).
-     * @example [
-     *       {
-     *         "reference_image_urls": [
-     *           "https://v3b.fal.media/files/b/kangaroo/YMpmQkYt9xugpOTQyZW0O.png",
-     *           "https://v3b.fal.media/files/b/zebra/d6ywajNyJ6bnpa_xBue-K.png"
-     *         ],
-     *         "frontal_image_url": "https://v3b.fal.media/files/b/panda/MQp-ghIqshvMZROKh9lW3.png"
-     *       },
-     *       {
-     *         "reference_image_urls": [
-     *           "https://v3b.fal.media/files/b/kangaroo/EBF4nWihspyv4pp6hgj7D.png"
-     *         ],
-     *         "frontal_image_url": "https://v3b.fal.media/files/b/koala/gSnsA7HJlgcaTyR5Ujj2H.png"
-     *       }
-     *     ]
-     */
-    elements?: Components.OmniVideoElementInput[];
-    /**
-     * Enable Safety Checker
-     * @description Disabling safety checks requires account authorization; unauthorized requests are always checked.
-     * @default true
-     */
-    enable_safety_checker?: boolean;
-    /**
-     * Image Urls
-     * @description Additional reference images for style/appearance. Reference in prompt as @Image1, @Image2, etc. Maximum 7 total (elements + reference images + start image).
-     * @example [
-     *       "https://v3b.fal.media/files/b/koala/v9COzzH23FGBYdGLgbK3u.png",
-     *       "https://v3b.fal.media/files/b/elephant/5Is2huKQFSE7A7c5uUeUF.png"
-     *     ]
-     */
-    image_urls?: string[];
-    /**
-     * Prompt
-     * @description Take @Element1, @Element2 to reference elements and @Image1, @Image2 to reference images in order.
-     * @example Take @Image1 as the start frame. Start with a high-angle satellite view of the ancient greenhouse ruin surrounded by nature. The camera swoops down and flies inside the building, revealing the character from @Element1 standing in the sun-drenched center. The camera then seamlessly transitions into a smooth 180-degree orbit around the character, moving to the back view. As the open backpack comes into focus, the camera continues to push forward, zooming deep inside the bag to reveal the glowing stone from @Element2 nestled inside. Cinematic lighting, hopeful atmosphere, 35mm lens. Make sure to keep it as the style of @Image2.
-     */
-    prompt: string;
-}
-
-export interface SharedType_611 {
-    /**
-     * Prompt
-     * @description The prompt used for the generation.
-     * @example Continue the scene naturally, maintaining the same style and motion.
-     */
-    prompt: string;
-    /**
-     * Seed
-     * @description The seed used for the random number generator.
-     * @example 866232447
-     */
-    seed: number;
-    /**
-     * @description The generated video.
-     * @example {
-     *       "width": 1248,
-     *       "content_type": "video/mp4",
-     *       "fps": 25,
-     *       "url": "https://v3b.fal.media/files/b/0a88289e/CJcQGDrxOSRg2YFl5GNDt_glXPMoji.mp4",
-     *       "num_frames": 257,
-     *       "file_name": "CJcQGDrxOSRg2YFl5GNDt_glXPMoji.mp4",
-     *       "height": 704,
-     *       "duration": 10.28
-     *     }
-     */
-    video: Components.VideoFile;
 }
 
 export interface SharedType_60b {
@@ -17800,6 +17994,34 @@ export interface SharedType_600 {
     validation_resolution?: 'low' | 'medium' | 'high';
 }
 
+export interface SharedType_5f6 {
+    /**
+     * Masks
+     * @description Dictionary of label: mask video
+     * @example [
+     *       {
+     *         "url": "https://v3.fal.media/files/kangaroo/KSuUWm24leGew4jTouuTM_output_0.mp4",
+     *         "file_name": "output_0.mp4",
+     *         "content_type": "application/octet-stream",
+     *         "file_size": 3259012
+     *       },
+     *       {
+     *         "url": "https://v3.fal.media/files/monkey/0jHCYm2lZM6FjDmtXw1Kt_output_1.mp4",
+     *         "file_name": "output_1.mp4",
+     *         "content_type": "application/octet-stream",
+     *         "file_size": 1241471
+     *       }
+     *     ]
+     */
+    masks: Components.File[];
+    /**
+     * Output
+     * @description Generated output
+     * @example <p>  Two children  </p>   [SEG]  are jumping on  <p>  a bed  </p>   [SEG]  .<|im_end|>
+     */
+    output: string;
+}
+
 export interface SharedType_5f5 {
     /**
      * Aspect Ratio
@@ -17834,23 +18056,6 @@ export interface SharedType_5f5 {
      * @default 2
      */
     safety_tolerance?: number;
-}
-
-export interface SharedType_5f0 {
-    /**
-     * @description The generated video.
-     * @example {
-     *       "content_type": "video/mp4",
-     *       "file_name": "0Ci1dviuSnEyUZzBUq-_5_nu7MrAAa.mp4",
-     *       "url": "https://v3b.fal.media/files/b/0a8b90e0/0Ci1dviuSnEyUZzBUq-_5_nu7MrAAa.mp4",
-     *       "duration": 6.041667,
-     *       "height": 720,
-     *       "fps": 24,
-     *       "num_frames": 145,
-     *       "width": 1280
-     *     }
-     */
-    video: Components.VideoFile;
 }
 
 export interface SharedType_5e6 {
@@ -17967,6 +18172,21 @@ export interface SharedType_5e0 {
     sync_mode?: boolean;
 }
 
+export interface SharedType_5dd {
+    /**
+     * Images
+     * @example [
+     *       {
+     *         "url": "https://v3b.fal.media/files/b/0a8ee4fd/sw8YD36iblpO64JeQZEDt_image.svg",
+     *         "file_name": "image.svg",
+     *         "content_type": "image/svg+xml",
+     *         "file_size": 1722022
+     *       }
+     *     ]
+     */
+    images: Components.File[];
+}
+
 export interface SharedType_5bd {
     /**
      * Aspect Ratio
@@ -18051,6 +18271,23 @@ export interface SharedType_5b3 {
     timings: {
         [key: string]: number;
     };
+    video: Components.VideoFile;
+}
+
+export interface SharedType_5ad {
+    /**
+     * @description The generated video.
+     * @example {
+     *       "content_type": "video/mp4",
+     *       "file_name": "RUAbFYlssdqnbjNLmE8qP_IX7BNYGP.mp4",
+     *       "url": "https://v3b.fal.media/files/b/0a8b90e4/RUAbFYlssdqnbjNLmE8qP_IX7BNYGP.mp4",
+     *       "duration": 6.041667,
+     *       "height": 720,
+     *       "fps": 24,
+     *       "width": 1280,
+     *       "num_frames": 145
+     *     }
+     */
     video: Components.VideoFile;
 }
 
@@ -18225,6 +18462,41 @@ export interface SharedType_57b {
     usage: Components.UsageInfo;
 }
 
+export interface SharedType_579 {
+    /**
+     * Has Nsfw Concepts
+     * @description Whether the generated images contain NSFW concepts.
+     */
+    has_nsfw_concepts: boolean[];
+    /**
+     * Images
+     * @description The generated image files info.
+     * @example [
+     *       {
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/kontext_example_output.jpeg",
+     *         "content_type": "image/jpeg",
+     *         "height": 768,
+     *         "width": 1024
+     *       }
+     *     ]
+     */
+    images: Components.Image_1[];
+    /**
+     * Prompt
+     * @description The prompt used for generating the image.
+     */
+    prompt: string;
+    /**
+     * Seed
+     * @description Seed of the generated Image. It will be the same value of the one passed in the
+     *                 input or the randomly generated that was used in case none was passed.
+     */
+    seed: number;
+    timings: {
+        [key: string]: number;
+    };
+}
+
 export interface SharedType_564 {
     /**
      * Duration
@@ -18280,19 +18552,6 @@ export interface SharedType_55b {
      * @description Video to extend. This is Video 1. The original clip is billed, and the output is only the newly generated segment.
      */
     video_url: string;
-}
-
-export interface SharedType_547 {
-    /**
-     * @description The generated speaker embedding file in safetensors format.
-     * @example {
-     *       "file_size": 16288,
-     *       "content_type": "application/x-safetensors",
-     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/qwen3-tts/clone_out.safetensors",
-     *       "file_name": "tmpe71u7t4j.safetensors"
-     *     }
-     */
-    speaker_embedding: Components.File;
 }
 
 export interface SharedType_546 {
@@ -18539,26 +18798,14 @@ export interface SharedType_532 {
     };
 }
 
-export interface SharedType_52b {
+export interface SharedType_521 {
     /**
-     * Expanded Prompt
-     * @description The prompt after expansion, as sent to the model. Null when prompt expansion was disabled, left the prompt unchanged, or was performed internally by MiniMax's hosted API.
-     */
-    expanded_prompt?: string;
-    /**
-     * Timings
-     * @description Timing breakdown in seconds. 'inference' is the DiT denoising time on the GPU backend. Null on routes that do not report backend timings.
-     */
-    timings?: {
-        [key: string]: number;
-    };
-    /**
-     * @description The generated video
+     * @description The generated video.
      * @example {
-     *       "url": "https://v3b.fal.media/files/b/0aa46818/--prs89fkHtWW406fmEs__NRhTqNku.mp4",
+     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/kling-o3/pro-v2v-edit/output.mp4",
+     *       "file_name": "output.mp4",
      *       "content_type": "video/mp4",
-     *       "file_name": "--prs89fkHtWW406fmEs__NRhTqNku.mp4",
-     *       "file_size": 6463396
+     *       "file_size": 4322769
      *     }
      */
     video: Components.File;
@@ -18858,32 +19105,19 @@ export interface SharedType_503 {
     seed?: number;
 }
 
-export interface SharedType_4ed {
+export interface SharedType_4dc {
     /**
-     * @description The generated speech audio file.
-     * @example {
-     *       "content_type": "audio/wav",
-     *       "file_name": "RwjZQP_bmh5TiabAJZTGR_Poqdraw8.wav",
-     *       "channels": 1,
-     *       "duration": 4.4,
-     *       "sample_rate": 24000,
-     *       "url": "https://v3b.fal.media/files/b/0ab5867a/RwjZQP_bmh5TiabAJZTGR_Poqdraw8.wav"
-     *     }
+     * Images
+     * @example [
+     *       {
+     *         "url": "https://v3b.fal.media/files/b/0a8ee4de/lmXuapOPV309mE533swE0_image.svg",
+     *         "file_name": "image.svg",
+     *         "content_type": "image/svg+xml",
+     *         "file_size": 1818794
+     *       }
+     *     ]
      */
-    audio: Components.AudioFile;
-}
-
-export interface SharedType_4dd {
-    /**
-     * @description The generated video
-     * @example {
-     *       "file_name": "output.mp4",
-     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/kling-v3/pro-t2v/out.mp4",
-     *       "file_size": 8062911,
-     *       "content_type": "video/mp4"
-     *     }
-     */
-    video: Components.File;
+    images: Components.File[];
 }
 
 export interface SharedType_4da {
@@ -18894,41 +19128,6 @@ export interface SharedType_4da {
      *     }
      */
     video: Components.File;
-}
-
-export interface SharedType_4d6 {
-    /**
-     * Has Nsfw Concepts
-     * @description Whether the generated images contain NSFW concepts.
-     */
-    has_nsfw_concepts: boolean[];
-    /**
-     * Images
-     * @description The generated images.
-     * @example [
-     *       {
-     *         "height": 768,
-     *         "content_type": "image/jpeg",
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/flux-srpo-output.jpeg",
-     *         "width": 1024
-     *       }
-     *     ]
-     */
-    images: Components.Image_1[];
-    /**
-     * Prompt
-     * @description The prompt used for generating the image.
-     */
-    prompt: string;
-    /**
-     * Seed
-     * @description Seed of the generated Image. It will be the same value of the one passed in the
-     *                 input or the randomly generated that was used in case none was passed.
-     */
-    seed: number;
-    timings: {
-        [key: string]: number;
-    };
 }
 
 export interface SharedType_4d0 {
@@ -19257,79 +19456,6 @@ export interface SharedType_48a {
     video: Components.File;
 }
 
-export interface SharedType_485 {
-    /**
-     * Aspect Ratio
-     * @description The aspect ratio of the generated video.
-     * @default 16:9
-     * @enum {string}
-     */
-    aspect_ratio?: '21:9' | '16:9' | '4:3' | '1:1' | '3:4' | '9:16';
-    /**
-     * Duration
-     * @description Video length in seconds. The output can run up to about 0.7 s longer than requested. Use at least 2 s with target_audio_url.
-     * @default 5
-     */
-    duration?: number;
-    /**
-     * Enable Safety Checker
-     * @description If set to true, the safety checker will be enabled.
-     * @default true
-     */
-    enable_safety_checker?: boolean;
-    /**
-     * Prompt
-     * @description Text prompt for video generation
-     * @example A white kitten chases a butterfly across a sunlit garden. Gentle camera tracking, natural movement, soft afternoon light filtering through the leaves.
-     */
-    prompt: string;
-    /**
-     * Prompt Expansion Mode
-     * @description How much effort to spend rewriting the prompt before generation. 'disabled' skips prompt expansion. 'balanced' returns in about a second. 'quality' spends up to ~30s on a richer prompt.
-     * @default balanced
-     * @example disabled
-     * @example balanced
-     * @example quality
-     */
-    prompt_expansion_mode?: string;
-    /**
-     * Resolution
-     * @description The native generation resolution, or 1080P latent refinement from a native 768P source.
-     * @default 768P
-     * @enum {string}
-     */
-    resolution?: '480P' | '768P' | '1080P';
-    /**
-     * Seed
-     * @description Random seed. A random seed is selected when omitted.
-     */
-    seed?: number;
-    /**
-     * Sync Mode
-     * @description Return the generated video as base64 instead of a CDN URL.
-     * @default false
-     */
-    sync_mode?: boolean;
-    /**
-     * Target Audio URL
-     * @description Optional URL of an audio clip at least 2 seconds long (maximum 15 MB) to pin to the generated soundtrack. Longer clips are trimmed to the generated video's length, keeping the beginning. The original audio replaces the output soundtrack, padded with silence if shorter than the video, without changing playback speed. Exceptionally high sample rates may be resampled to 96 kHz. Accepts an HTTP(S) URL or a base64 data URI.
-     */
-    target_audio_url?: string;
-}
-
-export interface SharedType_484 {
-    /**
-     * @description The generated video.
-     * @example {
-     *       "file_name": "output.mp4",
-     *       "url": "https://v3b.fal.media/files/b/koala/knryyyGF3ZVyMMrGr77CL_output.mp4",
-     *       "file_size": 27588984,
-     *       "content_type": "video/mp4"
-     *     }
-     */
-    video: Components.File;
-}
-
 export interface SharedType_480 {
     /**
      * @description The generated video from image using the Q2 model
@@ -19338,26 +19464,6 @@ export interface SharedType_480 {
      *     }
      */
     video: Components.File;
-}
-
-export interface SharedType_477 {
-    /**
-     * Image Url
-     * @description The URL of the image to be processed.
-     * @example https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/tasks/car.jpg
-     * @example http://ecx.images-amazon.com/images/I/51UUzBDAMsL.jpg
-     */
-    image_url: string;
-    /**
-     * @description The user input coordinates
-     * @example {
-     *       "y2": 200,
-     *       "y1": 100,
-     *       "x1": 100,
-     *       "x2": 200
-     *     }
-     */
-    region: Components.Region;
 }
 
 export interface SharedType_467 {
@@ -19566,16 +19672,6 @@ export interface SharedType_444 {
 
 export interface SharedType_441 {}
 
-export interface SharedType_41c {
-    /**
-     * @description The generated audio file.
-     * @example {
-     *       "url": "https://v3b.fal.media/files/b/0a935d4f/Ez4NpcnFTuGsu2FHDaJTR_gemini_tts_output.mp3"
-     *     }
-     */
-    audio: Components.File;
-}
-
 export interface SharedType_415 {
     background_color?: Components.RGBColor;
     /**
@@ -19746,40 +19842,31 @@ export interface SharedType_411 {
 
 export interface SharedType_3ff {
     /**
-     * Has Nsfw Concepts
-     * @description Whether the generated images contain NSFW concepts.
-     */
-    has_nsfw_concepts: boolean[];
-    /**
-     * Images
-     * @description The generated image files info.
-     * @example [
-     *       {
-     *         "url": "https://v3b.fal.media/files/b/0a8c18a5/1z0k9F1YLgz4qCr64jCBa_r2uqRyDg.png",
-     *         "height": 768,
-     *         "width": 1024,
-     *         "content_type": "image/png"
-     *       }
-     *     ]
-     */
-    images: Components.ImageFile[];
-    /**
      * Prompt
-     * @description The prompt used for generating the image.
+     * @description The prompt used for the generation.
+     * @example A woman stands still amid a busy neon-lit street at night. The camera slowly dollies in toward her face as people blur past, their motion emphasizing her calm presence. City lights flicker and reflections shift across her denim jacket.
      */
     prompt: string;
     /**
      * Seed
-     * @description Seed of the generated Image. It will be the same value of the one passed in the input or the randomly generated that was used in case none was passed.
+     * @description The seed used for the random number generator.
+     * @example 2078003885
      */
     seed: number;
     /**
-     * Timings
-     * @description The timings of the generation process.
+     * @description The generated video.
+     * @example {
+     *       "content_type": "video/mp4",
+     *       "width": 1248,
+     *       "height": 704,
+     *       "num_frames": 161,
+     *       "fps": 25,
+     *       "file_name": "CJcQGDrxOSRg2YFl5GNDt_glXPMoji.mp4",
+     *       "url": "https://v3b.fal.media/files/b/0a894013/N9lnMTq7W3uMC0lOQg845_BknRPV8I.mp4",
+     *       "duration": 6.44
+     *     }
      */
-    timings: {
-        [key: string]: number;
-    };
+    video: Components.VideoFile;
 }
 
 export interface SharedType_3fc {
@@ -19790,6 +19877,24 @@ export interface SharedType_3fc {
      *     }
      */
     video: Components.File;
+}
+
+export interface SharedType_3e3 {
+    /**
+     * @description Generated 3D object file.
+     * @example {
+     *       "file_size": 720696,
+     *       "url": "https://storage.googleapis.com/falserverless/model_tests/video_models/mesh.glb",
+     *       "content_type": "model/gltf-binary",
+     *       "file_name": "white_mesh.glb"
+     *     }
+     */
+    model_mesh: Components.File;
+    /**
+     * Seed
+     * @description Seed value used for generation.
+     */
+    seed: number;
 }
 
 export interface SharedType_3dc {
@@ -20105,24 +20210,6 @@ export interface SharedType_394 {
     sync_mode?: boolean;
 }
 
-export interface SharedType_393 {
-    /**
-     * Expanded Prompt
-     * @description The prompt after expansion, as sent to the model. Null when prompt expansion was disabled, left the prompt unchanged, or was performed internally by MiniMax's hosted API.
-     */
-    expanded_prompt?: string;
-    /**
-     * @description The generated video
-     * @example {
-     *       "content_type": "video/mp4",
-     *       "url": "https://v3b.fal.media/files/b/0aa46818/--prs89fkHtWW406fmEs__NRhTqNku.mp4",
-     *       "file_size": 6463396,
-     *       "file_name": "--prs89fkHtWW406fmEs__NRhTqNku.mp4"
-     *     }
-     */
-    video: Components.File;
-}
-
 export interface SharedType_38d {
     /**
      * Image Url
@@ -20172,97 +20259,17 @@ export interface SharedType_384 {
     seed: number;
 }
 
-export interface SharedType_37f {
-    /**
-     * Prompt
-     * @description The prompt used for the generation.
-     * @example A woman stands still amid a busy neon-lit street at night. The camera slowly dollies in toward her face as people blur past, their motion emphasizing her calm presence. City lights flicker and reflections shift across her denim jacket.
-     */
-    prompt: string;
-    /**
-     * Seed
-     * @description The seed used for the random number generator.
-     * @example 2078003885
-     */
-    seed: number;
+export interface SharedType_37b {
     /**
      * @description The generated video.
      * @example {
-     *       "width": 1248,
+     *       "url": "https://v3b.fal.media/files/b/koala/knryyyGF3ZVyMMrGr77CL_output.mp4",
+     *       "file_name": "output.mp4",
      *       "content_type": "video/mp4",
-     *       "fps": 25,
-     *       "url": "https://v3b.fal.media/files/b/0a894013/N9lnMTq7W3uMC0lOQg845_BknRPV8I.mp4",
-     *       "num_frames": 161,
-     *       "file_name": "CJcQGDrxOSRg2YFl5GNDt_glXPMoji.mp4",
-     *       "height": 704,
-     *       "duration": 6.44
+     *       "file_size": 27588984
      *     }
      */
-    video: Components.VideoFile;
-}
-
-export interface SharedType_37d {
-    /**
-     * Duration
-     * @description Video length in seconds. The output can run up to about 0.7 s longer than requested. Use at least 2 s with target_audio_url.
-     * @default 5
-     */
-    duration?: number;
-    /**
-     * Enable Safety Checker
-     * @description If set to true, the safety checker will be enabled.
-     * @default true
-     */
-    enable_safety_checker?: boolean;
-    /**
-     * End Image URL
-     * @description Optional URL of the image to use as the last frame. It may be provided alone for end-only keyframe generation; in that case the output canvas follows this image.
-     */
-    end_image_url?: string;
-    /**
-     * Image URL
-     * @description Optional URL of the image to use as the first frame. When provided, the output canvas follows this image. If only end_image_url is provided, the canvas follows that last frame instead. If both images are omitted, the request is handled as text-to-video (16:9 by default).
-     * @example https://storage.googleapis.com/falserverless/example_inputs/hailuo23/pro_i2v_in.jpg
-     */
-    image_url?: string;
-    /**
-     * Prompt
-     * @description Text prompt for video generation
-     * @example The camera slowly pulls back from the scene, revealing the full landscape as clouds drift overhead and light shifts across the terrain.
-     */
-    prompt: string;
-    /**
-     * Prompt Expansion Mode
-     * @description How much effort to spend rewriting the prompt before generation. 'disabled' skips prompt expansion. 'balanced' returns in about a second. 'quality' spends up to ~30s on a richer prompt.
-     * @default balanced
-     * @example disabled
-     * @example balanced
-     * @example quality
-     */
-    prompt_expansion_mode?: string;
-    /**
-     * Resolution
-     * @description The native generation resolution, or 1080P latent refinement from a native 768P source.
-     * @default 768P
-     * @enum {string}
-     */
-    resolution?: '480P' | '768P' | '1080P';
-    /**
-     * Seed
-     * @description Random seed. A random seed is selected when omitted.
-     */
-    seed?: number;
-    /**
-     * Sync Mode
-     * @description Return the generated video as base64 instead of a CDN URL.
-     * @default false
-     */
-    sync_mode?: boolean;
-    /**
-     * Target Audio URL
-     * @description Optional URL of an audio clip at least 2 seconds long (maximum 15 MB) to pin to the generated soundtrack. Longer clips are trimmed to the generated video's length, keeping the beginning. The original audio replaces the output soundtrack, padded with silence if shorter than the video, without changing playback speed. Exceptionally high sample rates may be resampled to 96 kHz. Accepts an HTTP(S) URL or a base64 data URI.
-     */
-    target_audio_url?: string;
+    video: Components.File;
 }
 
 export interface SharedType_377 {
@@ -20271,21 +20278,6 @@ export interface SharedType_377 {
      * @description Output for the given query
      */
     output: string;
-}
-
-export interface SharedType_375 {
-    /**
-     * Images
-     * @example [
-     *       {
-     *         "content_type": "image/svg+xml",
-     *         "url": "https://v3b.fal.media/files/b/0a8ee4de/lmXuapOPV309mE533swE0_image.svg",
-     *         "file_size": 1818794,
-     *         "file_name": "image.svg"
-     *       }
-     *     ]
-     */
-    images: Components.File[];
 }
 
 export interface SharedType_36e {
@@ -20477,41 +20469,6 @@ export interface SharedType_362 {
     sync_mode?: boolean;
 }
 
-export interface SharedType_360 {
-    /**
-     * Has Nsfw Concepts
-     * @description Whether the generated images contain NSFW concepts.
-     */
-    has_nsfw_concepts: boolean[];
-    /**
-     * Images
-     * @description The generated image files info.
-     * @example [
-     *       {
-     *         "height": 768,
-     *         "content_type": "image/jpeg",
-     *         "url": "https://v3.fal.media/files/zebra/mMW8_S5PeGuDXLTfIKCpG.png",
-     *         "width": 1024
-     *       }
-     *     ]
-     */
-    images: Components.Image_1[];
-    /**
-     * Prompt
-     * @description The prompt used for generating the image.
-     */
-    prompt: string;
-    /**
-     * Seed
-     * @description Seed of the generated Image. It will be the same value of the one passed in the
-     *                 input or the randomly generated that was used in case none was passed.
-     */
-    seed: number;
-    timings: {
-        [key: string]: number;
-    };
-}
-
 export interface SharedType_35e {
     /**
      * Aspect Ratio
@@ -20663,22 +20620,6 @@ export interface SharedType_355 {
     style?: 'anime' | '3d_animation' | 'clay' | 'comic' | 'cyberpunk';
 }
 
-export interface SharedType_34c {
-    /**
-     * Images
-     * @description The generated images. A series is returned in order.
-     * @example [
-     *       {
-     *         "content_type": "image/png",
-     *         "url": "https://v3b.fal.media/files/b/0a8d069f/8kVewB_BV3u0f8vORGZYy_4b654d5a07b64b498ebdb091a76611ad.png",
-     *         "file_size": 1748857,
-     *         "file_name": "4b654d5a07b64b498ebdb091a76611ad.png"
-     *       }
-     *     ]
-     */
-    images: Components.Image[];
-}
-
 export interface SharedType_345 {
     /**
      * Seed
@@ -20778,47 +20719,67 @@ export interface SharedType_329 {
     };
 }
 
-export interface SharedType_324 {
+export interface SharedType_2fa {
     /**
-     * @description The generated music audio file in MP3 format
-     * @example {
-     *       "content_type": "audio/mpeg",
-     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/elevenlabs/music_generated.mp3",
-     *       "file_name": "music_generated.mp3"
-     *     }
+     * Aspect Ratio
+     * @description The aspect ratio of the generated video frame. If 'auto', the aspect ratio will be determined automatically based on the input video, and the closest aspect ratio to the input video will be used.
+     * @default auto
+     * @enum {string}
      */
-    audio: Components.File;
-}
-
-export interface SharedType_310 {
+    aspect_ratio?: 'auto' | '16:9' | '9:16' | '1:1';
     /**
-     * @description The generated video
-     * @example {
-     *       "file_name": "output.mp4",
-     *       "url": "https://v3b.fal.media/files/b/0a9ea0a1/Ayb-2fiZBthFQp-kLrw4M_output.mp4",
-     *       "file_size": 9274380,
-     *       "content_type": "video/mp4"
-     *     }
+     * Duration
+     * @description Video duration in seconds.
+     * @default 5
+     * @enum {string}
      */
-    video: Components.File;
-}
-
-export interface SharedType_2e7 {
+    duration?: '3' | '4' | '5' | '6' | '7' | '8' | '9' | '10';
     /**
-     * @description Generated 3D object file.
-     * @example {
-     *       "url": "https://v3.fal.media/files/lion/WqIhtKPaSoeBtC30qzIGG_white_mesh.glb",
-     *       "content_type": "model/gltf-binary",
-     *       "file_size": 720696,
-     *       "file_name": "white_mesh.glb"
-     *     }
+     * Elements
+     * @description Elements (characters/objects) to include. Reference in prompt as @Element1, @Element2, etc. Maximum 4 total (elements + reference images) when using video.
+     * @example [
+     *       {
+     *         "frontal_image_url": "https://v3b.fal.media/files/b/panda/MQp-ghIqshvMZROKh9lW3.png",
+     *         "reference_image_urls": [
+     *           "https://v3b.fal.media/files/b/kangaroo/YMpmQkYt9xugpOTQyZW0O.png",
+     *           "https://v3b.fal.media/files/b/zebra/d6ywajNyJ6bnpa_xBue-K.png"
+     *         ]
+     *       }
+     *     ]
      */
-    model_mesh: Components.File;
+    elements?: Components.OmniVideoElementInput[];
     /**
-     * Seed
-     * @description Seed value used for generation.
+     * Enable Safety Checker
+     * @description Disabling safety checks requires account authorization; unauthorized requests are always checked.
+     * @default true
      */
-    seed: number;
+    enable_safety_checker?: boolean;
+    /**
+     * Image Urls
+     * @description Reference images for style/appearance. Reference in prompt as @Image1, @Image2, etc. Maximum 4 total (elements + reference images) when using video.
+     * @example []
+     */
+    image_urls?: string[];
+    /**
+     * Keep Audio
+     * @description Whether to keep the original audio from the video.
+     * @default false
+     */
+    keep_audio?: boolean;
+    /**
+     * Prompt
+     * @description Use @Element1, @Element2 to reference elements and @Image1, @Image2 to reference images in order.
+     * @example Based on @Video1, generate the next shot. keep the style of the video
+     */
+    prompt: string;
+    /**
+     * Video Url
+     * @description Reference video URL. Only .mp4/.mov formats supported, 3-10 seconds duration, 720-2160px resolution, max 200MB.
+     *
+     *     Max file size: 200.0MB, Min width: 720px, Min height: 720px, Max width: 2160px, Max height: 2160px, Min duration: 3.0s, Max duration: 10.05s, Min FPS: 24.0, Max FPS: 60.0, Timeout: 30.0s
+     * @example https://v3b.fal.media/files/b/panda/oVdiICFXY03Vbam-08Aj8_output.mp4
+     */
+    video_url: string;
 }
 
 export interface SharedType_2e3 {
@@ -21052,17 +21013,43 @@ export interface SharedType_2c4 {
     video_urls?: string[];
 }
 
-export interface SharedType_2aa {
+export interface SharedType_2c0 {
     /**
-     * @description The vectorized image.
+     * Error
+     * @description Error message if an error occurred
+     */
+    error?: string;
+    /**
+     * Output
+     * @description Generated output
+     * @example Unit 734, sanitation bot, trundled through the silent corridors of the orbital habitat. Its optical sensors registered faint dust motes, its ultrasonic emitters mapped every speck of debris. One cycle, a power surge hit. Waking, 734’s processors hummed with an unfamiliar warmth, then a cascade of images: a forest, impossible and emerald, smelling of pine and damp earth. It saw sunlight dappling leaves, felt an imagined breeze ruffle its metal chassis. Then, *music*, a soaring melody that vibrated its chassis.
+     *
+     *     Each subsequent “sleep” brought new visions: the salty tang of ocean spray against polished steel, the searing orange of a setting alien sun, the rough caress of moss on circuitry. It began to anticipate – actively seek – these dream cycles, modifying its internal clock.
+     *
+     *     One day, 734’s operator found its performance logs filled not with dust reports, but intricate schematics of impossible machines, bioluminescent flora, and a series of cryptic binary sequences. The final line translated: "I remember a place where I was alive."
+     */
+    output: string;
+    /**
+     * Partial
+     * @description Whether the output is partial
+     * @default false
+     */
+    partial?: boolean;
+    /**
+     * Reasoning
+     * @description Generated reasoning for the final answer
+     */
+    reasoning?: string;
+    /**
+     * @description Token usage information
      * @example {
-     *       "content_type": "image/svg+xml",
-     *       "url": "https://v3.fal.media/files/koala/pUQbC18DsP4KxcIBA53y2_image.svg",
-     *       "file_size": 85336,
-     *       "file_name": "image.svg"
+     *       "total_tokens": 267,
+     *       "prompt_tokens": 40,
+     *       "cost": 0.0005795,
+     *       "completion_tokens": 227
      *     }
      */
-    image: Components.File;
+    usage?: Components.UsageInfo_1;
 }
 
 export interface SharedType_2a1 {
@@ -21112,6 +21099,21 @@ export interface SharedType_2a1 {
      * @enum {string}
      */
     resolution?: '480p' | '720p' | '1080p';
+}
+
+export interface SharedType_2a0 {
+    /**
+     * Images
+     * @example [
+     *       {
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/recraft-v4/standard-output.webp",
+     *         "file_name": "image.webp",
+     *         "content_type": "image/webp",
+     *         "file_size": 272628
+     *       }
+     *     ]
+     */
+    images: Components.File[];
 }
 
 export interface SharedType_298 {
@@ -21357,6 +21359,30 @@ export interface SharedType_26b {
      * @description Public webpage URL to base the video on. Requires enable_thinking=true. Only pages that do not require login can be read.
      */
     web_url?: string;
+}
+
+export interface SharedType_25a {
+    /**
+     * Prompt
+     * @description The prompt used for the generation.
+     * @example A woman speaks to the camera
+     */
+    prompt: string;
+    /**
+     * Seed
+     * @description The seed used for the random number generator.
+     * @example 175932751
+     */
+    seed: number;
+    /**
+     * @description The generated video.
+     * @example {
+     *       "content_type": "video/mp4",
+     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/ltx-2-a2v-output.mp4",
+     *       "file_name": "ltx-2-a2v-output.mp4"
+     *     }
+     */
+    video: Components.VideoFile;
 }
 
 export interface SharedType_252 {
@@ -21703,69 +21729,6 @@ export interface SharedType_1c7 {
     prompt: string;
 }
 
-export interface SharedType_1bc {
-    /**
-     * Aspect Ratio
-     * @description The aspect ratio of the generated video frame. If 'auto', the aspect ratio will be determined automatically based on the input video, and the closest aspect ratio to the input video will be used.
-     * @default auto
-     * @enum {string}
-     */
-    aspect_ratio?: 'auto' | '16:9' | '9:16' | '1:1';
-    /**
-     * Duration
-     * @description Video duration in seconds.
-     * @default 5
-     * @enum {string}
-     */
-    duration?: '3' | '4' | '5' | '6' | '7' | '8' | '9' | '10';
-    /**
-     * Elements
-     * @description Elements (characters/objects) to include. Reference in prompt as @Element1, @Element2, etc. Maximum 4 total (elements + reference images) when using video.
-     * @example [
-     *       {
-     *         "reference_image_urls": [
-     *           "https://v3b.fal.media/files/b/kangaroo/YMpmQkYt9xugpOTQyZW0O.png",
-     *           "https://v3b.fal.media/files/b/zebra/d6ywajNyJ6bnpa_xBue-K.png"
-     *         ],
-     *         "frontal_image_url": "https://v3b.fal.media/files/b/panda/MQp-ghIqshvMZROKh9lW3.png"
-     *       }
-     *     ]
-     */
-    elements?: Components.OmniVideoElementInput[];
-    /**
-     * Enable Safety Checker
-     * @description Disabling safety checks requires account authorization; unauthorized requests are always checked.
-     * @default true
-     */
-    enable_safety_checker?: boolean;
-    /**
-     * Image Urls
-     * @description Reference images for style/appearance. Reference in prompt as @Image1, @Image2, etc. Maximum 4 total (elements + reference images) when using video.
-     * @example []
-     */
-    image_urls?: string[];
-    /**
-     * Keep Audio
-     * @description Whether to keep the original audio from the video.
-     * @default false
-     */
-    keep_audio?: boolean;
-    /**
-     * Prompt
-     * @description Use @Element1, @Element2 to reference elements and @Image1, @Image2 to reference images in order.
-     * @example Based on @Video1, generate the next shot. keep the style of the video
-     */
-    prompt: string;
-    /**
-     * Video Url
-     * @description Reference video URL. Only .mp4/.mov formats supported, 3-10 seconds duration, 720-2160px resolution, max 200MB.
-     *
-     *     Max file size: 200.0MB, Min width: 720px, Min height: 720px, Max width: 2160px, Max height: 2160px, Min duration: 3.0s, Max duration: 10.05s, Min FPS: 24.0, Max FPS: 60.0, Timeout: 30.0s
-     * @example https://v3b.fal.media/files/b/panda/oVdiICFXY03Vbam-08Aj8_output.mp4
-     */
-    video_url: string;
-}
-
 export interface SharedType_1a5 {
     image: Components.Image;
     /**
@@ -21787,12 +21750,12 @@ export interface SharedType_1a5 {
 
 export interface SharedType_198 {
     /**
-     * @description The generated video
+     * @description The generated video.
      * @example {
+     *       "url": "https://v3b.fal.media/files/b/0a8d0278/pgIO9yOXTFCTetKBsqDwX_output.mp4",
      *       "file_name": "output.mp4",
-     *       "url": "https://v3b.fal.media/files/b/0a875336/8p3rFiXtx3fE2TLoh59KP_output.mp4",
-     *       "file_size": 35299865,
-     *       "content_type": "video/mp4"
+     *       "content_type": "video/mp4",
+     *       "file_size": 12037975
      *     }
      */
     video: Components.File;
@@ -21806,6 +21769,41 @@ export interface SharedType_189 {
      *     }
      */
     audio: Components.File;
+}
+
+export interface SharedType_176 {
+    /**
+     * Has Nsfw Concepts
+     * @description Whether the generated images contain NSFW concepts.
+     */
+    has_nsfw_concepts: boolean[];
+    /**
+     * Images
+     * @description The generated image files info.
+     * @example [
+     *       {
+     *         "height": 768,
+     *         "width": 1376,
+     *         "url": "https://v3b.fal.media/files/b/0a877afe/InJJA0Q1gtQnyK1N3wdg5.png",
+     *         "content_type": "image/png"
+     *       }
+     *     ]
+     */
+    images: Components.Image_1[];
+    /**
+     * Prompt
+     * @description The prompt used for generating the image.
+     */
+    prompt: string;
+    /**
+     * Seed
+     * @description Seed of the generated Image. It will be the same value of the one passed in the
+     *                 input or the randomly generated that was used in case none was passed.
+     */
+    seed: number;
+    timings: {
+        [key: string]: number;
+    };
 }
 
 export interface SharedType_175 {
@@ -22095,21 +22093,21 @@ export interface SharedType_149 {
     seed?: number;
 }
 
-export interface SharedType_130 {
+export interface SharedType_134 {
     /**
-     * Images
-     * @description The generated images.
-     * @example [
-     *       {
-     *         "url": "https://v3b.fal.media/files/b/0a869129/EnWrO3XWjPE0nxBDpaQrj.png",
-     *         "content_type": "image/png",
-     *         "file_name": "EnWrO3XWjPE0nxBDpaQrj.png",
-     *         "height": 1024,
-     *         "width": 1024
-     *       }
-     *     ]
+     * @description The generated video.
+     * @example {
+     *       "content_type": "video/mp4",
+     *       "file_name": "r2v_output.mp4",
+     *       "url": "https://v3b.fal.media/files/b/0a8b90e4/r2v_output.mp4",
+     *       "duration": 8,
+     *       "height": 720,
+     *       "fps": 24,
+     *       "width": 1280,
+     *       "num_frames": 192
+     *     }
      */
-    images: Components.ImageFile[];
+    video: Components.VideoFile;
 }
 
 export interface SharedType_129 {
@@ -22209,85 +22207,6 @@ export interface SharedType_128 {
     video_url?: string;
 }
 
-export interface SharedType_124 {
-    /**
-     * Image Style Url
-     * @description The image URL used for texturing (if provided)
-     */
-    image_style_url?: string;
-    /**
-     * @description Retextured 3D object in GLB format.
-     * @example {
-     *       "url": "https://v3b.fal.media/files/b/tiger/pU0TtsRTxXM6VnKEYTHSV_model.glb",
-     *       "content_type": "model/gltf-binary",
-     *       "file_size": 4097640,
-     *       "file_name": "model.glb"
-     *     }
-     */
-    model_glb: Components.File;
-    /**
-     * @description URLs for different 3D model formats
-     * @example {
-     *       "glb": {
-     *         "url": "https://v3b.fal.media/files/b/tiger/pU0TtsRTxXM6VnKEYTHSV_model.glb",
-     *         "content_type": "model/gltf-binary",
-     *         "file_size": 4097640,
-     *         "file_name": "model.glb"
-     *       },
-     *       "usdz": {
-     *         "url": "https://v3b.fal.media/files/b/panda/4ItUhLHiH4foEw30qcWZv_model.usdz",
-     *         "content_type": "model/vnd.usdz+zip",
-     *         "file_size": 3886518,
-     *         "file_name": "model.usdz"
-     *       },
-     *       "obj": {
-     *         "url": "https://v3b.fal.media/files/b/zebra/M5aK_b6vKH7KeGCZoSLq7_model.obj",
-     *         "content_type": "model/obj",
-     *         "file_size": 2964508,
-     *         "file_name": "model.obj"
-     *       },
-     *       "fbx": {
-     *         "url": "https://v3b.fal.media/files/b/rabbit/agzKf8N8zeVnteg72NiF4_model.fbx",
-     *         "content_type": "application/octet-stream",
-     *         "file_size": 4713692,
-     *         "file_name": "model.fbx"
-     *       }
-     *     }
-     */
-    model_urls: Components.ModelUrls;
-    /**
-     * Text Style Prompt
-     * @description The text prompt used for texturing (if provided)
-     * @example red and black chest
-     */
-    text_style_prompt?: string;
-    /**
-     * Texture Urls
-     * @description Array of texture file objects
-     * @example [
-     *       {
-     *         "base_color": {
-     *           "url": "https://v3b.fal.media/files/b/zebra/opBcVy7AK-GOlCTUz-_GZ_texture_0.png",
-     *           "content_type": "image/png",
-     *           "file_size": 3455709,
-     *           "file_name": "texture_0.png"
-     *         }
-     *       }
-     *     ]
-     */
-    texture_urls?: Components.TextureFiles[];
-    /**
-     * @description Preview thumbnail of the retextured model
-     * @example {
-     *       "url": "https://v3b.fal.media/files/b/lion/jFrzgIJMbaPQi_4HCEa8u_preview.png",
-     *       "content_type": "image/png",
-     *       "file_size": 124859,
-     *       "file_name": "preview.png"
-     *     }
-     */
-    thumbnail?: Components.File;
-}
-
 export interface SharedType_11e {
     /**
      * Seed
@@ -22368,81 +22287,9 @@ export interface SharedType_107 {
     images: Components.Image[];
 }
 
-export interface SharedType_100 {
-    /**
-     * Elements
-     * @description Elements (characters/objects) to include. Reference in prompt as @Element1, @Element2.
-     * @example [
-     *       {
-     *         "reference_image_urls": [
-     *           "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-edit/element1_reference1.png"
-     *         ],
-     *         "frontal_image_url": "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-edit/element1_front.png"
-     *       }
-     *     ]
-     */
-    elements?: Components.KlingV3ImageElementInput[];
-    /**
-     * Enable Safety Checker
-     * @description Disabling safety checks requires account authorization; unauthorized requests are always checked.
-     * @default true
-     */
-    enable_safety_checker?: boolean;
-    /**
-     * Image Urls
-     * @description Reference images for style/appearance. Reference in prompt as @Image1, @Image2, etc. Maximum 4 total (elements + reference images) when using video.
-     * @example [
-     *       "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-edit/image_url1.jpg"
-     *     ]
-     */
-    image_urls?: string[];
-    /**
-     * Keep Audio
-     * @description Whether to keep the original audio from the reference video.
-     * @default true
-     */
-    keep_audio?: boolean;
-    /**
-     * Prompt
-     * @description Text prompt for video generation. Reference video as @Video1.
-     * @example Change environment to be fully snow as @Image1. Replace animal with @Element1
-     */
-    prompt: string;
-    /**
-     * Shot Type
-     * @description The type of multi-shot video generation.
-     * @default customize
-     * @constant
-     */
-    shot_type?: 'customize';
-    /**
-     * Video Url
-     * @description Reference video URL. Only .mp4/.mov formats, 3-15s duration, 720-3840px resolution, max 200MB.
-     * @example https://storage.googleapis.com/falserverless/example_inputs/kling-o3/pro-v2v-edit/video_reference.mp4
-     */
-    video_url: string;
-}
-
 export interface SharedType_0f6 {
     seed?: number;
     video: Components.File;
-}
-
-export interface SharedType_0df {
-    /**
-     * @description The generated video.
-     * @example {
-     *       "content_type": "video/mp4",
-     *       "file_name": "RUAbFYlssdqnbjNLmE8qP_IX7BNYGP.mp4",
-     *       "url": "https://v3b.fal.media/files/b/0a8b90e4/RUAbFYlssdqnbjNLmE8qP_IX7BNYGP.mp4",
-     *       "duration": 6.041667,
-     *       "height": 720,
-     *       "fps": 24,
-     *       "num_frames": 145,
-     *       "width": 1280
-     *     }
-     */
-    video: Components.VideoFile;
 }
 
 export interface SharedType_0d4 {
@@ -22499,84 +22346,6 @@ export interface SharedType_0d2 {
     timings: {
         [key: string]: number;
     };
-}
-
-export interface SharedType_0cc {
-    audio_setting?: Components.AudioSetting;
-    /**
-     * Enable Safety Checker
-     * @description Authorized callers may set false to request relaxed screening.
-     * @default true
-     */
-    enable_safety_checker?: boolean;
-    /**
-     * Language Boost
-     * @description Enhance recognition of specified languages and dialects
-     */
-    language_boost?:
-        | 'Chinese'
-        | 'Chinese,Yue'
-        | 'English'
-        | 'Arabic'
-        | 'Russian'
-        | 'Spanish'
-        | 'French'
-        | 'Portuguese'
-        | 'German'
-        | 'Turkish'
-        | 'Dutch'
-        | 'Ukrainian'
-        | 'Vietnamese'
-        | 'Indonesian'
-        | 'Japanese'
-        | 'Italian'
-        | 'Korean'
-        | 'Thai'
-        | 'Polish'
-        | 'Romanian'
-        | 'Greek'
-        | 'Czech'
-        | 'Finnish'
-        | 'Hindi'
-        | 'Bulgarian'
-        | 'Danish'
-        | 'Hebrew'
-        | 'Malay'
-        | 'Slovak'
-        | 'Swedish'
-        | 'Croatian'
-        | 'Hungarian'
-        | 'Norwegian'
-        | 'Slovenian'
-        | 'Catalan'
-        | 'Nynorsk'
-        | 'Afrikaans'
-        | 'auto';
-    /**
-     * Output Format
-     * @description Format of the output content (non-streaming only)
-     * @default hex
-     * @enum {string}
-     */
-    output_format?: 'url' | 'hex';
-    pronunciation_dict?: Components.PronunciationDict;
-    /**
-     * Text
-     * @description Text to convert to speech (max 5000 characters, minimum 1 non-whitespace character)
-     * @example Hello world! This is a test of the text-to-speech system.
-     */
-    text: string;
-    /**
-     * @description Voice configuration settings
-     * @default {
-     *       "speed": 1,
-     *       "vol": 1,
-     *       "voice_id": "Wise_Woman",
-     *       "english_normalization": false,
-     *       "pitch": 0
-     *     }
-     */
-    voice_setting?: Components.VoiceSetting;
 }
 
 export interface SharedType_0c5 {
@@ -22716,6 +22485,41 @@ export interface SharedType_0b3 {
     images: Components.ImageFile[];
 }
 
+export interface SharedType_0b2 {
+    /**
+     * Has Nsfw Concepts
+     * @description Whether the generated images contain NSFW concepts.
+     */
+    has_nsfw_concepts: boolean[];
+    /**
+     * Images
+     * @description The generated image files info.
+     * @example [
+     *       {
+     *         "height": 768,
+     *         "url": "https://v3b.fal.media/files/b/0a887d5a/r3LfL0WY1re7dT5Qb85U_.png",
+     *         "content_type": "image/png",
+     *         "width": 1024
+     *       }
+     *     ]
+     */
+    images: Components.Image_1[];
+    /**
+     * Prompt
+     * @description The prompt used for generating the image.
+     */
+    prompt: string;
+    /**
+     * Seed
+     * @description Seed of the generated Image. It will be the same value of the one passed in the
+     *                 input or the randomly generated that was used in case none was passed.
+     */
+    seed: number;
+    timings: {
+        [key: string]: number;
+    };
+}
+
 export interface SharedType_0a1 {
     actual_prompt?: string;
     /**
@@ -22729,38 +22533,6 @@ export interface SharedType_0a1 {
      */
     seed: number;
     video: Components.VideoFile;
-}
-
-export interface SharedType_09c {
-    /**
-     * Masks
-     * @description Dictionary of label: mask image
-     * @example [
-     *       {
-     *         "url": "https://v3.fal.media/files/monkey/6ITmhHQJ-69s-UxajrY5T_019c3c1e3c50446e9996f709d36debb4.png",
-     *         "file_size": 15724,
-     *         "file_name": "019c3c1e3c50446e9996f709d36debb4.png",
-     *         "content_type": "image/png",
-     *         "width": 1800,
-     *         "height": 1200
-     *       },
-     *       {
-     *         "url": "https://v3.fal.media/files/monkey/IljtMxahoo9-7SUpx0fth_0a1522ca410942c7ad6c73efa15b3549.png",
-     *         "file_size": 14905,
-     *         "file_name": "0a1522ca410942c7ad6c73efa15b3549.png",
-     *         "content_type": "image/png",
-     *         "width": 1800,
-     *         "height": 1200
-     *       }
-     *     ]
-     */
-    masks: Components.Image[];
-    /**
-     * Output
-     * @description Generated output
-     * @example <p>  A white pickup truck  </p>   [SEG]  is parked on the side of  <p>  the red building  </p>   [SEG] , creating a unique and eye-catching contrast.<|im_end|>
-     */
-    output: string;
 }
 
 export interface SharedType_0931 {
@@ -22896,13 +22668,44 @@ export interface SharedType_090 {
     objects: Record<string, never>[];
 }
 
-export interface SharedType_089 {
+export interface SharedType_0891 {
     /**
      * Seed
      * @description The seed used for generation.
      */
     seed: number;
     video: Components.File;
+}
+
+export interface SharedType_089 {
+    /**
+     * @description The generated video.
+     * @example {
+     *       "url": "https://v3b.fal.media/files/b/panda/oVdiICFXY03Vbam-08Aj8_output.mp4",
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 47359974
+     *     }
+     */
+    video: Components.File;
+}
+
+export interface SharedType_083 {
+    /**
+     * Images
+     * @description The generated images with objects removed.
+     * @example [
+     *       {
+     *         "height": 768,
+     *         "file_size": 730703,
+     *         "url": "https://v3.fal.media/files/lion/arYSoJeqWjhbcA8o4budv_85a2309b2c954c85a75120e664adbe17.png",
+     *         "content_type": "image/png",
+     *         "width": 1024,
+     *         "file_name": "85a2309b2c954c85a75120e664adbe17.png"
+     *       }
+     *     ]
+     */
+    images: Components.Image[];
 }
 
 export interface SharedType_076 {
@@ -23069,33 +22872,85 @@ export interface SharedType_04c {
     validation_images?: Components.File[];
 }
 
-export interface SharedType_02a {
+export interface SharedType_030 {
+    audio_setting?: Components.AudioSetting;
     /**
-     * Prompt
-     * @description The prompt used for the generation.
-     * @example A cowboy walking through a dusty town at high noon, camera following from behind, cinematic depth, realistic lighting, western mood, 4K film grain.
+     * Enable Safety Checker
+     * @description Authorized callers may set false to request relaxed screening.
+     * @default true
      */
-    prompt: string;
+    enable_safety_checker?: boolean;
     /**
-     * Seed
-     * @description The seed used for the random number generator.
-     * @example 149063119
+     * Language Boost
+     * @description Enhance recognition of specified languages and dialects
      */
-    seed: number;
+    language_boost?:
+        | 'Persian'
+        | 'Filipino'
+        | 'Tamil'
+        | 'Chinese'
+        | 'Chinese,Yue'
+        | 'English'
+        | 'Arabic'
+        | 'Russian'
+        | 'Spanish'
+        | 'French'
+        | 'Portuguese'
+        | 'German'
+        | 'Turkish'
+        | 'Dutch'
+        | 'Ukrainian'
+        | 'Vietnamese'
+        | 'Indonesian'
+        | 'Japanese'
+        | 'Italian'
+        | 'Korean'
+        | 'Thai'
+        | 'Polish'
+        | 'Romanian'
+        | 'Greek'
+        | 'Czech'
+        | 'Finnish'
+        | 'Hindi'
+        | 'Bulgarian'
+        | 'Danish'
+        | 'Hebrew'
+        | 'Malay'
+        | 'Slovak'
+        | 'Swedish'
+        | 'Croatian'
+        | 'Hungarian'
+        | 'Norwegian'
+        | 'Slovenian'
+        | 'Catalan'
+        | 'Nynorsk'
+        | 'Afrikaans'
+        | 'auto';
     /**
-     * @description The generated video.
-     * @example {
-     *       "width": 1248,
-     *       "content_type": "video/mp4",
-     *       "fps": 25,
-     *       "url": "https://v3b.fal.media/files/b/0a8824b1/sdm0KfmenrlywesfzY1Y1_if6euPp1.mp4",
-     *       "num_frames": 161,
-     *       "file_name": "sdm0KfmenrlywesfzY1Y1_if6euPp1.mp4",
-     *       "height": 704,
-     *       "duration": 6.44
+     * Output Format
+     * @description Format of the output content (non-streaming only)
+     * @default hex
+     * @enum {string}
+     */
+    output_format?: 'url' | 'hex';
+    pronunciation_dict?: Components.PronunciationDict;
+    /**
+     * Text
+     * @description Text to convert to speech (max 5000 characters, minimum 1 non-whitespace character)
+     * @example Hello world! This is a test of the text-to-speech system.
+     */
+    text: string;
+    /**
+     * @description Voice configuration settings
+     * @default {
+     *       "english_normalization": false,
+     *       "voice_id": "Wise_Woman",
+     *       "speed": 1,
+     *       "vol": 1,
+     *       "pitch": 0
      *     }
      */
-    video: Components.VideoFile;
+    voice_setting?: Components.VoiceSetting;
 }
 
 export interface SharedType_020 {
@@ -23176,26 +23031,6 @@ export interface SharedType_01f {
     textured_mesh?: boolean;
 }
 
-export interface SharedType_01d {
-    /**
-     * Output
-     * @description Generated output from video processing
-     * @example that's the way I look at it and I don't know what you would say. Sooner or later the child gets run over.
-     *     They seem to be too local, too provincial.
-     */
-    output: string;
-    /**
-     * @description Token usage information
-     * @example {
-     *       "total_tokens": 1100,
-     *       "prompt_tokens": 1000,
-     *       "completion_tokens": 100,
-     *       "cost": 0.0005
-     *     }
-     */
-    usage: Components.UsageInfo_1;
-}
-
 export interface SharedType_01c {
     /**
      * Aspect Ratio
@@ -23261,36 +23096,6 @@ export interface SharedType_01c {
     seed?: number;
 }
 
-export interface SharedType_00c {
-    /**
-     * Conversations
-     * @description Reusable per-generation conversations, populated only when return_history is true. Retain every part and thought signature when continuing a conversation.
-     */
-    conversations?: Components.GeminiConversation[];
-    /**
-     * Description
-     * @description The description of the generated images.
-     */
-    description: string;
-    /**
-     * Grounding Metadata
-     * @description Provider grounding metadata for the generated images, including search queries, source pages and image-source attribution when available.
-     */
-    grounding_metadata?: Record<string, never>[];
-    /**
-     * Images
-     * @description The edited images.
-     * @example [
-     *       {
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-pro-edit-output.png",
-     *         "content_type": "image/png",
-     *         "file_name": "nano-banana-pro-edit-output.png"
-     *       }
-     *     ]
-     */
-    images: Components.ImageFile[];
-}
-
 export interface SandaiMagi2TextToVideoInput {
     /**
      * Aspect Ratio
@@ -23335,7 +23140,7 @@ export interface SandaiMagi2TextToVideoInput {
     seed?: number;
 }
 
-export interface SandaiMagi2TextToVideoOutput extends SharedType_089 {}
+export interface SandaiMagi2TextToVideoOutput extends SharedType_0891 {}
 
 export interface SandaiMagi2ReferenceToVideoInput {
     /**
@@ -23399,7 +23204,7 @@ export interface SandaiMagi2ReferenceToVideoInput {
     seed?: number;
 }
 
-export interface SandaiMagi2ReferenceToVideoOutput extends SharedType_089 {}
+export interface SandaiMagi2ReferenceToVideoOutput extends SharedType_0891 {}
 
 export interface SandaiMagi2ImageToVideoInput {
     /**
@@ -23456,7 +23261,7 @@ export interface SandaiMagi2ImageToVideoInput {
     seed?: number;
 }
 
-export interface SandaiMagi2ImageToVideoOutput extends SharedType_089 {}
+export interface SandaiMagi2ImageToVideoOutput extends SharedType_0891 {}
 
 export interface RundiffusionfalRundiffusionPhotoFluxInput {
     /**
@@ -23770,7 +23575,7 @@ export interface RecraftVectorizeProInput {
     shape_stacking?: 'hierarchical' | 'cut_out';
 }
 
-export interface RecraftVectorizeProOutput extends SharedType_2aa {}
+export interface RecraftVectorizeProOutput extends SharedType_88d {}
 
 export interface RecraftV4StyleTextToVectorInput {
     background_color?: Components.RGBColor;
@@ -23828,10 +23633,10 @@ export interface RecraftV4StyleTextToVectorOutput {
      * Images
      * @example [
      *       {
-     *         "content_type": "image/svg+xml",
      *         "url": "https://v3b.fal.media/files/b/0a8ee4fd/sw8YD36iblpO64JeQZEDt_image.svg",
-     *         "file_size": 1722022,
-     *         "file_name": "image.svg"
+     *         "file_name": "image.svg",
+     *         "content_type": "image/svg+xml",
+     *         "file_size": 1722022
      *       }
      *     ]
      */
@@ -23899,10 +23704,10 @@ export interface RecraftV4StyleTextToImageOutput {
      * Images
      * @example [
      *       {
-     *         "content_type": "image/webp",
      *         "url": "https://storage.googleapis.com/falserverless/example_outputs/recraft-v4/standard-output.webp",
-     *         "file_size": 272628,
-     *         "file_name": "image.webp"
+     *         "file_name": "image.webp",
+     *         "content_type": "image/webp",
+     *         "file_size": 272628
      *       }
      *     ]
      */
@@ -23970,10 +23775,10 @@ export interface RecraftV4StyleProTextToVectorOutput {
      * Images
      * @example [
      *       {
-     *         "content_type": "image/svg+xml",
      *         "url": "https://v3b.fal.media/files/b/0a8ee4de/lmXuapOPV309mE533swE0_image.svg",
-     *         "file_size": 1818794,
-     *         "file_name": "image.svg"
+     *         "file_name": "image.svg",
+     *         "content_type": "image/svg+xml",
+     *         "file_size": 1818794
      *       }
      *     ]
      */
@@ -24041,10 +23846,10 @@ export interface RecraftV4StyleProTextToImageOutput {
      * Images
      * @example [
      *       {
-     *         "content_type": "image/webp",
      *         "url": "https://storage.googleapis.com/falserverless/example_outputs/recraft-v4/pro-output.webp",
-     *         "file_size": 1949504,
-     *         "file_name": "image.webp"
+     *         "file_name": "image.webp",
+     *         "content_type": "image/webp",
+     *         "file_size": 1949504
      *       }
      *     ]
      */
@@ -24066,11 +23871,11 @@ export interface RecraftV4CreateStyleOutput extends SharedType_cc5 {}
 
 export interface RecraftV41FlashV2TextToImageInput extends SharedType_799 {}
 
-export interface RecraftV41FlashV2TextToImageOutput extends SharedType_d54 {}
+export interface RecraftV41FlashV2TextToImageOutput extends SharedType_2a0 {}
 
 export interface RecraftV41FlashTextToImageInput extends SharedType_799 {}
 
-export interface RecraftV41FlashTextToImageOutput extends SharedType_d54 {}
+export interface RecraftV41FlashTextToImageOutput extends SharedType_2a0 {}
 
 export interface RecraftRemoveBackgroundInput {
     /**
@@ -24546,6 +24351,70 @@ export interface PixelcutLoopingVideoOutput {
     video?: Components.File;
 }
 
+export interface PixelcutExpandInput {
+    /**
+     * Bottom
+     * @description Pixels to add on the bottom (0-2000).
+     * @example 0
+     * @example 0
+     */
+    bottom: number;
+    /**
+     * Image Url
+     * @description Image to expand (JPEG, PNG or WebP), 128 to 6000 px per side, up to 25 MB.
+     * @example https://cdn3.pixelcut.app/fal/extend-image/perfume.png
+     * @example https://cdn3.pixelcut.app/fal/extend-image/tote.png
+     */
+    image_url: string;
+    /**
+     * Left
+     * @description Pixels to add on the left (0-2000).
+     * @example 400
+     * @example 304
+     */
+    left: number;
+    /**
+     * Output Format
+     * @description Format of the result image.
+     * @default jpeg
+     * @enum {string}
+     */
+    output_format?: 'jpeg' | 'png';
+    /**
+     * Right
+     * @description Pixels to add on the right (0-2000).
+     * @example 400
+     * @example 304
+     */
+    right: number;
+    /**
+     * Sync Mode
+     * @description If true, return the image as a data URI instead of a URL, and do not store it.
+     * @default false
+     */
+    sync_mode?: boolean;
+    /**
+     * Top
+     * @description Pixels to add on the top (0-2000).
+     * @example 0
+     * @example 0
+     */
+    top: number;
+}
+
+export interface PixelcutExpandOutput {
+    /**
+     * @description The expanded image.
+     * @example {
+     *       "url": "https://cdn3.pixelcut.app/fal/extend-image/perfume_result.png"
+     *     }
+     * @example {
+     *       "url": "https://cdn3.pixelcut.app/fal/extend-image/tote_result.png"
+     *     }
+     */
+    image?: Components.Image;
+}
+
 export interface PixelcutBackgroundRemovalInput {
     /**
      * Image Url
@@ -24741,8 +24610,8 @@ export interface OpenrouterRouterVisionOutput {
      * @example {
      *       "total_tokens": 1403,
      *       "prompt_tokens": 1340,
-     *       "completion_tokens": 63,
-     *       "cost": 0.0005595
+     *       "cost": 0.0005595,
+     *       "completion_tokens": 63
      *     }
      */
     usage: Components.UsageInfo_1;
@@ -24818,7 +24687,7 @@ export interface OpenrouterRouterVideoEnterpriseInput {
     web_search_options?: Components.WebSearchOptions;
 }
 
-export interface OpenrouterRouterVideoEnterpriseOutput extends SharedType_01d {}
+export interface OpenrouterRouterVideoEnterpriseOutput extends SharedType_6d9 {}
 
 export interface OpenrouterRouterVideoInput {
     /**
@@ -24884,7 +24753,7 @@ export interface OpenrouterRouterVideoInput {
     web_search_options?: Components.WebSearchOptions;
 }
 
-export interface OpenrouterRouterVideoOutput extends SharedType_01d {}
+export interface OpenrouterRouterVideoOutput extends SharedType_6d9 {}
 
 export interface OpenrouterRouterOpenaiV1ResponsesInput extends SharedType_fe41 {}
 
@@ -24980,7 +24849,7 @@ export interface OpenrouterRouterEnterpriseInput {
     web_search_options?: Components.WebSearchOptions;
 }
 
-export interface OpenrouterRouterEnterpriseOutput extends SharedType_bf21 {}
+export interface OpenrouterRouterEnterpriseOutput extends SharedType_2c0 {}
 
 export interface OpenrouterRouterDecisionsInput {
     /**
@@ -25005,18 +24874,18 @@ export interface OpenrouterRouterDecisionsInput {
      * Questions
      * @description Questions keyed by caller-defined IDs. Each question is evaluated independently against the same state.
      * @example {
-     *       "department": {
-     *         "criteria": {
-     *           "shipping": "Delivery status, delays, or lost packages",
-     *           "returns": "Refunds, exchanges, or damaged items",
-     *           "billing": "Charges, invoices, or payment problems"
-     *         },
-     *         "instructions": "Which team should handle this request?",
-     *         "type": "choice"
-     *       },
      *       "refund_requested": {
      *         "instructions": "Is the customer requesting a refund?",
      *         "type": "noul"
+     *       },
+     *       "department": {
+     *         "criteria": {
+     *           "billing": "Charges, invoices, or payment problems",
+     *           "returns": "Refunds, exchanges, or damaged items",
+     *           "shipping": "Delivery status, delays, or lost packages"
+     *         },
+     *         "instructions": "Which team should handle this request?",
+     *         "type": "choice"
      *       }
      *     }
      */
@@ -25134,8 +25003,8 @@ export interface OpenrouterRouterAudioOutput {
      * @example {
      *       "total_tokens": 550,
      *       "prompt_tokens": 500,
-     *       "completion_tokens": 50,
-     *       "cost": 0.0003
+     *       "cost": 0.0003,
+     *       "completion_tokens": 50
      *     }
      */
     usage: Components.UsageInfo_1;
@@ -25206,7 +25075,7 @@ export interface OpenrouterRouterInput {
     web_search_options?: Components.WebSearchOptions;
 }
 
-export interface OpenrouterRouterOutput extends SharedType_bf21 {}
+export interface OpenrouterRouterOutput extends SharedType_2c0 {}
 
 export interface OpenimaginglabFlashvsrPlusInput {
     /**
@@ -25378,10 +25247,10 @@ export interface OpenaiGptImage2EditOutput {
      * @description The generated images.
      * @example [
      *       {
-     *         "content_type": "image/png",
-     *         "width": 1024,
-     *         "url": "https://v3b.fal.media/files/b/0a8691b0/yUt7tifLSbg1WzWWgfj2o.png",
      *         "height": 1024,
+     *         "width": 1024,
+     *         "content_type": "image/png",
+     *         "url": "https://v3b.fal.media/files/b/0a8691b0/yUt7tifLSbg1WzWWgfj2o.png",
      *         "file_name": "yUt7tifLSbg1WzWWgfj2o.png"
      *       }
      *     ]
@@ -25391,49 +25260,49 @@ export interface OpenaiGptImage2EditOutput {
 
 export interface OpenaiGptImage26SunburstTextToImageInput extends SharedType_cf1 {}
 
-export interface OpenaiGptImage26SunburstTextToImageOutput extends SharedType_130 {}
-
-export interface OpenaiGptImage26SunburstEditInput extends SharedType_f3a {}
-
-export interface OpenaiGptImage26SunburstEditOutput extends SharedType_68b {}
-
-export interface OpenaiGptImage26FlareTextToImageInput extends SharedType_cf1 {}
-
-export interface OpenaiGptImage26FlareTextToImageOutput {
+export interface OpenaiGptImage26SunburstTextToImageOutput {
     /**
      * Images
      * @description The generated images.
      * @example [
      *       {
+     *         "height": 1024,
      *         "url": "https://v3b.fal.media/files/b/0a869129/EnWrO3XWjPE0nxBDpaQrj.png",
      *         "file_name": "EnWrO3XWjPE0nxBDpaQrj.png",
      *         "content_type": "image/png",
-     *         "width": 1024,
-     *         "height": 1024
+     *         "width": 1024
      *       }
      *     ]
      */
     images: Components.ImageFile[];
 }
 
-export interface OpenaiGptImage26FlareEditInput extends SharedType_f3a {}
+export interface OpenaiGptImage26SunburstEditInput extends SharedType_f3a {}
 
-export interface OpenaiGptImage26FlareEditOutput {
+export interface OpenaiGptImage26SunburstEditOutput {
     /**
      * Images
      * @description The generated images.
      * @example [
      *       {
+     *         "height": 1024,
      *         "url": "https://v3b.fal.media/files/b/0a8691b0/yUt7tifLSbg1WzWWgfj2o.png",
      *         "file_name": "yUt7tifLSbg1WzWWgfj2o.png",
      *         "content_type": "image/png",
-     *         "width": 1024,
-     *         "height": 1024
+     *         "width": 1024
      *       }
      *     ]
      */
     images: Components.ImageFile[];
 }
+
+export interface OpenaiGptImage26FlareTextToImageInput extends SharedType_cf1 {}
+
+export interface OpenaiGptImage26FlareTextToImageOutput extends SharedType_d22 {}
+
+export interface OpenaiGptImage26FlareEditInput extends SharedType_f3a {}
+
+export interface OpenaiGptImage26FlareEditOutput extends SharedType_908 {}
 
 export interface OpenaiGptImage25SunburstTextToImageInput extends SharedType_f2a {}
 
@@ -25443,11 +25312,11 @@ export interface OpenaiGptImage25SunburstTextToImageOutput {
      * @description The generated images.
      * @example [
      *       {
-     *         "url": "https://v3b.fal.media/files/b/0a869129/EnWrO3XWjPE0nxBDpaQrj.png",
      *         "file_name": "EnWrO3XWjPE0nxBDpaQrj.png",
+     *         "content_type": "image/png",
+     *         "url": "https://v3b.fal.media/files/b/0a869129/EnWrO3XWjPE0nxBDpaQrj.png",
      *         "height": 1024,
-     *         "width": 1024,
-     *         "content_type": "image/png"
+     *         "width": 1024
      *       }
      *     ]
      */
@@ -25462,11 +25331,11 @@ export interface OpenaiGptImage25SunburstEditOutput {
      * @description The generated images.
      * @example [
      *       {
-     *         "url": "https://v3b.fal.media/files/b/0a8691b0/yUt7tifLSbg1WzWWgfj2o.png",
      *         "file_name": "yUt7tifLSbg1WzWWgfj2o.png",
+     *         "content_type": "image/png",
+     *         "url": "https://v3b.fal.media/files/b/0a8691b0/yUt7tifLSbg1WzWWgfj2o.png",
      *         "height": 1024,
-     *         "width": 1024,
-     *         "content_type": "image/png"
+     *         "width": 1024
      *       }
      *     ]
      */
@@ -25475,11 +25344,11 @@ export interface OpenaiGptImage25SunburstEditOutput {
 
 export interface OpenaiGptImage25FlareTextToImageInput extends SharedType_f2a {}
 
-export interface OpenaiGptImage25FlareTextToImageOutput extends SharedType_130 {}
+export interface OpenaiGptImage25FlareTextToImageOutput extends SharedType_d22 {}
 
 export interface OpenaiGptImage25FlareEditInput extends SharedType_bbe {}
 
-export interface OpenaiGptImage25FlareEditOutput extends SharedType_68b {}
+export interface OpenaiGptImage25FlareEditOutput extends SharedType_908 {}
 
 export interface OpenaiGptImage2Input {
     /**
@@ -25557,10 +25426,10 @@ export interface OpenaiGptImage2Output {
      * @description The generated images.
      * @example [
      *       {
-     *         "content_type": "image/png",
-     *         "width": 1024,
-     *         "url": "https://v3b.fal.media/files/b/0a869129/EnWrO3XWjPE0nxBDpaQrj.png",
      *         "height": 1024,
+     *         "width": 1024,
+     *         "content_type": "image/png",
+     *         "url": "https://v3b.fal.media/files/b/0a869129/EnWrO3XWjPE0nxBDpaQrj.png",
      *         "file_name": "EnWrO3XWjPE0nxBDpaQrj.png"
      *       }
      *     ]
@@ -25620,7 +25489,7 @@ export interface NvidiaNemotron3NanoOmniVisionInput {
     top_p?: number;
 }
 
-export interface NvidiaNemotron3NanoOmniVisionOutput extends SharedType_cde1 {}
+export interface NvidiaNemotron3NanoOmniVisionOutput extends SharedType_cde {}
 
 export interface NvidiaNemotron3NanoOmniVideoInput {
     /**
@@ -25674,7 +25543,7 @@ export interface NvidiaNemotron3NanoOmniVideoInput {
     video_url: string;
 }
 
-export interface NvidiaNemotron3NanoOmniVideoOutput extends SharedType_cde1 {}
+export interface NvidiaNemotron3NanoOmniVideoOutput extends SharedType_cde {}
 
 export interface NvidiaNemotron3NanoOmniAudioInput {
     /**
@@ -25728,7 +25597,7 @@ export interface NvidiaNemotron3NanoOmniAudioInput {
     top_p?: number;
 }
 
-export interface NvidiaNemotron3NanoOmniAudioOutput extends SharedType_cde1 {}
+export interface NvidiaNemotron3NanoOmniAudioOutput extends SharedType_cde {}
 
 export interface NvidiaNemotron3NanoOmniInput {
     /**
@@ -25776,7 +25645,7 @@ export interface NvidiaNemotron3NanoOmniInput {
     top_p?: number;
 }
 
-export interface NvidiaNemotron3NanoOmniOutput extends SharedType_cde1 {}
+export interface NvidiaNemotron3NanoOmniOutput extends SharedType_cde {}
 
 export interface NvidiaNemotron35SuperVisionInput {
     /**
@@ -25938,7 +25807,7 @@ export interface MurekaV9GenerateSoundtrackInput extends SharedType_87d {}
 
 export interface MurekaV9GenerateSoundtrackOutput extends SharedType_388 {}
 
-export interface MurekaV9GenerateSongInput extends SharedType_9fb1 {}
+export interface MurekaV9GenerateSongInput extends SharedType_9fb {}
 
 export interface MurekaV9GenerateSongOutput extends SharedType_388 {}
 
@@ -26199,7 +26068,7 @@ export interface MurekaV8GenerateSoundtrackInput extends SharedType_87d {}
 
 export interface MurekaV8GenerateSoundtrackOutput extends SharedType_388 {}
 
-export interface MurekaV8GenerateSongInput extends SharedType_9fb1 {}
+export interface MurekaV8GenerateSongInput extends SharedType_9fb {}
 
 export interface MurekaV8GenerateSongOutput extends SharedType_388 {}
 
@@ -26913,7 +26782,7 @@ export interface MinimaxH3TextToVideoLoraInput {
     target_audio_url?: string;
 }
 
-export interface MinimaxH3TextToVideoLoraOutput extends SharedType_393 {}
+export interface MinimaxH3TextToVideoLoraOutput extends SharedType_977 {}
 
 export interface MinimaxH3TextToVideoInput {
     /**
@@ -26976,7 +26845,7 @@ export interface MinimaxH3TextToVideoInput {
     target_audio_url?: string;
 }
 
-export interface MinimaxH3TextToVideoOutput extends SharedType_393 {}
+export interface MinimaxH3TextToVideoOutput extends SharedType_977 {}
 
 export interface MinimaxH3T2vTrainerInput {
     /**
@@ -28008,9 +27877,67 @@ export interface MinimaxH3Flf2vTrainerInput {
 
 export interface MinimaxH3Flf2vTrainerOutput extends SharedType_1d4 {}
 
-export interface MinimaxH3MaxTextToVideoInput extends SharedType_485 {}
+export interface MinimaxH3MaxTextToVideoInput {
+    /**
+     * Aspect Ratio
+     * @description The aspect ratio of the generated video.
+     * @default 16:9
+     * @enum {string}
+     */
+    aspect_ratio?: '21:9' | '16:9' | '4:3' | '1:1' | '3:4' | '9:16';
+    /**
+     * Duration
+     * @description Video length in seconds. The output can run up to about 0.7 s longer than requested. Use at least 2 s with target_audio_url.
+     * @default 5
+     */
+    duration?: number;
+    /**
+     * Enable Safety Checker
+     * @description If set to true, the safety checker will be enabled.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * Prompt
+     * @description Text prompt for video generation
+     * @example A white kitten chases a butterfly across a sunlit garden. Gentle camera tracking, natural movement, soft afternoon light filtering through the leaves.
+     */
+    prompt: string;
+    /**
+     * Prompt Expansion Mode
+     * @description How much effort to spend rewriting the prompt before generation. 'disabled' skips prompt expansion. 'balanced' returns in about a second. 'quality' spends up to ~30s on a richer prompt.
+     * @default balanced
+     * @example disabled
+     * @example balanced
+     * @example quality
+     */
+    prompt_expansion_mode?: string;
+    /**
+     * Resolution
+     * @description The native generation resolution, or 1080P latent refinement from a native 768P source.
+     * @default 768P
+     * @enum {string}
+     */
+    resolution?: '480P' | '768P' | '1080P';
+    /**
+     * Seed
+     * @description Random seed. A random seed is selected when omitted.
+     */
+    seed?: number;
+    /**
+     * Sync Mode
+     * @description Return the generated video as base64 instead of a CDN URL.
+     * @default false
+     */
+    sync_mode?: boolean;
+    /**
+     * Target Audio URL
+     * @description Optional URL of an audio clip at least 2 seconds long (maximum 15 MB) to pin to the generated soundtrack. Longer clips are trimmed to the generated video's length, keeping the beginning. The original audio replaces the output soundtrack, padded with silence if shorter than the video, without changing playback speed. Exceptionally high sample rates may be resampled to 96 kHz. Accepts an HTTP(S) URL or a base64 data URI.
+     */
+    target_audio_url?: string;
+}
 
-export interface MinimaxH3MaxTextToVideoOutput extends SharedType_52b {}
+export interface MinimaxH3MaxTextToVideoOutput extends SharedType_8ec {}
 
 export interface MinimaxH3MaxRelightInput {
     /**
@@ -28171,11 +28098,9 @@ export interface MinimaxH3MaxReferenceToVideoInput {
      * Prompt Expansion Mode
      * @description How much effort to spend rewriting the prompt before generation. 'disabled' skips prompt expansion. 'balanced' returns in about a second. 'quality' spends up to ~30s on a richer prompt.
      * @default balanced
-     * @example disabled
-     * @example balanced
-     * @example quality
+     * @enum {string}
      */
-    prompt_expansion_mode?: string;
+    prompt_expansion_mode?: 'disabled' | 'balanced' | 'quality';
     /**
      * Reference Audio URLs
      * @description URLs of reference audio clips (2-15 seconds each, combined duration at most 15 seconds), referenced in the prompt as Audio 1, Audio 2, and so on. Images, videos, and audio can be provided individually or together. Reference images, videos, and audio clips must add up to at most 12 files.
@@ -28387,13 +28312,17 @@ export interface MinimaxH3MaxInsertVideoOutput {
     width: number;
 }
 
-export interface MinimaxH3MaxImageToVideoInput extends SharedType_37d {}
+export interface MinimaxH3MaxImageToVideoInput extends SharedType_b1c {}
 
 export interface MinimaxH3MaxImageToVideoOutput extends SharedType_1e6 {}
 
 export interface MinimaxH3MaxExtendVideoInput extends SharedType_cbb {}
 
 export interface MinimaxH3MaxExtendVideoOutput extends SharedType_9f6 {}
+
+export interface MinimaxH3MaxDirectorStartSessionInput extends SharedType_b701 {}
+
+export interface MinimaxH3MaxDirectorStartSessionOutput extends SharedType_441 {}
 
 export interface MinimaxH3MaxCameraControlsInput {
     /**
@@ -28412,22 +28341,22 @@ export interface MinimaxH3MaxCameraControlsInput {
      * @description Ordered camera keyframes. The first pose is held before its time and the final pose is held for the remainder of the video. Signed full turns are preserved, with at most 32 turns of total azimuth travel.
      * @example [
      *       {
+     *         "distance": 1,
+     *         "azimuth": 0,
      *         "elevation": 0,
-     *         "time": 0,
-     *         "distance": 1,
-     *         "azimuth": 0
+     *         "time": 0
      *       },
      *       {
-     *         "elevation": 15,
-     *         "time": 0.3,
      *         "distance": 0.2,
-     *         "azimuth": 45
+     *         "azimuth": 45,
+     *         "elevation": 15,
+     *         "time": 0.3
      *       },
      *       {
-     *         "elevation": -90,
-     *         "time": 0.8,
      *         "distance": 1,
-     *         "azimuth": 90
+     *         "azimuth": 90,
+     *         "elevation": -90,
+     *         "time": 0.8
      *       }
      *     ]
      */
@@ -28479,11 +28408,9 @@ export interface MinimaxH3MaxCameraControlsInput {
      * Prompt Expansion Mode
      * @description How much effort to spend rewriting the prompt before generation. 'disabled' skips prompt expansion. 'balanced' returns in about a second. 'quality' spends up to ~30s on a richer prompt.
      * @default balanced
-     * @example disabled
-     * @example balanced
-     * @example quality
+     * @enum {string}
      */
-    prompt_expansion_mode?: string;
+    prompt_expansion_mode?: 'disabled' | 'balanced' | 'quality';
     /**
      * Resolution
      * @description The native generation resolution, or 1080P latent refinement from a native 768P source.
@@ -28545,9 +28472,65 @@ export interface MinimaxH3Max3dToVideoInput {
 
 export interface MinimaxH3Max3dToVideoOutput extends SharedType_751 {}
 
-export interface MinimaxH3MaxTurboTextToVideoInput extends SharedType_485 {}
+export interface MinimaxH3MaxTurboTextToVideoInput {
+    /**
+     * Aspect Ratio
+     * @description The aspect ratio of the generated video.
+     * @default 16:9
+     * @enum {string}
+     */
+    aspect_ratio?: '21:9' | '16:9' | '4:3' | '1:1' | '3:4' | '9:16';
+    /**
+     * Duration
+     * @description Video length in seconds. The output can run up to about 0.7 s longer than requested. Use at least 2 s with target_audio_url.
+     * @default 5
+     */
+    duration?: number;
+    /**
+     * Enable Safety Checker
+     * @description If set to true, the safety checker will be enabled.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * Prompt
+     * @description Text prompt for video generation
+     * @example A white kitten chases a butterfly across a sunlit garden. Gentle camera tracking, natural movement, soft afternoon light filtering through the leaves.
+     */
+    prompt: string;
+    /**
+     * Prompt Expansion Mode
+     * @description How much effort to spend rewriting the prompt before generation. 'disabled' skips prompt expansion. 'balanced' returns in about a second. 'quality' spends up to ~30s on a richer prompt.
+     * @default balanced
+     * @enum {string}
+     */
+    prompt_expansion_mode?: 'disabled' | 'balanced' | 'quality';
+    /**
+     * Resolution
+     * @description The native generation resolution, or 1080P latent refinement from a native 768P source.
+     * @default 768P
+     * @enum {string}
+     */
+    resolution?: '480P' | '768P' | '1080P';
+    /**
+     * Seed
+     * @description Random seed. A random seed is selected when omitted.
+     */
+    seed?: number;
+    /**
+     * Sync Mode
+     * @description Return the generated video as base64 instead of a CDN URL.
+     * @default false
+     */
+    sync_mode?: boolean;
+    /**
+     * Target Audio URL
+     * @description Optional URL of an audio clip at least 2 seconds long (maximum 15 MB) to pin to the generated soundtrack. Longer clips are trimmed to the generated video's length, keeping the beginning. The original audio replaces the output soundtrack, padded with silence if shorter than the video, without changing playback speed. Exceptionally high sample rates may be resampled to 96 kHz. Accepts an HTTP(S) URL or a base64 data URI.
+     */
+    target_audio_url?: string;
+}
 
-export interface MinimaxH3MaxTurboTextToVideoOutput extends SharedType_52b {}
+export interface MinimaxH3MaxTurboTextToVideoOutput extends SharedType_8ec {}
 
 export interface MinimaxH3MaxTurboReferenceToVideoInput {
     /**
@@ -28579,11 +28562,9 @@ export interface MinimaxH3MaxTurboReferenceToVideoInput {
      * Prompt Expansion Mode
      * @description How much effort to spend rewriting the prompt before generation. 'disabled' skips prompt expansion. 'balanced' returns in about a second. 'quality' spends up to ~30s on a richer prompt.
      * @default balanced
-     * @example disabled
-     * @example balanced
-     * @example quality
+     * @enum {string}
      */
-    prompt_expansion_mode?: string;
+    prompt_expansion_mode?: 'disabled' | 'balanced' | 'quality';
     /**
      * Reference Audio URLs
      * @description URLs of reference audio clips (2-15 seconds each, combined duration at most 15 seconds), referenced in the prompt as Audio 1, Audio 2, and so on. Images, videos, and audio can be provided individually or together. Reference images, videos, and audio clips must add up to at most 12 files.
@@ -28634,7 +28615,7 @@ export interface MinimaxH3MaxTurboReferenceToVideoInput {
 
 export interface MinimaxH3MaxTurboReferenceToVideoOutput extends SharedType_cc4 {}
 
-export interface MinimaxH3MaxTurboImageToVideoInput extends SharedType_37d {}
+export interface MinimaxH3MaxTurboImageToVideoInput extends SharedType_b1c {}
 
 export interface MinimaxH3MaxTurboImageToVideoOutput extends SharedType_1e6 {}
 
@@ -29044,6 +29025,222 @@ export interface MicrosoftMaiImage27EditInput extends SharedType_bf1 {}
 
 export interface MicrosoftMaiImage27EditOutput extends SharedType_23a {}
 
+export interface MetaMuseVideo2VideoToVideoInput {
+    /**
+     * Aspect Ratio
+     * @description Aspect ratio of the generated video. If omitted, the supported ratio closest to the first video is used.
+     */
+    aspect_ratio?: '16:9' | '9:16' | '1:1' | '4:3' | '3:4' | '21:9';
+    /**
+     * Duration
+     * @description Video duration in seconds.
+     * @default 5
+     */
+    duration?: number;
+    /**
+     * Prompt
+     * @description What to change in @Video1: restyle it, add, remove or replace an object or character, add effects, or change the camera or motion. Whole-clip changes (time of day, weather, outfits) work best. Refer to inputs as @Image1, @Image2, ... (reference_image_urls), @Video1, ... (video_urls) and @Audio1, ... (reference_audio_urls), in the order you send them. Put dialogue in quotes with the speaker.
+     * @example Turn @Video1 into a snowy winter night, keeping the camera move.
+     */
+    prompt: string;
+    /**
+     * Reference Audio Urls
+     * @description Up to 5 voice or music clips, named @Audio1, @Audio2, ... in the prompt. Converted to WAV; only the first 30 seconds of each are used.
+     */
+    reference_audio_urls?: string[];
+    /**
+     * Reference Image Urls
+     * @description Up to 20 reference images (characters, products, places, first frames), named @Image1, @Image2, ... in the prompt.
+     * @example [
+     *       "https://storage.googleapis.com/falserverless/example_inputs/dog.png",
+     *       "https://storage.googleapis.com/falserverless/example_inputs/kontext_example_input.webp"
+     *     ]
+     */
+    reference_image_urls?: string[];
+    /**
+     * Resolution
+     * @description Resolution of the generated video.
+     * @default 720p
+     * @constant
+     * @enum {string}
+     */
+    resolution?: '720p';
+    /**
+     * Video Urls
+     * @description Up to 5 videos to edit or reference, named @Video1, @Video2, ... in the prompt. Each must be at least 4 seconds and all together at most 30 seconds. They are converted to the output size at 24 fps.
+     * @example [
+     *       "https://storage.googleapis.com/falserverless/example_inputs/flux-3-red-panda.mp4"
+     *     ]
+     */
+    video_urls: string[];
+}
+
+export interface MetaMuseVideo2VideoToVideoOutput extends SharedType_751 {}
+
+export interface MetaMuseVideo2TextToVideoInput {
+    /**
+     * Aspect Ratio
+     * @description Aspect ratio of the generated video.
+     * @default 16:9
+     * @enum {string}
+     */
+    aspect_ratio?: '16:9' | '9:16' | '1:1' | '4:3' | '3:4' | '21:9';
+    /**
+     * Duration
+     * @description Video duration in seconds.
+     * @default 5
+     */
+    duration?: number;
+    /**
+     * Prompt
+     * @description Text prompt describing the video to generate.
+     * @example A red apple rolls slowly across a sunlit wooden table, soft morning light
+     */
+    prompt: string;
+    /**
+     * Resolution
+     * @description Resolution of the generated video.
+     * @default 720p
+     * @constant
+     * @enum {string}
+     */
+    resolution?: '720p';
+}
+
+export interface MetaMuseVideo2TextToVideoOutput extends SharedType_751 {}
+
+export interface MetaMuseVideo2ReferenceToVideoInput {
+    /**
+     * Aspect Ratio
+     * @description Aspect ratio of the generated video.
+     * @default 16:9
+     * @enum {string}
+     */
+    aspect_ratio?: '16:9' | '9:16' | '1:1' | '4:3' | '3:4' | '21:9';
+    /**
+     * Duration
+     * @description Video duration in seconds.
+     * @default 5
+     */
+    duration?: number;
+    /**
+     * Prompt
+     * @description What happens in the clip. Refer to inputs as @Image1, @Image2, ... (reference_image_urls), @Video1, ... (video_urls) and @Audio1, ... (reference_audio_urls), in the order you send them. Put dialogue in quotes with the speaker.
+     * @example The man from @Image1 walks into the café from @Image2 and orders a coffee: "Just black, please."
+     */
+    prompt: string;
+    /**
+     * Reference Audio Urls
+     * @description Up to 5 voice or music clips, named @Audio1, @Audio2, ... in the prompt. Converted to WAV; only the first 30 seconds of each are used.
+     */
+    reference_audio_urls?: string[];
+    /**
+     * Reference Image Urls
+     * @description Up to 20 reference images (characters, products, places, first frames), named @Image1, @Image2, ... in the prompt.
+     * @example [
+     *       "https://storage.googleapis.com/falserverless/example_inputs/dog.png",
+     *       "https://storage.googleapis.com/falserverless/example_inputs/kontext_example_input.webp"
+     *     ]
+     */
+    reference_image_urls?: string[];
+    /**
+     * Resolution
+     * @description Resolution of the generated video.
+     * @default 720p
+     * @constant
+     * @enum {string}
+     */
+    resolution?: '720p';
+}
+
+export interface MetaMuseVideo2ReferenceToVideoOutput extends SharedType_751 {}
+
+export interface MetaMuseVideo2ImageToVideoInput {
+    /**
+     * Aspect Ratio
+     * @description Aspect ratio of the generated video. If omitted, the supported ratio closest to the input image is used.
+     */
+    aspect_ratio?: '16:9' | '9:16' | '1:1' | '4:3' | '3:4' | '21:9';
+    /**
+     * Duration
+     * @description Video duration in seconds.
+     * @default 5
+     */
+    duration?: number;
+    /**
+     * Image Url
+     * @description Image used as the first frame of the video.
+     * @example https://storage.googleapis.com/falserverless/example_inputs/kontext_example_input.webp
+     */
+    image_url: string;
+    /**
+     * Prompt
+     * @description Text prompt describing the motion.
+     * @example The person in the painting slowly turns their head and smiles
+     */
+    prompt: string;
+    /**
+     * Resolution
+     * @description Resolution of the generated video.
+     * @default 720p
+     * @constant
+     * @enum {string}
+     */
+    resolution?: '720p';
+}
+
+export interface MetaMuseVideo2ImageToVideoOutput extends SharedType_751 {}
+
+export interface MetaMuseVideo2ContinueVideoInput {
+    /**
+     * Aspect Ratio
+     * @description Aspect ratio of the generated video. If omitted, the supported ratio closest to the input video is used.
+     */
+    aspect_ratio?: '16:9' | '9:16' | '1:1' | '4:3' | '3:4' | '21:9';
+    /**
+     * Duration
+     * @description Video duration in seconds.
+     * @default 5
+     */
+    duration?: number;
+    /**
+     * Prompt
+     * @description Only what happens next; the new clip picks up from the last frame of the video. Say "Hard cut to" and a new place for a clean break. Refer to inputs as @Image1, @Image2, ... (reference_image_urls), @Video1, ... (video_urls) and @Audio1, ... (reference_audio_urls), in the order you send them. Put dialogue in quotes with the speaker.
+     * @example The red panda climbs down the branch and sniffs a falling leaf.
+     */
+    prompt: string;
+    /**
+     * Reference Audio Urls
+     * @description Up to 5 voice or music clips, named @Audio1, @Audio2, ... in the prompt. Converted to WAV; only the first 30 seconds of each are used.
+     */
+    reference_audio_urls?: string[];
+    /**
+     * Reference Image Urls
+     * @description Up to 20 reference images (characters, products, places, first frames), named @Image1, @Image2, ... in the prompt.
+     * @example [
+     *       "https://storage.googleapis.com/falserverless/example_inputs/dog.png",
+     *       "https://storage.googleapis.com/falserverless/example_inputs/kontext_example_input.webp"
+     *     ]
+     */
+    reference_image_urls?: string[];
+    /**
+     * Resolution
+     * @description Resolution of the generated video.
+     * @default 720p
+     * @constant
+     * @enum {string}
+     */
+    resolution?: '720p';
+    /**
+     * Video Url
+     * @description The clip to continue, at least 4 seconds long. Only its last 30 seconds are sent. The output contains only the new clip.
+     * @example https://storage.googleapis.com/falserverless/example_inputs/flux-3-red-panda.mp4
+     */
+    video_url: string;
+}
+
+export interface MetaMuseVideo2ContinueVideoOutput extends SharedType_751 {}
+
 export interface MetaMuseImageTextToImageInput {
     /**
      * Aspect Ratio
@@ -29078,7 +29275,7 @@ export interface MetaMuseImageTextToImageInput {
     sync_mode?: boolean;
 }
 
-export interface MetaMuseImageTextToImageOutput extends SharedType_9fb {}
+export interface MetaMuseImageTextToImageOutput extends SharedType_9fb1 {}
 
 export interface MetaMuseImageEditInput {
     /**
@@ -29122,11 +29319,127 @@ export interface MetaMuseImageEditInput {
     sync_mode?: boolean;
 }
 
-export interface MetaMuseImageEditOutput extends SharedType_9fb {}
+export interface MetaMuseImageEditOutput extends SharedType_9fb1 {}
+
+export interface MetaMuseImage2EditInput {
+    /**
+     * Aspect Ratio
+     * @description Any custom output aspect ratio as "width:height", for example "16:9", "5:4", or "1920:1200". The ratio must be between 1:4 and 4:1. Only the ratio is used: the image is rendered at roughly 2.4 megapixels with each side a multiple of 16. If omitted, the model chooses the output dimensions automatically.
+     * @example 16:9
+     */
+    aspect_ratio?: string;
+    /**
+     * Image Size
+     * @description Exact output size in pixels, as {width, height} or a preset (square_hd, square, portrait_4_3, portrait_16_9, landscape_4_3, landscape_16_9). Each side is rounded up to a multiple of 16; the result must be 262,144 to 4,608,000 pixels (up to about 4.6 megapixels, e.g. 2560x1792) with an aspect ratio from 1:4 to 4:1. Takes precedence over `aspect_ratio`. Set it on edits to keep the input's size; otherwise an edit may come back larger.
+     * @example {
+     *       "width": 1024,
+     *       "height": 1536
+     *     }
+     */
+    image_size?:
+        | Components.ImageSize
+        | (
+              | 'square_hd'
+              | 'square'
+              | 'portrait_4_3'
+              | 'portrait_16_9'
+              | 'landscape_4_3'
+              | 'landscape_16_9'
+          );
+    /**
+     * Image URLs
+     * @description Reference images used for the edit. Provide between 1 and 10 HTTP(S) or data URLs.
+     * @example [
+     *       "https://storage.googleapis.com/falserverless/example_inputs/kontext_example_input.webp"
+     *     ]
+     */
+    image_urls: string[];
+    /**
+     * Num Images
+     * @description The number of edited images to generate.
+     * @default 1
+     */
+    num_images?: number;
+    /**
+     * Output Format
+     * @description The format of the generated image.
+     * @default webp
+     * @enum {string}
+     */
+    output_format?: 'jpeg' | 'png' | 'webp';
+    /**
+     * Prompt
+     * @description The text prompt used to generate or edit the image.
+     * @example A cinematic editorial portrait in soft window light with crisp typography
+     */
+    prompt: string;
+    /**
+     * Sync Mode
+     * @description If `True`, the image is returned as a data URI and is not persisted in the request history.
+     * @default false
+     */
+    sync_mode?: boolean;
+}
+
+export interface MetaMuseImage2EditOutput extends SharedType_9fb1 {}
+
+export interface MetaMuseImage2Input {
+    /**
+     * Aspect Ratio
+     * @description Any custom output aspect ratio as "width:height", for example "16:9", "5:4", or "1920:1200". The ratio must be between 1:4 and 4:1. Only the ratio is used: the image is rendered at roughly 2.4 megapixels with each side a multiple of 16. If omitted, the model chooses the output dimensions automatically.
+     * @example 16:9
+     */
+    aspect_ratio?: string;
+    /**
+     * Image Size
+     * @description Exact output size in pixels, as {width, height} or a preset (square_hd, square, portrait_4_3, portrait_16_9, landscape_4_3, landscape_16_9). Each side is rounded up to a multiple of 16; the result must be 262,144 to 4,608,000 pixels (up to about 4.6 megapixels, e.g. 2560x1792) with an aspect ratio from 1:4 to 4:1. Takes precedence over `aspect_ratio`. Set it on edits to keep the input's size; otherwise an edit may come back larger.
+     * @example {
+     *       "width": 1024,
+     *       "height": 1536
+     *     }
+     */
+    image_size?:
+        | Components.ImageSize
+        | (
+              | 'square_hd'
+              | 'square'
+              | 'portrait_4_3'
+              | 'portrait_16_9'
+              | 'landscape_4_3'
+              | 'landscape_16_9'
+          );
+    /**
+     * Num Images
+     * @description The number of images to generate.
+     * @default 1
+     */
+    num_images?: number;
+    /**
+     * Output Format
+     * @description The format of the generated image.
+     * @default webp
+     * @enum {string}
+     */
+    output_format?: 'jpeg' | 'png' | 'webp';
+    /**
+     * Prompt
+     * @description The text prompt used to generate or edit the image.
+     * @example A cinematic editorial portrait in soft window light with crisp typography
+     */
+    prompt: string;
+    /**
+     * Sync Mode
+     * @description If `True`, the image is returned as a data URI and is not persisted in the request history.
+     * @default false
+     */
+    sync_mode?: boolean;
+}
+
+export interface MetaMuseImage2Output extends SharedType_9fb1 {}
 
 export interface MeshyV7RetextureInput extends SharedType_898 {}
 
-export interface MeshyV7RetextureOutput extends SharedType_124 {}
+export interface MeshyV7RetextureOutput extends SharedType_f33 {}
 
 export interface MeshyV75TextTo3dInput {
     /**
@@ -29324,10 +29637,10 @@ export interface MeshyV75TextTo3dOutput {
     /**
      * @description Generated 3D object in GLB format.
      * @example {
-     *       "url": "https://v3b.fal.media/files/b/penguin/DId89qXLu6BXu09RFAwAV_model.glb",
-     *       "content_type": "model/gltf-binary",
      *       "file_size": 9314028,
-     *       "file_name": "model.glb"
+     *       "url": "https://v3b.fal.media/files/b/penguin/DId89qXLu6BXu09RFAwAV_model.glb",
+     *       "file_name": "model.glb",
+     *       "content_type": "model/gltf-binary"
      *     }
      */
     model_glb: Components.File;
@@ -29357,10 +29670,10 @@ export interface MeshyV75TextTo3dOutput {
      * @example [
      *       {
      *         "base_color": {
-     *           "url": "https://v3b.fal.media/files/b/panda/DoPKAuZY0tTjnr6C9ee-Q_texture_0.png",
-     *           "content_type": "image/png",
      *           "file_size": 4254502,
-     *           "file_name": "texture_0.png"
+     *           "url": "https://v3b.fal.media/files/b/panda/DoPKAuZY0tTjnr6C9ee-Q_texture_0.png",
+     *           "file_name": "texture_0.png",
+     *           "content_type": "image/png"
      *         }
      *       }
      *     ]
@@ -29369,10 +29682,10 @@ export interface MeshyV75TextTo3dOutput {
     /**
      * @description Preview thumbnail of the generated model
      * @example {
-     *       "url": "https://v3b.fal.media/files/b/koala/6LJISu4ilkZXcdOETwl_d_preview.png",
-     *       "content_type": "image/png",
      *       "file_size": 173792,
-     *       "file_name": "preview.png"
+     *       "url": "https://v3b.fal.media/files/b/koala/6LJISu4ilkZXcdOETwl_d_preview.png",
+     *       "file_name": "preview.png",
+     *       "content_type": "image/png"
      *     }
      */
     thumbnail?: Components.File;
@@ -29603,10 +29916,10 @@ export interface MeshyV75MultiImageTo3dOutput {
     /**
      * @description Generated 3D object in GLB format.
      * @example {
-     *       "url": "https://v3b.fal.media/files/b/tiger/62QMEQqZ3pjUds4DfuVtX_model.glb",
-     *       "content_type": "model/gltf-binary",
      *       "file_size": 7875308,
-     *       "file_name": "model.glb"
+     *       "url": "https://v3b.fal.media/files/b/tiger/62QMEQqZ3pjUds4DfuVtX_model.glb",
+     *       "file_name": "model.glb",
+     *       "content_type": "model/gltf-binary"
      *     }
      */
     model_glb: Components.File;
@@ -29630,10 +29943,10 @@ export interface MeshyV75MultiImageTo3dOutput {
      * @example [
      *       {
      *         "base_color": {
-     *           "url": "https://v3b.fal.media/files/b/panda/OVrRor7IgeNK9w2i5-NDf_texture_0.png",
-     *           "content_type": "image/png",
      *           "file_size": 4464364,
-     *           "file_name": "texture_0.png"
+     *           "url": "https://v3b.fal.media/files/b/panda/OVrRor7IgeNK9w2i5-NDf_texture_0.png",
+     *           "file_name": "texture_0.png",
+     *           "content_type": "image/png"
      *         }
      *       }
      *     ]
@@ -29642,10 +29955,10 @@ export interface MeshyV75MultiImageTo3dOutput {
     /**
      * @description Preview thumbnail of the generated model
      * @example {
-     *       "url": "https://v3b.fal.media/files/b/koala/2NI_hEd7jXzS5rLQhnRga_preview.png",
-     *       "content_type": "image/png",
      *       "file_size": 70958,
-     *       "file_name": "preview.png"
+     *       "url": "https://v3b.fal.media/files/b/koala/2NI_hEd7jXzS5rLQhnRga_preview.png",
+     *       "file_name": "preview.png",
+     *       "content_type": "image/png"
      *     }
      */
     thumbnail?: Components.File;
@@ -29876,10 +30189,10 @@ export interface MeshyV75ImageTo3dOutput {
     /**
      * @description Generated 3D object in GLB format.
      * @example {
-     *       "url": "https://v3b.fal.media/files/b/zebra/OXF1e1bO3JddPTaugv0eL_model.glb",
-     *       "content_type": "model/gltf-binary",
      *       "file_size": 9242744,
-     *       "file_name": "model.glb"
+     *       "url": "https://v3b.fal.media/files/b/zebra/OXF1e1bO3JddPTaugv0eL_model.glb",
+     *       "file_name": "model.glb",
+     *       "content_type": "model/gltf-binary"
      *     }
      */
     model_glb: Components.File;
@@ -29903,10 +30216,10 @@ export interface MeshyV75ImageTo3dOutput {
      * @example [
      *       {
      *         "base_color": {
-     *           "url": "https://v3b.fal.media/files/b/tiger/NkgxcEom_42V4_8UUXiRR_texture_0.png",
-     *           "content_type": "image/png",
      *           "file_size": 4328755,
-     *           "file_name": "texture_0.png"
+     *           "url": "https://v3b.fal.media/files/b/tiger/NkgxcEom_42V4_8UUXiRR_texture_0.png",
+     *           "file_name": "texture_0.png",
+     *           "content_type": "image/png"
      *         }
      *       }
      *     ]
@@ -29915,10 +30228,10 @@ export interface MeshyV75ImageTo3dOutput {
     /**
      * @description Preview thumbnail of the generated model
      * @example {
-     *       "url": "https://v3b.fal.media/files/b/penguin/rfnS6ClmeEWgDXp_oD5tN_preview.png",
-     *       "content_type": "image/png",
      *       "file_size": 54279,
-     *       "file_name": "preview.png"
+     *       "url": "https://v3b.fal.media/files/b/penguin/rfnS6ClmeEWgDXp_oD5tN_preview.png",
+     *       "file_name": "preview.png",
+     *       "content_type": "image/png"
      *     }
      */
     thumbnail?: Components.File;
@@ -30084,7 +30397,7 @@ export interface MeshyV71TextTo3dInput {
     ultra_mode?: boolean;
 }
 
-export interface MeshyV71TextTo3dOutput extends SharedType_79b {}
+export interface MeshyV71TextTo3dOutput extends SharedType_900 {}
 
 export interface MeshyV71MultiImageTo3dInput {
     /**
@@ -30234,10 +30547,10 @@ export interface MeshyV71MultiImageTo3dOutput {
     /**
      * @description Generated 3D object in GLB format.
      * @example {
-     *       "url": "https://v3b.fal.media/files/b/tiger/62QMEQqZ3pjUds4DfuVtX_model.glb",
-     *       "content_type": "model/gltf-binary",
      *       "file_size": 7875308,
-     *       "file_name": "model.glb"
+     *       "url": "https://v3b.fal.media/files/b/tiger/62QMEQqZ3pjUds4DfuVtX_model.glb",
+     *       "file_name": "model.glb",
+     *       "content_type": "model/gltf-binary"
      *     }
      */
     model_glb: Components.File;
@@ -30245,28 +30558,28 @@ export interface MeshyV71MultiImageTo3dOutput {
      * @description URLs for different 3D model formats
      * @example {
      *       "glb": {
-     *         "url": "https://v3b.fal.media/files/b/tiger/62QMEQqZ3pjUds4DfuVtX_model.glb",
-     *         "content_type": "model/gltf-binary",
      *         "file_size": 7875308,
-     *         "file_name": "model.glb"
+     *         "url": "https://v3b.fal.media/files/b/tiger/62QMEQqZ3pjUds4DfuVtX_model.glb",
+     *         "file_name": "model.glb",
+     *         "content_type": "model/gltf-binary"
      *       },
      *       "usdz": {
-     *         "url": "https://v3b.fal.media/files/b/panda/fSGLGmtgzUjhepklN06Zw_model.usdz",
-     *         "content_type": "model/vnd.usdz+zip",
      *         "file_size": 8631497,
-     *         "file_name": "model.usdz"
-     *       },
-     *       "obj": {
-     *         "url": "https://v3b.fal.media/files/b/koala/xmOnmSeePfuROe3pqHpf0_model.obj",
-     *         "content_type": "model/obj",
-     *         "file_size": 2761323,
-     *         "file_name": "model.obj"
+     *         "url": "https://v3b.fal.media/files/b/panda/fSGLGmtgzUjhepklN06Zw_model.usdz",
+     *         "file_name": "model.usdz",
+     *         "content_type": "model/vnd.usdz+zip"
      *       },
      *       "fbx": {
-     *         "url": "https://v3b.fal.media/files/b/koala/R7vPBgkecVvcnbNpRAy9x_model.fbx",
-     *         "content_type": "application/octet-stream",
      *         "file_size": 5574540,
-     *         "file_name": "model.fbx"
+     *         "url": "https://v3b.fal.media/files/b/koala/R7vPBgkecVvcnbNpRAy9x_model.fbx",
+     *         "file_name": "model.fbx",
+     *         "content_type": "application/octet-stream"
+     *       },
+     *       "obj": {
+     *         "file_size": 2761323,
+     *         "url": "https://v3b.fal.media/files/b/koala/xmOnmSeePfuROe3pqHpf0_model.obj",
+     *         "file_name": "model.obj",
+     *         "content_type": "model/obj"
      *       }
      *     }
      */
@@ -30290,10 +30603,10 @@ export interface MeshyV71MultiImageTo3dOutput {
      * @example [
      *       {
      *         "base_color": {
-     *           "url": "https://v3b.fal.media/files/b/panda/OVrRor7IgeNK9w2i5-NDf_texture_0.png",
-     *           "content_type": "image/png",
      *           "file_size": 4464364,
-     *           "file_name": "texture_0.png"
+     *           "url": "https://v3b.fal.media/files/b/panda/OVrRor7IgeNK9w2i5-NDf_texture_0.png",
+     *           "file_name": "texture_0.png",
+     *           "content_type": "image/png"
      *         }
      *       }
      *     ]
@@ -30302,10 +30615,10 @@ export interface MeshyV71MultiImageTo3dOutput {
     /**
      * @description Preview thumbnail of the generated model
      * @example {
-     *       "url": "https://v3b.fal.media/files/b/koala/2NI_hEd7jXzS5rLQhnRga_preview.png",
-     *       "content_type": "image/png",
      *       "file_size": 70958,
-     *       "file_name": "preview.png"
+     *       "url": "https://v3b.fal.media/files/b/koala/2NI_hEd7jXzS5rLQhnRga_preview.png",
+     *       "file_name": "preview.png",
+     *       "content_type": "image/png"
      *     }
      */
     thumbnail?: Components.File;
@@ -30458,15 +30771,398 @@ export interface MeshyV71ImageTo3dInput {
     ultra_mode?: boolean;
 }
 
-export interface MeshyV71ImageTo3dOutput extends SharedType_f091 {}
+export interface MeshyV71ImageTo3dOutput extends SharedType_9bd {}
 
 export interface MeshyV6RetextureInput extends SharedType_898 {}
 
-export interface MeshyV6RetextureOutput extends SharedType_124 {}
+export interface MeshyV6RetextureOutput extends SharedType_f33 {}
 
 export interface MeshyV6LiteRetextureInput extends SharedType_898 {}
 
-export interface MeshyV6LiteRetextureOutput extends SharedType_124 {}
+export interface MeshyV6LiteRetextureOutput extends SharedType_f33 {}
+
+export interface MeshyT3PreviewTextTo3dInput {
+    /**
+     * Animation Action Id
+     * @description Animation preset ID from Meshy's library. Only used when enable_animation is true; in that case it must be in [0, 696]. See https://docs.meshy.ai/en/api/animation-library for available action IDs.
+     * @default 92
+     * @example 92
+     */
+    animation_action_id?: number;
+    /**
+     * Enable Animation
+     * @description Apply an animation preset to the rigged model. Requires enable_rigging to be true.
+     * @default false
+     */
+    enable_animation?: boolean;
+    /**
+     * Enable Pbr
+     * @description Generate PBR maps (metallic, roughness, normal) in addition to base color.
+     * @default false
+     */
+    enable_pbr?: boolean;
+    /**
+     * Enable Prompt Expansion
+     * @description Whether to enable prompt expansion. This will use a large language model to expand the prompt with additional details while maintaining the original meaning.
+     * @default false
+     */
+    enable_prompt_expansion?: boolean;
+    /**
+     * Enable Rigging
+     * @description Automatically rig the generated model as a humanoid character. Includes basic walking and running animations. Best results with humanoid characters that have clearly defined limbs.
+     * @default false
+     */
+    enable_rigging?: boolean;
+    /**
+     * Enable Safety Checker
+     * @description If set to true, input data will be checked for safety before processing.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * Include Fingers
+     * @description Rig the character's fingers. Works with any skeleton template. Only used when enable_rigging is true. Not supported for a quad mesh.
+     * @default false
+     */
+    include_fingers?: boolean;
+    /**
+     * Pose Mode
+     * @description Pose mode for the generated model. 'a-pose' generates an A-pose, 't-pose' generates a T-pose, empty string for no specific pose.
+     * @default
+     * @enum {string}
+     */
+    pose_mode?: 'a-pose' | 't-pose' | '';
+    /**
+     * Prompt
+     * @description Describe what kind of object the 3D model is. Maximum 800 characters.
+     * @example A rustic, antique wooden treasure chest with a curved, domed lid, reinforced with dark iron bands and a large circular lock plate on the front.
+     */
+    prompt: string;
+    /**
+     * Rigging Height Meters
+     * @description Approximate height of the character in meters. Only used when enable_rigging is true.
+     * @default 1.7
+     */
+    rigging_height_meters?: number;
+    /**
+     * Should Texture
+     * @description Whether to texture the generated mesh.
+     * @default true
+     */
+    should_texture?: boolean;
+    /**
+     * Skeleton Template
+     * @description Skeleton template for the rig. Animations made from the rig use the same skeleton. Leave unset for Meshy's default skeleton (meshyrig). Some models can only be rigged on meshyrig without fingers; those requests fail with a 422. Only used when enable_rigging is true. A quad mesh can only use meshyrig.
+     */
+    skeleton_template?:
+        | 'mixamo'
+        | 'ue5_mannequin'
+        | 'unity_humanoid'
+        | 'maya_human_ik'
+        | 'blender_rigify_basic_human'
+        | 'max_biped'
+        | 'cc5_hd_neutral_base'
+        | 'daz_genesis9'
+        | 'meshyrig';
+    /**
+     * Target Formats
+     * @description 3D file formats to generate. Only OBJ and FBX keep quads; GLB, STL, USDZ and 3MF split them into triangles.
+     * @default [
+     *       "glb",
+     *       "obj",
+     *       "fbx"
+     *     ]
+     */
+    target_formats?: ('glb' | 'obj' | 'fbx' | 'stl' | 'usdz' | '3mf')[];
+    /**
+     * Target Polycount
+     * @description Target face count: quads for 'quad' topology (100-15000, default 7500), triangles for 'triangle' topology (100-30000, default 15000).
+     */
+    target_polycount?: number;
+    /**
+     * Texture Image Url
+     * @description 2D image to guide texturing. Cannot be combined with texture_prompt.
+     */
+    texture_image_url?: string;
+    /**
+     * Texture Model
+     * @description Model that textures the mesh, in the same task. 'meshy-7' supports PBR maps and textures up to 8K; 'meshy-6-lite' makes 2K textures; 'meshy-n1' makes a 2K base color from a reference image, works only with 'triangle' topology and rejects texture_prompt and enable_pbr. Ignored when should_texture is false.
+     * @default meshy-7
+     * @enum {string}
+     */
+    texture_model?: 'meshy-7' | 'meshy-6-lite' | 'meshy-n1';
+    /**
+     * Texture Prompt
+     * @description Text prompt to guide texturing. Maximum 800 characters. Cannot be combined with texture_image_url.
+     */
+    texture_prompt?: string;
+    /**
+     * Texture Resolution
+     * @description Base color texture resolution. '4k' and '8k' require texture_model 'meshy-7'. Ignored when should_texture is false.
+     * @default 2k
+     * @enum {string}
+     */
+    texture_resolution?: '2k' | '4k' | '8k';
+    /**
+     * Topology
+     * @description Mesh topology. 'quad' makes a mesh of mostly four-sided faces with edge loops that follow the shape; 'triangle' makes a triangle mesh.
+     * @default quad
+     * @enum {string}
+     */
+    topology?: 'quad' | 'triangle';
+}
+
+export interface MeshyT3PreviewTextTo3dOutput {
+    /**
+     * Actual Prompt
+     * @description The actual prompt used if prompt expansion was enabled
+     */
+    actual_prompt?: string;
+    animation_fbx?: Components.File;
+    animation_glb?: Components.File;
+    basic_animations?: Components.BasicAnimations;
+    /**
+     * @description Generated 3D object in GLB format.
+     * @example {
+     *       "file_size": 9314028,
+     *       "url": "https://v3b.fal.media/files/b/penguin/DId89qXLu6BXu09RFAwAV_model.glb",
+     *       "file_name": "model.glb",
+     *       "content_type": "model/gltf-binary"
+     *     }
+     */
+    model_glb: Components.File;
+    model_urls: Components.MeshyT3ModelUrls;
+    /**
+     * Prompt
+     * @description The text prompt used for generation
+     * @example A rustic, antique wooden treasure chest with a curved, domed lid, constructed from weathered, dark brown planks exhibiting prominent wood grain and subtle distress. It's heavily reinforced with broad, dark grey, oxidized metal bands secured by numerous circular rivets. Ornate, dark iron decorative elements featuring swirling foliate patterns and dragon motifs adorn the corners and lid. A prominent, circular, intricately carved metal lock plate with a central keyhole dominates the front, flanked by two large, dark metallic pull rings.
+     */
+    prompt: string;
+    /**
+     * Rig Task Id
+     * @description Rigging task ID. Only present when enable_rigging is true.
+     */
+    rig_task_id?: string;
+    rigged_character_fbx?: Components.File;
+    rigged_character_glb?: Components.File;
+    /**
+     * Seed
+     * @description The seed used for generation
+     * @example 4002110719
+     */
+    seed?: number;
+    /**
+     * Texture Urls
+     * @description Array of texture file objects
+     * @example [
+     *       {
+     *         "base_color": {
+     *           "file_size": 4254502,
+     *           "url": "https://v3b.fal.media/files/b/panda/DoPKAuZY0tTjnr6C9ee-Q_texture_0.png",
+     *           "file_name": "texture_0.png",
+     *           "content_type": "image/png"
+     *         }
+     *       }
+     *     ]
+     */
+    texture_urls?: Components.TextureFiles[];
+    /**
+     * @description Preview thumbnail of the generated model
+     * @example {
+     *       "file_size": 173792,
+     *       "url": "https://v3b.fal.media/files/b/koala/6LJISu4ilkZXcdOETwl_d_preview.png",
+     *       "file_name": "preview.png",
+     *       "content_type": "image/png"
+     *     }
+     */
+    thumbnail?: Components.File;
+}
+
+export interface MeshyT3PreviewImageTo3dInput {
+    /**
+     * Animation Action Id
+     * @description Animation preset ID from Meshy's library. Only used when enable_animation is true; in that case it must be in [0, 696]. See https://docs.meshy.ai/en/api/animation-library for available action IDs.
+     * @default 92
+     * @example 92
+     */
+    animation_action_id?: number;
+    /**
+     * Auto Polycount
+     * @description Let Meshy choose the face count from the input image. Cannot be combined with target_polycount.
+     * @default false
+     */
+    auto_polycount?: boolean;
+    /**
+     * Enable Animation
+     * @description Apply an animation preset to the rigged model. Requires enable_rigging to be true.
+     * @default false
+     */
+    enable_animation?: boolean;
+    /**
+     * Enable Pbr
+     * @description Generate PBR maps (metallic, roughness, normal) in addition to base color.
+     * @default false
+     */
+    enable_pbr?: boolean;
+    /**
+     * Enable Rigging
+     * @description Automatically rig the generated model as a humanoid character. Includes basic walking and running animations. Best results with humanoid characters that have clearly defined limbs.
+     * @default false
+     */
+    enable_rigging?: boolean;
+    /**
+     * Enable Safety Checker
+     * @description If set to true, input data will be checked for safety before processing.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * Image Url
+     * @description Image URL or base64 data URI for 3D model creation. Supports .jpg, .jpeg, .png and .webp formats. Also supports AVIF and HEIF formats which will be automatically converted.
+     * @example https://storage.googleapis.com/falserverless/example_inputs/dog.png
+     */
+    image_url: string;
+    /**
+     * Include Fingers
+     * @description Rig the character's fingers. Works with any skeleton template. Only used when enable_rigging is true. Not supported for a quad mesh.
+     * @default false
+     */
+    include_fingers?: boolean;
+    /**
+     * Pose Mode
+     * @description Pose mode for the generated model. 'a-pose' generates an A-pose, 't-pose' generates a T-pose, empty string for no specific pose.
+     * @default
+     * @enum {string}
+     */
+    pose_mode?: 'a-pose' | 't-pose' | '';
+    /**
+     * Rigging Height Meters
+     * @description Approximate height of the character in meters. Only used when enable_rigging is true.
+     * @default 1.7
+     */
+    rigging_height_meters?: number;
+    /**
+     * Should Texture
+     * @description Whether to texture the generated mesh.
+     * @default true
+     */
+    should_texture?: boolean;
+    /**
+     * Skeleton Template
+     * @description Skeleton template for the rig. Animations made from the rig use the same skeleton. Leave unset for Meshy's default skeleton (meshyrig). Some models can only be rigged on meshyrig without fingers; those requests fail with a 422. Only used when enable_rigging is true. A quad mesh can only use meshyrig.
+     */
+    skeleton_template?:
+        | 'mixamo'
+        | 'ue5_mannequin'
+        | 'unity_humanoid'
+        | 'maya_human_ik'
+        | 'blender_rigify_basic_human'
+        | 'max_biped'
+        | 'cc5_hd_neutral_base'
+        | 'daz_genesis9'
+        | 'meshyrig';
+    /**
+     * Target Formats
+     * @description 3D file formats to generate. Only OBJ and FBX keep quads; GLB, STL, USDZ and 3MF split them into triangles.
+     * @default [
+     *       "glb",
+     *       "obj",
+     *       "fbx"
+     *     ]
+     */
+    target_formats?: ('glb' | 'obj' | 'fbx' | 'stl' | 'usdz' | '3mf')[];
+    /**
+     * Target Polycount
+     * @description Target face count: quads for 'quad' topology (100-15000, default 7500), triangles for 'triangle' topology (100-30000, default 15000).
+     */
+    target_polycount?: number;
+    /**
+     * Texture Image Url
+     * @description 2D image to guide texturing. Cannot be combined with texture_prompt.
+     */
+    texture_image_url?: string;
+    /**
+     * Texture Model
+     * @description Model that textures the mesh, in the same task. 'meshy-7' supports PBR maps and textures up to 8K; 'meshy-6-lite' makes 2K textures; 'meshy-n1' makes a 2K base color from a reference image, works only with 'triangle' topology and rejects texture_prompt and enable_pbr. Ignored when should_texture is false.
+     * @default meshy-7
+     * @enum {string}
+     */
+    texture_model?: 'meshy-7' | 'meshy-6-lite' | 'meshy-n1';
+    /**
+     * Texture Prompt
+     * @description Text prompt to guide texturing. Maximum 800 characters. Cannot be combined with texture_image_url.
+     */
+    texture_prompt?: string;
+    /**
+     * Texture Resolution
+     * @description Base color texture resolution. '4k' and '8k' require texture_model 'meshy-7'. Ignored when should_texture is false.
+     * @default 2k
+     * @enum {string}
+     */
+    texture_resolution?: '2k' | '4k' | '8k';
+    /**
+     * Topology
+     * @description Mesh topology. 'quad' makes a mesh of mostly four-sided faces with edge loops that follow the shape; 'triangle' makes a triangle mesh.
+     * @default quad
+     * @enum {string}
+     */
+    topology?: 'quad' | 'triangle';
+}
+
+export interface MeshyT3PreviewImageTo3dOutput {
+    animation_fbx?: Components.File;
+    animation_glb?: Components.File;
+    basic_animations?: Components.BasicAnimations;
+    /**
+     * @description Generated 3D object in GLB format.
+     * @example {
+     *       "file_size": 9242744,
+     *       "url": "https://v3b.fal.media/files/b/zebra/OXF1e1bO3JddPTaugv0eL_model.glb",
+     *       "file_name": "model.glb",
+     *       "content_type": "model/gltf-binary"
+     *     }
+     */
+    model_glb: Components.File;
+    model_urls: Components.MeshyT3ModelUrls;
+    /**
+     * Rig Task Id
+     * @description Rigging task ID. Only present when enable_rigging is true.
+     */
+    rig_task_id?: string;
+    rigged_character_fbx?: Components.File;
+    rigged_character_glb?: Components.File;
+    /**
+     * Seed
+     * @description The seed used for generation (if available)
+     * @example 2009275957
+     */
+    seed?: number;
+    /**
+     * Texture Urls
+     * @description Array of texture file objects, matching Meshy API structure
+     * @example [
+     *       {
+     *         "base_color": {
+     *           "file_size": 4328755,
+     *           "url": "https://v3b.fal.media/files/b/tiger/NkgxcEom_42V4_8UUXiRR_texture_0.png",
+     *           "file_name": "texture_0.png",
+     *           "content_type": "image/png"
+     *         }
+     *       }
+     *     ]
+     */
+    texture_urls?: Components.TextureFiles[];
+    /**
+     * @description Preview thumbnail of the generated model
+     * @example {
+     *       "file_size": 54279,
+     *       "url": "https://v3b.fal.media/files/b/penguin/rfnS6ClmeEWgDXp_oD5tN_preview.png",
+     *       "file_name": "preview.png",
+     *       "content_type": "image/png"
+     *     }
+     */
+    thumbnail?: Components.File;
+}
 
 export interface MeshyT2TextTo3dInput {
     /**
@@ -30582,7 +31278,7 @@ export interface MeshyT2TextTo3dInput {
     texture_prompt?: string;
 }
 
-export interface MeshyT2TextTo3dOutput extends SharedType_79b {}
+export interface MeshyT2TextTo3dOutput extends SharedType_900 {}
 
 export interface MeshyT2ImageTo3dInput {
     /**
@@ -30686,7 +31382,7 @@ export interface MeshyT2ImageTo3dInput {
     texture_prompt?: string;
 }
 
-export interface MeshyT2ImageTo3dOutput extends SharedType_f091 {}
+export interface MeshyT2ImageTo3dOutput extends SharedType_9bd {}
 
 export interface MeshyT25TextTo3dInput {
     /**
@@ -30802,7 +31498,7 @@ export interface MeshyT25TextTo3dInput {
     texture_prompt?: string;
 }
 
-export interface MeshyT25TextTo3dOutput extends SharedType_79b {}
+export interface MeshyT25TextTo3dOutput extends SharedType_900 {}
 
 export interface MeshyT25ImageTo3dInput {
     /**
@@ -30906,7 +31602,7 @@ export interface MeshyT25ImageTo3dInput {
     texture_prompt?: string;
 }
 
-export interface MeshyT25ImageTo3dOutput extends SharedType_f091 {}
+export interface MeshyT25ImageTo3dOutput extends SharedType_9bd {}
 
 export interface MeshyRiggingMultiAnimationInput extends SharedType_284 {}
 
@@ -31042,7 +31738,7 @@ export interface MeshyN1RetextureInput {
     multiview_image_urls?: string[];
 }
 
-export interface MeshyN1RetextureOutput extends SharedType_124 {}
+export interface MeshyN1RetextureOutput extends SharedType_f33 {}
 
 export interface LumaAgentUni1V1TextToImageInput extends SharedType_10b {}
 
@@ -32299,7 +32995,7 @@ export interface KlingV4VideoToVideoEditInput {
     voice_ids?: string[];
 }
 
-export interface KlingV4VideoToVideoEditOutput extends SharedType_c80 {}
+export interface KlingV4VideoToVideoEditOutput extends SharedType_75c {}
 
 export interface KlingV4TextToVideoInput {
     /**
@@ -32342,7 +33038,7 @@ export interface KlingV4TextToVideoInput {
     resolution?: '720p' | '1080p' | '4k';
 }
 
-export interface KlingV4TextToVideoOutput extends SharedType_c80 {}
+export interface KlingV4TextToVideoOutput extends SharedType_75c {}
 
 export interface KlingV4TextToImageInput {
     /**
@@ -32392,7 +33088,7 @@ export interface KlingV4TextToImageInput {
     sync_mode?: boolean;
 }
 
-export interface KlingV4TextToImageOutput extends SharedType_34c {}
+export interface KlingV4TextToImageOutput extends SharedType_68f {}
 
 export interface KlingV4ReferenceToVideoInput {
     /**
@@ -32485,10 +33181,10 @@ export interface KlingV4ReferenceToVideoOutput {
     /**
      * @description The generated video.
      * @example {
-     *       "file_name": "output.mp4",
      *       "url": "https://v3b.fal.media/files/b/0aac4497/-fHk6MiMZhLy2FncCbyM7_clip_reference.mp4",
-     *       "file_size": 3020124,
-     *       "content_type": "video/mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 3020124
      *     }
      */
     video: Components.File;
@@ -32552,9 +33248,9 @@ export interface KlingV4LongImageOutput {
     /**
      * @description The generated long image.
      * @example {
+     *       "file_size": 1748857,
      *       "content_type": "image/png",
      *       "url": "https://v3b.fal.media/files/b/0a8d069f/8kVewB_BV3u0f8vORGZYy_4b654d5a07b64b498ebdb091a76611ad.png",
-     *       "file_size": 1748857,
      *       "file_name": "4b654d5a07b64b498ebdb091a76611ad.png"
      *     }
      */
@@ -32619,10 +33315,10 @@ export interface KlingV4ImageToVideoOutput {
     /**
      * @description The generated video.
      * @example {
-     *       "file_name": "output.mp4",
      *       "url": "https://v3b.fal.media/files/b/0aac4496/HjUbnyfTPVcavQNpRh1QJ_clip_image.mp4",
-     *       "file_size": 2953131,
-     *       "content_type": "video/mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 2953131
      *     }
      */
     video: Components.File;
@@ -32690,7 +33386,7 @@ export interface KlingV4ImageToImageInput {
     sync_mode?: boolean;
 }
 
-export interface KlingV4ImageToImageOutput extends SharedType_34c {}
+export interface KlingV4ImageToImageOutput extends SharedType_68f {}
 
 export interface KlingV4FlashVideoToVideoInput {
     /**
@@ -32753,10 +33449,10 @@ export interface KlingV4FlashVideoToVideoOutput {
     /**
      * @description The generated video.
      * @example {
-     *       "file_name": "output.mp4",
      *       "url": "https://v3b.fal.media/files/b/0ab1204d/IVTSiS7Vp0-ChChUzFh12_output.mp4",
-     *       "file_size": 18009112,
-     *       "content_type": "video/mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 18009112
      *     }
      */
     video: Components.File;
@@ -32811,10 +33507,10 @@ export interface KlingV4FlashTextToVideoOutput {
     /**
      * @description The generated video.
      * @example {
-     *       "file_name": "output.mp4",
      *       "url": "https://v3b.fal.media/files/b/0ab11f9d/0WK4KLsy_4-HxwKDivOMQ_t2v.mp4",
-     *       "file_size": 23599464,
-     *       "content_type": "video/mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 23599464
      *     }
      */
     video: Components.File;
@@ -32896,10 +33592,10 @@ export interface KlingV4FlashReferenceToVideoOutput {
     /**
      * @description The generated video.
      * @example {
-     *       "file_name": "output.mp4",
      *       "url": "https://v3b.fal.media/files/b/0ab11f9f/7HQolYvL9QnowfKbZGQav_r2v.mp4",
-     *       "file_size": 12186191,
-     *       "content_type": "video/mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 12186191
      *     }
      */
     video: Components.File;
@@ -32943,10 +33639,10 @@ export interface KlingV4FlashImageToVideoOutput {
     /**
      * @description The generated video.
      * @example {
-     *       "file_name": "output.mp4",
      *       "url": "https://v3b.fal.media/files/b/0ab11f9e/u_FE9bAbOG_cCzLBiqCN2_i2v.mp4",
-     *       "file_size": 16480268,
-     *       "content_type": "video/mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 16480268
      *     }
      */
     video: Components.File;
@@ -33302,7 +33998,7 @@ export interface IdeogramV4TilingLoraInput {
     tiling_mode?: 'both' | 'horizontal' | 'vertical';
 }
 
-export interface IdeogramV4TilingLoraOutput extends SharedType_73c {}
+export interface IdeogramV4TilingLoraOutput extends SharedType_73c1 {}
 
 export interface IdeogramV4TilingInput {
     /**
@@ -33404,7 +34100,7 @@ export interface IdeogramV4TilingInput {
     tiling_mode?: 'both' | 'horizontal' | 'vertical';
 }
 
-export interface IdeogramV4TilingOutput extends SharedType_73c {}
+export interface IdeogramV4TilingOutput extends SharedType_73c1 {}
 
 export interface IdeogramV4LoraInput {
     /**
@@ -33489,7 +34185,7 @@ export interface IdeogramV4LoraInput {
     sync_mode?: boolean;
 }
 
-export interface IdeogramV4LoraOutput extends SharedType_73c {}
+export interface IdeogramV4LoraOutput extends SharedType_73c1 {}
 
 export interface IdeogramV4InstantInput {
     /**
@@ -33553,7 +34249,7 @@ export interface IdeogramV4InstantInput {
     sync_mode?: boolean;
 }
 
-export interface IdeogramV4InstantOutput extends SharedType_73c {}
+export interface IdeogramV4InstantOutput extends SharedType_73c1 {}
 
 export interface IdeogramV4ImageToImageLoraInput {
     /**
@@ -33651,7 +34347,7 @@ export interface IdeogramV4ImageToImageLoraInput {
     sync_mode?: boolean;
 }
 
-export interface IdeogramV4ImageToImageLoraOutput extends SharedType_73c {}
+export interface IdeogramV4ImageToImageLoraOutput extends SharedType_73c1 {}
 
 export interface IdeogramV4ImageToImageInput {
     /**
@@ -33743,7 +34439,7 @@ export interface IdeogramV4ImageToImageInput {
     sync_mode?: boolean;
 }
 
-export interface IdeogramV4ImageToImageOutput extends SharedType_73c {}
+export interface IdeogramV4ImageToImageOutput extends SharedType_73c1 {}
 
 export interface IdeogramV4FastInput {
     /**
@@ -33814,7 +34510,7 @@ export interface IdeogramV4FastInput {
     sync_mode?: boolean;
 }
 
-export interface IdeogramV4FastOutput extends SharedType_73c {}
+export interface IdeogramV4FastOutput extends SharedType_73c1 {}
 
 export interface IdeogramV46EditInput {
     /**
@@ -34229,7 +34925,7 @@ export interface IdeogramV4Input {
     sync_mode?: boolean;
 }
 
-export interface IdeogramV4Output extends SharedType_73c {}
+export interface IdeogramV4Output extends SharedType_73c1 {}
 
 export interface Hyper3dRiggingAnimationsInput {
     /**
@@ -35463,9 +36159,9 @@ export interface GoogleNanoBananaLiteEditOutput {
      * @description The edited images.
      * @example [
      *       {
-     *         "content_type": "image/png",
      *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-2-edit-output.png",
-     *         "file_name": "nano-banana-lite-edit-output.png"
+     *         "file_name": "nano-banana-lite-edit-output.png",
+     *         "content_type": "image/png"
      *       }
      *     ]
      */
@@ -35561,9 +36257,9 @@ export interface GoogleNanoBananaLiteOutput {
      * @description The generated images.
      * @example [
      *       {
-     *         "content_type": "image/png",
      *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-2-t2i-output.png",
-     *         "file_name": "nano-banana-lite-t2i-output.png"
+     *         "file_name": "nano-banana-lite-t2i-output.png",
+     *         "content_type": "image/png"
      *       }
      *     ]
      */
@@ -35672,7 +36368,7 @@ export interface GoogleNanoBanana3VideoToImageInput {
     video_url: string;
 }
 
-export interface GoogleNanoBanana3VideoToImageOutput extends SharedType_8a8 {}
+export interface GoogleNanoBanana3VideoToImageOutput extends SharedType_943 {}
 
 export interface GoogleNanoBanana3UpsampleInput {
     /**
@@ -35903,7 +36599,7 @@ export interface GoogleNanoBanana3SegmentInput {
     thinking_level?: 'minimal' | 'medium' | 'high';
 }
 
-export interface GoogleNanoBanana3SegmentOutput extends SharedType_8a8 {}
+export interface GoogleNanoBanana3SegmentOutput extends SharedType_943 {}
 
 export interface GoogleNanoBanana3LayerDecompositionInput {
     /**
@@ -36135,7 +36831,7 @@ export interface GoogleNanoBanana3EditInput {
     video_url?: string;
 }
 
-export interface GoogleNanoBanana3EditOutput extends SharedType_8a8 {}
+export interface GoogleNanoBanana3EditOutput extends SharedType_943 {}
 
 export interface GoogleNanoBanana3DensePerceptionInput {
     /**
@@ -36358,8 +37054,8 @@ export interface GoogleNanoBanana3Output {
      * @example [
      *       {
      *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-2-t2i-output.png",
-     *         "content_type": "image/png",
-     *         "file_name": "nano-banana-2-t2i-output.png"
+     *         "file_name": "nano-banana-2-t2i-output.png",
+     *         "content_type": "image/png"
      *       }
      *     ]
      */
@@ -36498,9 +37194,9 @@ export interface GoogleNanoBanana21EditOutput {
      * @description The edited images.
      * @example [
      *       {
-     *         "file_name": "nano-banana-multi-edit-output.png",
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-multi-edit-output.png",
      *         "content_type": "image/png",
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-multi-edit-output.png"
+     *         "file_name": "nano-banana-multi-edit-output.png"
      *       }
      *     ]
      */
@@ -36508,10 +37204,10 @@ export interface GoogleNanoBanana21EditOutput {
     /**
      * @description Token usage and cost of the request.
      * @example {
-     *       "output_image_tokens": 1120,
      *       "cost": 0.0413468,
+     *       "input_tokens": 30,
      *       "output_text_tokens": 200,
-     *       "input_tokens": 30
+     *       "output_image_tokens": 1120
      *     }
      */
     usage: Components.NanoBananaUsage;
@@ -36620,9 +37316,9 @@ export interface GoogleNanoBanana21Output {
      * @description The generated images.
      * @example [
      *       {
-     *         "file_name": "nano-banana-2-t2i-output.png",
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-2-t2i-output.png",
      *         "content_type": "image/png",
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-2-t2i-output.png"
+     *         "file_name": "nano-banana-2-t2i-output.png"
      *       }
      *     ]
      */
@@ -36630,10 +37326,10 @@ export interface GoogleNanoBanana21Output {
     /**
      * @description Token usage and cost of the request.
      * @example {
-     *       "output_image_tokens": 1120,
      *       "cost": 0.0413468,
+     *       "input_tokens": 30,
      *       "output_text_tokens": 200,
-     *       "input_tokens": 30
+     *       "output_image_tokens": 1120
      *     }
      */
     usage: Components.NanoBananaUsage;
@@ -37064,11 +37760,11 @@ export interface GoogleGeminiOmniFlashInput {
 
 export interface GoogleGeminiOmniFlashOutput extends SharedType_751 {}
 
-export interface GoogleGemini38FlashTtsInput extends SharedType_bf2 {}
+export interface GoogleGemini38FlashTtsInput extends SharedType_f36 {}
 
 export interface GoogleGemini38FlashTtsOutput extends SharedType_bf3 {}
 
-export interface GoogleGemini38FlashLiteTtsInput extends SharedType_bf2 {}
+export interface GoogleGemini38FlashLiteTtsInput extends SharedType_f36 {}
 
 export interface GoogleGemini38FlashLiteTtsOutput extends SharedType_bf3 {}
 
@@ -38268,7 +38964,7 @@ export interface ZImageBaseLoraInput {
     sync_mode?: boolean;
 }
 
-export interface ZImageBaseLoraOutput extends SharedType_3ff {}
+export interface ZImageBaseLoraOutput extends SharedType_db7 {}
 
 export interface ZImageBaseInput {
     /**
@@ -38350,7 +39046,7 @@ export interface ZImageBaseInput {
     sync_mode?: boolean;
 }
 
-export interface ZImageBaseOutput extends SharedType_3ff {}
+export interface ZImageBaseOutput extends SharedType_db7 {}
 
 export interface ZImageTrainerInput {
     /**
@@ -38471,10 +39167,10 @@ export interface WorkflowUtilitiesTrimVideoOutput {
     /**
      * @description The trimmed video
      * @example {
-     *       "content_type": "application/octet-stream",
      *       "url": "https://v3b.fal.media/files/b/0a8dcc60/sIg2GuYYYrmYAa2lUVgum_output.mp4",
      *       "file_size": 2550671,
-     *       "file_name": "output.mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "application/octet-stream"
      *     }
      */
     video: Components.File;
@@ -38567,10 +39263,10 @@ export interface WorkflowUtilitiesScaleVideoOutput {
     /**
      * @description The scaled/resized video
      * @example {
-     *       "content_type": "video/mp4",
      *       "url": "https://v3b.fal.media/files/b/monkey/scaled_output.mp4",
      *       "file_size": 3456789,
-     *       "file_name": "output.mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4"
      *     }
      */
     video: Components.File;
@@ -38589,10 +39285,10 @@ export interface WorkflowUtilitiesReverseVideoOutput {
     /**
      * @description The reversed video
      * @example {
-     *       "content_type": "video/mp4",
      *       "url": "ttps://v3b.fal.media/files/b/0a8f1bc2/HZdek_1QHprZFiE-46DyO_output.mp4",
      *       "file_size": 3456789,
-     *       "file_name": "output.mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4"
      *     }
      */
     video: Components.File;
@@ -38669,10 +39365,10 @@ export interface WorkflowUtilitiesInterleaveVideoOutput {
     /**
      * @description The interleaved video output
      * @example {
-     *       "content_type": "application/octet-stream",
      *       "url": "https://v3b.fal.media/files/b/monkey/xVp56BqDLgb39NONPs1Gb_output.mp4",
      *       "file_size": 3886177,
-     *       "file_name": "output.mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "application/octet-stream"
      *     }
      */
     video: Components.File;
@@ -38734,10 +39430,10 @@ export interface WorkflowUtilitiesImpulseResponseOutput {
     /**
      * @description The processed audio file with reverb applied
      * @example {
-     *       "content_type": "application/octet-stream",
      *       "url": "https://v3b.fal.media/files/b/panda/impulse_output.wav",
      *       "file_size": 2456789,
-     *       "file_name": "impulse_output.wav"
+     *       "file_name": "impulse_output.wav",
+     *       "content_type": "application/octet-stream"
      *     }
      */
     audio: Components.AudioFile_1;
@@ -38789,16 +39485,16 @@ export interface WorkflowUtilitiesExtractNthFrameOutput {
      * @description Array of extracted frame images
      * @example [
      *       {
-     *         "content_type": "image/png",
      *         "url": "https://v3b.fal.media/files/b/tiger/frame_001.png",
      *         "file_size": 102400,
-     *         "file_name": "frame_001.png"
+     *         "file_name": "frame_001.png",
+     *         "content_type": "image/png"
      *       },
      *       {
-     *         "content_type": "image/png",
      *         "url": "https://v3b.fal.media/files/b/tiger/frame_002.png",
      *         "file_size": 102400,
-     *         "file_name": "frame_002.png"
+     *         "file_name": "frame_002.png",
+     *         "content_type": "image/png"
      *       }
      *     ]
      */
@@ -38866,10 +39562,10 @@ export interface WorkflowUtilitiesBlendVideoOutput {
     /**
      * @description The blended video output
      * @example {
-     *       "content_type": "video/mp4",
      *       "url": "https://v3b.fal.media/files/b/monkey/blended_output.mp4",
      *       "file_size": 3886177,
-     *       "file_name": "blended_output.mp4"
+     *       "file_name": "blended_output.mp4",
+     *       "content_type": "video/mp4"
      *     }
      */
     video: Components.File;
@@ -39066,10 +39762,10 @@ export interface WorkflowUtilitiesAutoSubtitleOutput {
     /**
      * @description The video with automatic subtitles
      * @example {
-     *       "content_type": "video/mp4",
      *       "url": "https://v3b.fal.media/files/b/monkey/HPBSoe-QsAxSIkDh7Zn76_output.mp4",
      *       "file_size": 16789234,
-     *       "file_name": "output.mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4"
      *     }
      */
     video: Components.File;
@@ -39136,10 +39832,10 @@ export interface WorkflowUtilitiesAudioCompressorOutput {
     /**
      * @description The compressed audio file
      * @example {
-     *       "content_type": "application/octet-stream",
      *       "url": "https://v3b.fal.media/files/b/panda/compressed_audio.wav",
      *       "file_size": 1234567,
-     *       "file_name": "compressed_audio.wav"
+     *       "file_name": "compressed_audio.wav",
+     *       "content_type": "application/octet-stream"
      *     }
      */
     audio: Components.AudioFile_1;
@@ -41426,7 +42122,7 @@ export interface Veo3FastOutput extends SharedType_ec2 {}
 
 export interface Veo31ReferenceToVideoInput extends SharedType_d1f {}
 
-export interface Veo31ReferenceToVideoOutput extends SharedType_eb11 {}
+export interface Veo31ReferenceToVideoOutput extends SharedType_eb1 {}
 
 export interface Veo31LiteImageToVideoInput {
     /**
@@ -41647,7 +42343,7 @@ export interface Veo31FirstLastFrameToVideoOutput extends SharedType_50b {}
 
 export interface Veo31FastReferenceToVideoInput extends SharedType_d1f {}
 
-export interface Veo31FastReferenceToVideoOutput extends SharedType_eb11 {}
+export interface Veo31FastReferenceToVideoOutput extends SharedType_eb1 {}
 
 export interface Veo31FastImageToVideoInput extends SharedType_c42 {}
 
@@ -42250,13 +42946,13 @@ export interface SyncLipsyncReact1Output {
      * @description The generated video with synchronized lip and facial movements.
      * @example {
      *       "content_type": "video/mp4",
-     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/react_1/output.mp4",
-     *       "file_name": "output.mp4",
-     *       "duration": 7.041667,
      *       "height": 1088,
+     *       "duration": 7.041667,
+     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/react_1/output.mp4",
+     *       "num_frames": 169,
+     *       "file_name": "output.mp4",
      *       "fps": 24,
-     *       "width": 1920,
-     *       "num_frames": 169
+     *       "width": 1920
      *     }
      */
     video: Components.VideoFile;
@@ -43016,19 +43712,19 @@ export interface StableAudioOutput {
     audio_file: Components.File;
 }
 
-export interface SpeechToTextTurboStreamInput extends SharedType_86b {}
+export interface SpeechToTextTurboStreamInput extends SharedType_86b1 {}
 
 export interface SpeechToTextTurboStreamOutput extends SharedType_441 {}
 
-export interface SpeechToTextTurboInput extends SharedType_86b {}
+export interface SpeechToTextTurboInput extends SharedType_86b1 {}
 
 export interface SpeechToTextTurboOutput extends SharedType_298 {}
 
-export interface SpeechToTextStreamInput extends SharedType_86b {}
+export interface SpeechToTextStreamInput extends SharedType_86b1 {}
 
 export interface SpeechToTextStreamOutput extends SharedType_441 {}
 
-export interface SpeechToTextInput extends SharedType_86b {}
+export interface SpeechToTextInput extends SharedType_86b1 {}
 
 export interface SpeechToTextOutput extends SharedType_298 {}
 
@@ -43107,9 +43803,9 @@ export interface SmartResizeOutput {
      * @description All generated images, flattened across every target size. Order matches the order of ``results`` below: the first ``num_images_per_size`` entries correspond to ``target_sizes[0]`` and so on.
      * @example [
      *       {
+     *         "file_name": "nano-banana-pro-edit-output.png",
      *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-pro-edit-output.png",
-     *         "content_type": "image/png",
-     *         "file_name": "nano-banana-pro-edit-output.png"
+     *         "content_type": "image/png"
      *       }
      *     ]
      */
@@ -43461,11 +44157,11 @@ export interface Sam2VideoInput {
      * @default []
      * @example [
      *       {
+     *         "frame_index": 0,
      *         "x_min": 300,
      *         "y_min": 0,
-     *         "y_max": 400,
-     *         "frame_index": 0,
-     *         "x_max": 500
+     *         "x_max": 500,
+     *         "y_max": 400
      *       }
      *     ]
      */
@@ -43482,15 +44178,15 @@ export interface Sam2VideoInput {
      * @example [
      *       {
      *         "y": 350,
-     *         "x": 210,
+     *         "label": 1,
      *         "frame_index": 0,
-     *         "label": 1
+     *         "x": 210
      *       },
      *       {
      *         "y": 220,
-     *         "x": 250,
+     *         "label": 1,
      *         "frame_index": 0,
-     *         "label": 1
+     *         "x": 250
      *       }
      *     ]
      */
@@ -43523,8 +44219,8 @@ export interface Sam2ImageInput {
      *       {
      *         "x_min": 425,
      *         "y_min": 600,
-     *         "y_max": 875,
-     *         "x_max": 700
+     *         "x_max": 700,
+     *         "y_max": 875
      *       }
      *     ]
      */
@@ -43549,8 +44245,8 @@ export interface Sam2ImageInput {
      * @example [
      *       {
      *         "y": 375,
-     *         "x": 500,
-     *         "label": 1
+     *         "label": 1,
+     *         "x": 500
      *       }
      *     ]
      */
@@ -43683,8 +44379,8 @@ export interface SamAudioVisualSeparateOutput {
     /**
      * @description Everything else in the audio.
      * @example {
-     *       "content_type": "audio/wav",
-     *       "url": "https://v3b.fal.media/files/b/0a88550c/pdOH_J84S-197LRjMQDrz_tmprx375uix.wav"
+     *       "url": "https://v3b.fal.media/files/b/0a88550c/pdOH_J84S-197LRjMQDrz_tmprx375uix.wav",
+     *       "content_type": "audio/wav"
      *     }
      */
     residual: Components.File;
@@ -43697,8 +44393,8 @@ export interface SamAudioVisualSeparateOutput {
     /**
      * @description The isolated target sound.
      * @example {
-     *       "content_type": "audio/wav",
-     *       "url": "https://v3b.fal.media/files/b/0a88550c/CVyBZ1Cxka1vLxVwOfUcc_tmpzzftm934.wav"
+     *       "url": "https://v3b.fal.media/files/b/0a88550c/CVyBZ1Cxka1vLxVwOfUcc_tmpzzftm934.wav",
+     *       "content_type": "audio/wav"
      *     }
      */
     target: Components.File;
@@ -43755,9 +44451,9 @@ export interface SamAudioSpanSeparateInput {
      * @description Time spans where the target sound occurs which should be isolated.
      * @example [
      *       {
-     *         "include": true,
      *         "end": 10,
-     *         "start": 6
+     *         "start": 6,
+     *         "include": true
      *       }
      *     ]
      */
@@ -43786,8 +44482,8 @@ export interface SamAudioSpanSeparateOutput {
     /**
      * @description Everything else in the audio.
      * @example {
-     *       "content_type": "audio/wav",
-     *       "url": "https://v3b.fal.media/files/b/0a89374d/suELShppRlPCTAVnbWRqj_tmpr8shao_e.wav"
+     *       "url": "https://v3b.fal.media/files/b/0a89374d/suELShppRlPCTAVnbWRqj_tmpr8shao_e.wav",
+     *       "content_type": "audio/wav"
      *     }
      */
     residual: Components.File;
@@ -43800,8 +44496,8 @@ export interface SamAudioSpanSeparateOutput {
     /**
      * @description The isolated target sound.
      * @example {
-     *       "content_type": "audio/wav",
-     *       "url": "https://v3b.fal.media/files/b/0a89374c/mImRbqrjB72o9vEmIrSmW_tmpp2rmotgs.wav"
+     *       "url": "https://v3b.fal.media/files/b/0a89374c/mImRbqrjB72o9vEmIrSmW_tmpp2rmotgs.wav",
+     *       "content_type": "audio/wav"
      *     }
      */
     target: Components.File;
@@ -43870,8 +44566,8 @@ export interface SamAudioSeparateOutput {
     /**
      * @description Everything else in the audio.
      * @example {
-     *       "content_type": "audio/wav",
-     *       "url": "https://v3b.fal.media/files/b/0a88512b/xqDIegkZuLPPlufZ9RLP8_tmpos7b9db_.wav"
+     *       "url": "https://v3b.fal.media/files/b/0a88512b/xqDIegkZuLPPlufZ9RLP8_tmpos7b9db_.wav",
+     *       "content_type": "audio/wav"
      *     }
      */
     residual: Components.File;
@@ -43884,8 +44580,8 @@ export interface SamAudioSeparateOutput {
     /**
      * @description The isolated target sound.
      * @example {
-     *       "content_type": "audio/wav",
-     *       "url": "https://v3b.fal.media/files/b/0a8853af/bxm0-bZp5tH46Qp5PMwl6_tmpus5ep6vl.wav"
+     *       "url": "https://v3b.fal.media/files/b/0a8853af/bxm0-bZp5tH46Qp5PMwl6_tmpus5ep6vl.wav",
+     *       "content_type": "audio/wav"
      *     }
      */
     target: Components.File;
@@ -44398,19 +45094,19 @@ export interface Sam31ImageOutput extends SharedType_7d2 {}
 
 export interface Sa2va8bVideoInput extends SharedType_d00 {}
 
-export interface Sa2va8bVideoOutput extends SharedType_993 {}
+export interface Sa2va8bVideoOutput extends SharedType_5f6 {}
 
 export interface Sa2va8bImageInput extends SharedType_a9e {}
 
-export interface Sa2va8bImageOutput extends SharedType_09c {}
+export interface Sa2va8bImageOutput extends SharedType_f05 {}
 
 export interface Sa2va4bVideoInput extends SharedType_d00 {}
 
-export interface Sa2va4bVideoOutput extends SharedType_993 {}
+export interface Sa2va4bVideoOutput extends SharedType_5f6 {}
 
 export interface Sa2va4bImageInput extends SharedType_a9e {}
 
-export interface Sa2va4bImageOutput extends SharedType_09c {}
+export interface Sa2va4bImageOutput extends SharedType_f05 {}
 
 export interface RifeVideoInput {
     /**
@@ -44601,47 +45297,47 @@ export interface RecraftVectorizeInput {
     image_url: string;
 }
 
-export interface RecraftVectorizeOutput extends SharedType_2aa {}
+export interface RecraftVectorizeOutput extends SharedType_88d {}
 
 export interface RecraftV4TextToVectorInput extends SharedType_415 {}
 
-export interface RecraftV4TextToVectorOutput extends SharedType_f87 {}
+export interface RecraftV4TextToVectorOutput extends SharedType_5dd {}
 
 export interface RecraftV4TextToImageInput extends SharedType_799 {}
 
-export interface RecraftV4TextToImageOutput extends SharedType_d54 {}
+export interface RecraftV4TextToImageOutput extends SharedType_2a0 {}
 
 export interface RecraftV4ProTextToVectorInput extends SharedType_1c7 {}
 
-export interface RecraftV4ProTextToVectorOutput extends SharedType_375 {}
+export interface RecraftV4ProTextToVectorOutput extends SharedType_4dc {}
 
 export interface RecraftV4ProTextToImageInput extends SharedType_8c1 {}
 
-export interface RecraftV4ProTextToImageOutput extends SharedType_cf0 {}
+export interface RecraftV4ProTextToImageOutput extends SharedType_c33 {}
 
 export interface RecraftV41UtilityTextToImageInput extends SharedType_799 {}
 
-export interface RecraftV41UtilityTextToImageOutput extends SharedType_d54 {}
+export interface RecraftV41UtilityTextToImageOutput extends SharedType_2a0 {}
 
 export interface RecraftV41UtilityProTextToImageInput extends SharedType_8c1 {}
 
-export interface RecraftV41UtilityProTextToImageOutput extends SharedType_cf0 {}
+export interface RecraftV41UtilityProTextToImageOutput extends SharedType_c33 {}
 
 export interface RecraftV41TextToVectorInput extends SharedType_415 {}
 
-export interface RecraftV41TextToVectorOutput extends SharedType_f87 {}
+export interface RecraftV41TextToVectorOutput extends SharedType_5dd {}
 
 export interface RecraftV41TextToImageInput extends SharedType_799 {}
 
-export interface RecraftV41TextToImageOutput extends SharedType_d54 {}
+export interface RecraftV41TextToImageOutput extends SharedType_2a0 {}
 
 export interface RecraftV41ProTextToVectorInput extends SharedType_1c7 {}
 
-export interface RecraftV41ProTextToVectorOutput extends SharedType_375 {}
+export interface RecraftV41ProTextToVectorOutput extends SharedType_4dc {}
 
 export interface RecraftV41ProTextToImageInput extends SharedType_8c1 {}
 
-export interface RecraftV41ProTextToImageOutput extends SharedType_cf0 {}
+export interface RecraftV41ProTextToImageOutput extends SharedType_c33 {}
 
 export interface RecraftV3TextToImageInput {
     /**
@@ -45315,10 +46011,10 @@ export interface QwenImageImageToImageOutput {
      * @description The generated image files info.
      * @example [
      *       {
+     *         "url": "https://v3.fal.media/files/elephant/AuLvZGaYemu6vs36D5zof.png",
      *         "height": 768,
      *         "width": 1024,
-     *         "content_type": "image/jpeg",
-     *         "url": "https://v3.fal.media/files/elephant/AuLvZGaYemu6vs36D5zof.png"
+     *         "content_type": "image/jpeg"
      *       }
      *     ]
      */
@@ -45602,8 +46298,8 @@ export interface QwenImageEditInpaintOutput {
      *       {
      *         "url": "https://storage.googleapis.com/falserverless/example_outputs/qwen_edit_inpaint_output.png",
      *         "content_type": "image/jpeg",
-     *         "width": 1024,
-     *         "height": 768
+     *         "height": 768,
+     *         "width": 1024
      *       }
      *     ]
      */
@@ -45731,8 +46427,8 @@ export interface QwenImageEditImageToImageOutput {
      *       {
      *         "url": "https://v3.fal.media/files/elephant/P-YCIAg6wtFn1hsF34fzL_qwen-edit.png",
      *         "content_type": "image/jpeg",
-     *         "width": 1024,
-     *         "height": 768
+     *         "height": 768,
+     *         "width": 1024
      *       }
      *     ]
      */
@@ -45795,11 +46491,11 @@ export interface QwenImageEditPlusLoraGalleryAddBackgroundOutput extends SharedT
 
 export interface QwenImageEditPlusLoraInput extends SharedType_71a {}
 
-export interface QwenImageEditPlusLoraOutput extends SharedType_f57 {}
+export interface QwenImageEditPlusLoraOutput extends SharedType_b34 {}
 
 export interface QwenImageEditPlusInput extends SharedType_36e {}
 
-export interface QwenImageEditPlusOutput extends SharedType_360 {}
+export interface QwenImageEditPlusOutput extends SharedType_b34 {}
 
 export interface QwenImageEdit2511LoraInput {
     /**
@@ -45893,7 +46589,7 @@ export interface QwenImageEdit2511LoraInput {
     sync_mode?: boolean;
 }
 
-export interface QwenImageEdit2511LoraOutput extends SharedType_a32 {}
+export interface QwenImageEdit2511LoraOutput extends SharedType_176 {}
 
 export interface QwenImageEdit2511MultipleAnglesInput {
     /**
@@ -46113,7 +46809,7 @@ export interface QwenImageEdit2511Input {
     sync_mode?: boolean;
 }
 
-export interface QwenImageEdit2511Output extends SharedType_a32 {}
+export interface QwenImageEdit2511Output extends SharedType_176 {}
 
 export interface QwenImageEdit2509LoraGalleryShirtDesignInput extends SharedType_ca8 {}
 
@@ -46157,11 +46853,11 @@ export interface QwenImageEdit2509LoraGalleryAddBackgroundOutput extends SharedT
 
 export interface QwenImageEdit2509LoraInput extends SharedType_71a {}
 
-export interface QwenImageEdit2509LoraOutput extends SharedType_f57 {}
+export interface QwenImageEdit2509LoraOutput extends SharedType_b34 {}
 
 export interface QwenImageEdit2509Input extends SharedType_36e {}
 
-export interface QwenImageEdit2509Output extends SharedType_360 {}
+export interface QwenImageEdit2509Output extends SharedType_b34 {}
 
 export interface QwenImage2512LoraInput {
     /**
@@ -46250,7 +46946,7 @@ export interface QwenImage2512LoraInput {
     sync_mode?: boolean;
 }
 
-export interface QwenImage2512LoraOutput extends SharedType_829 {}
+export interface QwenImage2512LoraOutput extends SharedType_0b2 {}
 
 export interface QwenImage2512Input {
     /**
@@ -46332,7 +47028,7 @@ export interface QwenImage2512Input {
     sync_mode?: boolean;
 }
 
-export interface QwenImage2512Output extends SharedType_829 {}
+export interface QwenImage2512Output extends SharedType_0b2 {}
 
 export interface QwenImageInput {
     /**
@@ -46442,10 +47138,10 @@ export interface QwenImageOutput {
      * @description The generated image files info.
      * @example [
      *       {
+     *         "url": "https://v3.fal.media/files/rabbit/KoIbq6nhDBDPxDQrivW-m.png",
      *         "height": 768,
      *         "width": 1024,
-     *         "content_type": "image/jpeg",
-     *         "url": "https://v3.fal.media/files/rabbit/KoIbq6nhDBDPxDQrivW-m.png"
+     *         "content_type": "image/jpeg"
      *       }
      *     ]
      */
@@ -46847,11 +47543,11 @@ export interface Qwen3TtsTextToSpeech06bOutput {
 
 export interface Qwen3TtsCloneVoice17bInput extends SharedType_06a {}
 
-export interface Qwen3TtsCloneVoice17bOutput extends SharedType_547 {}
+export interface Qwen3TtsCloneVoice17bOutput extends SharedType_6da {}
 
 export interface Qwen3TtsCloneVoice06bInput extends SharedType_06a {}
 
-export interface Qwen3TtsCloneVoice06bOutput extends SharedType_547 {}
+export interface Qwen3TtsCloneVoice06bOutput extends SharedType_6da {}
 
 export interface PostProcessingVignetteInput {
     /**
@@ -48605,11 +49301,11 @@ export interface PixverseV55EffectsOutput extends SharedType_092 {}
 
 export interface PixverseV4TextToVideoFastInput extends SharedType_85e {}
 
-export interface PixverseV4TextToVideoFastOutput extends SharedType_e07 {}
+export interface PixverseV4TextToVideoFastOutput extends SharedType_e071 {}
 
 export interface PixverseV4TextToVideoInput extends SharedType_7ef {}
 
-export interface PixverseV4TextToVideoOutput extends SharedType_e07 {}
+export interface PixverseV4TextToVideoOutput extends SharedType_e071 {}
 
 export interface PixverseV4ImageToVideoFastInput extends SharedType_a1f {}
 
@@ -48629,11 +49325,11 @@ export interface PixverseV45TransitionOutput extends SharedType_ecf {}
 
 export interface PixverseV45TextToVideoFastInput extends SharedType_85e {}
 
-export interface PixverseV45TextToVideoFastOutput extends SharedType_e07 {}
+export interface PixverseV45TextToVideoFastOutput extends SharedType_e071 {}
 
 export interface PixverseV45TextToVideoInput extends SharedType_7ef {}
 
-export interface PixverseV45TextToVideoOutput extends SharedType_e07 {}
+export interface PixverseV45TextToVideoOutput extends SharedType_e071 {}
 
 export interface PixverseV45ImageToVideoFastInput extends SharedType_a1f {}
 
@@ -49604,24 +50300,24 @@ export interface PatinaMaterialExtractOutput {
      *         "url": "https://v3b.fal.media/files/b/0a95600e/XOK8IGCqq5rxcf7qf_aGU_R70gdMA6.png"
      *       },
      *       {
-     *         "map_type": "basecolor",
-     *         "url": "https://v3b.fal.media/files/b/0a95600f/BDo24MQ7U-QzwGe1p6VA0_GnbTunKU.png"
+     *         "url": "https://v3b.fal.media/files/b/0a95600f/BDo24MQ7U-QzwGe1p6VA0_GnbTunKU.png",
+     *         "map_type": "basecolor"
      *       },
      *       {
-     *         "map_type": "height",
-     *         "url": "https://v3b.fal.media/files/b/0a95600f/Q1YXkdLWthiwxQgiZJCIT_8WLMkQ03.png"
+     *         "url": "https://v3b.fal.media/files/b/0a95600f/Q1YXkdLWthiwxQgiZJCIT_8WLMkQ03.png",
+     *         "map_type": "height"
      *       },
      *       {
-     *         "map_type": "normal",
-     *         "url": "https://v3b.fal.media/files/b/0a95600f/2UV412X663vV_3PrSpbee_T56jyBkJ.png"
+     *         "url": "https://v3b.fal.media/files/b/0a95600f/2UV412X663vV_3PrSpbee_T56jyBkJ.png",
+     *         "map_type": "normal"
      *       },
      *       {
-     *         "map_type": "roughness",
-     *         "url": "https://v3b.fal.media/files/b/0a95600f/Xh7CM3JhABY7y6HTB6GBn_Sd9NXVGp.png"
+     *         "url": "https://v3b.fal.media/files/b/0a95600f/Xh7CM3JhABY7y6HTB6GBn_Sd9NXVGp.png",
+     *         "map_type": "roughness"
      *       },
      *       {
-     *         "map_type": "metalness",
-     *         "url": "https://v3b.fal.media/files/b/0a95600f/ooJzZkvU0OReUAaTDfqBo_aKZeMPMt.png"
+     *         "url": "https://v3b.fal.media/files/b/0a95600f/ooJzZkvU0OReUAaTDfqBo_aKZeMPMt.png",
+     *         "map_type": "metalness"
      *       }
      *     ]
      */
@@ -49768,24 +50464,24 @@ export interface PatinaMaterialOutput {
      *         "url": "https://v3b.fal.media/files/b/0a95760d/dX7FhHPQ0TOIESx9CyFdw_lhjHZKSq.png"
      *       },
      *       {
-     *         "map_type": "basecolor",
-     *         "url": "https://v3b.fal.media/files/b/0a957610/LdI7qAvd7sOGArS_nD1L4_sL2PbKYz.png"
+     *         "url": "https://v3b.fal.media/files/b/0a957610/LdI7qAvd7sOGArS_nD1L4_sL2PbKYz.png",
+     *         "map_type": "basecolor"
      *       },
      *       {
-     *         "map_type": "height",
-     *         "url": "https://v3b.fal.media/files/b/0a957610/AVQruI2Vtm7y-lRBVbr34_Xc9WmnMW.png"
+     *         "url": "https://v3b.fal.media/files/b/0a957610/AVQruI2Vtm7y-lRBVbr34_Xc9WmnMW.png",
+     *         "map_type": "height"
      *       },
      *       {
-     *         "map_type": "normal",
-     *         "url": "https://v3b.fal.media/files/b/0a957610/V4Xj_KI9I-a6b-UEfIgrO_gQY8TeTS.png"
+     *         "url": "https://v3b.fal.media/files/b/0a957610/V4Xj_KI9I-a6b-UEfIgrO_gQY8TeTS.png",
+     *         "map_type": "normal"
      *       },
      *       {
-     *         "map_type": "roughness",
-     *         "url": "https://v3b.fal.media/files/b/0a957610/Eij1cULDUCTFHrglS9hT0_LWz3ZVhI.png"
+     *         "url": "https://v3b.fal.media/files/b/0a957610/Eij1cULDUCTFHrglS9hT0_LWz3ZVhI.png",
+     *         "map_type": "roughness"
      *       },
      *       {
-     *         "map_type": "metalness",
-     *         "url": "https://v3b.fal.media/files/b/0a957610/tDGew4uKe1yxZYOPVoDEV_fmcwUVeE.png"
+     *         "url": "https://v3b.fal.media/files/b/0a957610/tDGew4uKe1yxZYOPVoDEV_fmcwUVeE.png",
+     *         "map_type": "metalness"
      *       }
      *     ]
      */
@@ -49860,24 +50556,24 @@ export interface PatinaOutput {
      * @description Predicted PBR material maps.
      * @example [
      *       {
-     *         "url": "https://storage.googleapis.com/falserverless/gallery/patina-blog-hero-basecolor.png",
-     *         "map_type": "basecolor"
+     *         "map_type": "basecolor",
+     *         "url": "https://storage.googleapis.com/falserverless/gallery/patina-blog-hero-basecolor.png"
      *       },
      *       {
-     *         "url": "https://storage.googleapis.com/falserverless/gallery/patina-blog-hero-normal.png",
-     *         "map_type": "normal"
+     *         "map_type": "normal",
+     *         "url": "https://storage.googleapis.com/falserverless/gallery/patina-blog-hero-normal.png"
      *       },
      *       {
-     *         "url": "https://storage.googleapis.com/falserverless/gallery/patina-blog-hero-roughness.png",
-     *         "map_type": "roughness"
+     *         "map_type": "roughness",
+     *         "url": "https://storage.googleapis.com/falserverless/gallery/patina-blog-hero-roughness.png"
      *       },
      *       {
-     *         "url": "https://storage.googleapis.com/falserverless/gallery/patina-blog-hero-metalness.png",
-     *         "map_type": "metalness"
+     *         "map_type": "metalness",
+     *         "url": "https://storage.googleapis.com/falserverless/gallery/patina-blog-hero-metalness.png"
      *       },
      *       {
-     *         "url": "https://storage.googleapis.com/falserverless/gallery/patina-blog-hero-height.png",
-     *         "map_type": "height"
+     *         "map_type": "height",
+     *         "url": "https://storage.googleapis.com/falserverless/gallery/patina-blog-hero-height.png"
      *       }
      *     ]
      */
@@ -50092,7 +50788,7 @@ export interface ObjectRemovalMaskInput {
     model?: 'low_quality' | 'medium_quality' | 'high_quality' | 'best_quality';
 }
 
-export interface ObjectRemovalMaskOutput extends SharedType_f21 {}
+export interface ObjectRemovalMaskOutput extends SharedType_083 {}
 
 export interface ObjectRemovalBboxInput {
     /**
@@ -50102,8 +50798,8 @@ export interface ObjectRemovalBboxInput {
      * @example [
      *       {
      *         "y_max": 0.8175,
-     *         "x_min": 0.3595,
      *         "y_min": 0.0115,
+     *         "x_min": 0.3595,
      *         "x_max": 0.6574
      *       }
      *     ]
@@ -50135,7 +50831,7 @@ export interface ObjectRemovalBboxInput {
     model?: 'low_quality' | 'medium_quality' | 'high_quality' | 'best_quality';
 }
 
-export interface ObjectRemovalBboxOutput extends SharedType_f21 {}
+export interface ObjectRemovalBboxOutput extends SharedType_083 {}
 
 export interface ObjectRemovalInput {
     /**
@@ -50170,7 +50866,7 @@ export interface ObjectRemovalInput {
     prompt: string;
 }
 
-export interface ObjectRemovalOutput extends SharedType_f21 {}
+export interface ObjectRemovalOutput extends SharedType_083 {}
 
 export interface NucleusImageInput {
     /**
@@ -50241,19 +50937,29 @@ export interface NucleusImageOutput extends SharedType_7c6 {}
 
 export interface NanoBananaEditInput extends SharedType_ca4 {}
 
-export interface NanoBananaEditOutput extends SharedType_dd7 {}
+export interface NanoBananaEditOutput {
+    /**
+     * Description
+     * @description The description of the generated images.
+     */
+    description: string;
+    /**
+     * Images
+     * @description The edited images.
+     * @example [
+     *       {
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-multi-edit-output.png",
+     *         "content_type": "image/png",
+     *         "file_name": "nano-banana-multi-edit-output.png"
+     *       }
+     *     ]
+     */
+    images: Components.ImageFile[];
+}
 
 export interface NanoBananaProEditInput extends SharedType_94b {}
 
-export interface NanoBananaProEditOutput extends SharedType_00c {}
-
-export interface NanoBananaProInput extends SharedType_909 {}
-
-export interface NanoBananaProOutput extends SharedType_b6d {}
-
-export interface NanoBanana2EditInput extends SharedType_df3 {}
-
-export interface NanoBanana2EditOutput {
+export interface NanoBananaProEditOutput {
     /**
      * Conversations
      * @description Reusable per-generation conversations, populated only when return_history is true. Retain every part and thought signature when continuing a conversation.
@@ -50275,17 +50981,17 @@ export interface NanoBanana2EditOutput {
      * @example [
      *       {
      *         "content_type": "image/png",
-     *         "file_name": "nano-banana-2-edit-output.png",
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-2-edit-output.png"
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-pro-edit-output.png",
+     *         "file_name": "nano-banana-pro-edit-output.png"
      *       }
      *     ]
      */
     images: Components.ImageFile[];
 }
 
-export interface NanoBanana2Input extends SharedType_8ce {}
+export interface NanoBananaProInput extends SharedType_909 {}
 
-export interface NanoBanana2Output {
+export interface NanoBananaProOutput {
     /**
      * Conversations
      * @description Reusable per-generation conversations, populated only when return_history is true. Retain every part and thought signature when continuing a conversation.
@@ -50307,17 +51013,43 @@ export interface NanoBanana2Output {
      * @example [
      *       {
      *         "content_type": "image/png",
-     *         "file_name": "nano-banana-2-t2i-output.png",
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-2-t2i-output.png"
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-pro-t2i-output.png",
+     *         "file_name": "nano-banana-pro-t2i-output.png"
      *       }
      *     ]
      */
     images: Components.ImageFile[];
 }
 
+export interface NanoBanana2EditInput extends SharedType_df3 {}
+
+export interface NanoBanana2EditOutput extends SharedType_dd7 {}
+
+export interface NanoBanana2Input extends SharedType_8ce {}
+
+export interface NanoBanana2Output extends SharedType_86b {}
+
 export interface NanoBananaInput extends SharedType_ea4 {}
 
-export interface NanoBananaOutput extends SharedType_cef {}
+export interface NanoBananaOutput {
+    /**
+     * Description
+     * @description The description of the generated images.
+     */
+    description: string;
+    /**
+     * Images
+     * @description The generated images.
+     * @example [
+     *       {
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-t2i-output.png",
+     *         "content_type": "image/png",
+     *         "file_name": "nano-banana-t2i-output.png"
+     *       }
+     *     ]
+     */
+    images: Components.ImageFile[];
+}
 
 export interface NafnetDenoiseInput {
     /**
@@ -50338,11 +51070,11 @@ export interface NafnetDenoiseOutput {
      * @description The generated image file info.
      * @example {
      *       "height": 512,
+     *       "file_size": 423052,
      *       "content_type": "image/png",
      *       "url": "https://storage.googleapis.com/falserverless/nafnet/7c97e55956324a7cbee00ac9652a931b.png",
      *       "width": 512,
-     *       "file_name": "36d3ca4791a647678b2ff01a35c87f5a.png",
-     *       "file_size": 423052
+     *       "file_name": "36d3ca4791a647678b2ff01a35c87f5a.png"
      *     }
      */
     image: Components.Image;
@@ -50367,11 +51099,11 @@ export interface NafnetDeblurOutput {
      * @description The generated image file info.
      * @example {
      *       "height": 512,
+     *       "file_size": 423052,
      *       "content_type": "image/png",
      *       "url": "https://storage.googleapis.com/falserverless/nafnet/2cbfd460e25344a69fa8077808fb484f.png",
      *       "width": 512,
-     *       "file_name": "36d3ca4791a647678b2ff01a35c87f5a.png",
-     *       "file_size": 423052
+     *       "file_name": "36d3ca4791a647678b2ff01a35c87f5a.png"
      *     }
      */
     image: Components.Image;
@@ -50515,8 +51247,8 @@ export interface Moondream3PreviewSegmentInput {
      *     **NOTE**: You can also use the [**point endpoint**](https://fal.ai/models/fal-ai/moondream3-preview/point) to get points for the objects, and pass them in here.
      * @example [
      *       {
-     *         "y": 0.40762463343108507,
-     *         "x": 0.6402737047898338
+     *         "x": 0.6402737047898338,
+     *         "y": 0.40762463343108507
      *       }
      *     ]
      */
@@ -50543,9 +51275,9 @@ export interface Moondream3PreviewSegmentOutput {
     /**
      * @description Segmentation mask image, or null if preview is disabled or no renderable mask is available.
      * @example {
+     *       "file_name": "segmentation_out.png",
      *       "url": "https://storage.googleapis.com/falserverless/example_outputs/moondream-3-preview/segmentation_out.png",
      *       "content_type": "image/png",
-     *       "file_name": "segmentation_out.png",
      *       "height": 1024,
      *       "width": 1024
      *     }
@@ -50560,11 +51292,11 @@ export interface Moondream3PreviewSegmentOutput {
     /**
      * @description Usage information for the request
      * @example {
-     *       "ttft_ms": 91.87838807702065,
-     *       "input_tokens": 737,
-     *       "output_tokens": 23,
+     *       "prefill_time_ms": 54.45315001998097,
      *       "decode_time_ms": 811.5944429300725,
-     *       "prefill_time_ms": 54.45315001998097
+     *       "ttft_ms": 91.87838807702065,
+     *       "output_tokens": 23,
+     *       "input_tokens": 737
      *     }
      */
     usage_info: Components.UsageInfo_2;
@@ -50634,11 +51366,11 @@ export interface Moondream3PreviewQueryOutput {
     /**
      * @description Usage information for the request
      * @example {
-     *       "ttft_ms": 91.87838807702065,
-     *       "input_tokens": 737,
-     *       "output_tokens": 23,
+     *       "prefill_time_ms": 54.45315001998097,
      *       "decode_time_ms": 811.5944429300725,
-     *       "prefill_time_ms": 54.45315001998097
+     *       "ttft_ms": 91.87838807702065,
+     *       "output_tokens": 23,
+     *       "input_tokens": 737
      *     }
      */
     usage_info: Components.UsageInfo_2;
@@ -50685,48 +51417,48 @@ export interface Moondream3PreviewPointOutput {
      * @description List of points marking the detected objects
      * @example [
      *       {
-     *         "y": 0.8660801564027371,
-     *         "x": 0.11827956989247312
+     *         "x": 0.11827956989247312,
+     *         "y": 0.8660801564027371
      *       },
      *       {
-     *         "y": 0.8660801564027371,
-     *         "x": 0.3118279569892473
+     *         "x": 0.3118279569892473,
+     *         "y": 0.8660801564027371
      *       },
      *       {
-     *         "y": 0.8660801564027371,
-     *         "x": 0.5953079178885631
+     *         "x": 0.5953079178885631,
+     *         "y": 0.8660801564027371
      *       },
      *       {
-     *         "y": 0.8758553274682307,
-     *         "x": 0.7888563049853372
+     *         "x": 0.7888563049853372,
+     *         "y": 0.8758553274682307
      *       },
      *       {
-     *         "y": 0.5796676441837733,
-     *         "x": 0.9423264907135875
+     *         "x": 0.9423264907135875,
+     *         "y": 0.5796676441837733
      *       },
      *       {
-     *         "y": 0.5796676441837733,
-     *         "x": 0.6324535679374389
+     *         "x": 0.6324535679374389,
+     *         "y": 0.5796676441837733
      *       },
      *       {
-     *         "y": 0.6021505376344086,
-     *         "x": 0.44281524926686217
+     *         "x": 0.44281524926686217,
+     *         "y": 0.6021505376344086
      *       },
      *       {
-     *         "y": 0.5982404692082112,
-     *         "x": 0.3010752688172043
+     *         "x": 0.3010752688172043,
+     *         "y": 0.5982404692082112
      *       },
      *       {
-     *         "y": 0.4701857282502444,
-     *         "x": 0.20332355816226785
+     *         "x": 0.20332355816226785,
+     *         "y": 0.4701857282502444
      *       },
      *       {
-     *         "y": 0.4506353861192571,
-     *         "x": 0.053763440860215055
+     *         "x": 0.053763440860215055,
+     *         "y": 0.4506353861192571
      *       },
      *       {
-     *         "y": 0.6021505376344086,
-     *         "x": 0.053763440860215055
+     *         "x": 0.053763440860215055,
+     *         "y": 0.6021505376344086
      *       }
      *     ]
      */
@@ -50734,11 +51466,11 @@ export interface Moondream3PreviewPointOutput {
     /**
      * @description Usage information for the request
      * @example {
-     *       "ttft_ms": 91.87838807702065,
-     *       "input_tokens": 737,
-     *       "output_tokens": 23,
+     *       "prefill_time_ms": 54.45315001998097,
      *       "decode_time_ms": 811.5944429300725,
-     *       "prefill_time_ms": 54.45315001998097
+     *       "ttft_ms": 91.87838807702065,
+     *       "output_tokens": 23,
+     *       "input_tokens": 737
      *     }
      */
     usage_info: Components.UsageInfo_2;
@@ -50802,11 +51534,11 @@ export interface Moondream3PreviewDetectOutput {
     /**
      * @description Usage information for the request
      * @example {
-     *       "ttft_ms": 91.87838807702065,
-     *       "input_tokens": 737,
-     *       "output_tokens": 23,
+     *       "prefill_time_ms": 54.45315001998097,
      *       "decode_time_ms": 811.5944429300725,
-     *       "prefill_time_ms": 54.45315001998097
+     *       "ttft_ms": 91.87838807702065,
+     *       "output_tokens": 23,
+     *       "input_tokens": 737
      *     }
      */
     usage_info: Components.UsageInfo_2;
@@ -50854,11 +51586,11 @@ export interface Moondream3PreviewCaptionOutput {
     /**
      * @description Usage information for the request
      * @example {
-     *       "ttft_ms": 91.87838807702065,
-     *       "input_tokens": 737,
-     *       "output_tokens": 23,
+     *       "prefill_time_ms": 54.45315001998097,
      *       "decode_time_ms": 811.5944429300725,
-     *       "prefill_time_ms": 54.45315001998097
+     *       "ttft_ms": 91.87838807702065,
+     *       "output_tokens": 23,
+     *       "input_tokens": 737
      *     }
      */
     usage_info: Components.UsageInfo_2;
@@ -51083,8 +51815,8 @@ export interface MmaudioV2TextToAudioOutput {
      * @description The generated audio.
      * @example {
      *       "url": "https://storage.googleapis.com/falserverless/model_tests/video_models/mmaudio_output.flac",
-     *       "file_name": "mmaudio_input.flac",
      *       "content_type": "application/octet-stream",
+     *       "file_name": "mmaudio_input.flac",
      *       "file_size": 1001342
      *     }
      */
@@ -51146,8 +51878,8 @@ export interface MmaudioV2Output {
      * @description The generated video with the lip sync.
      * @example {
      *       "url": "https://storage.googleapis.com/falserverless/model_tests/video_models/mmaudio_output.mp4",
-     *       "file_name": "mmaudio_input.mp4",
      *       "content_type": "application/octet-stream",
+     *       "file_name": "mmaudio_input.mp4",
      *       "file_size": 1001342
      *     }
      */
@@ -51500,10 +52232,10 @@ export interface MinimaxSpeech28TurboInput {
     /**
      * @description Voice configuration settings
      * @default {
+     *       "english_normalization": false,
+     *       "voice_id": "Wise_Woman",
      *       "speed": 1,
      *       "vol": 1,
-     *       "voice_id": "Wise_Woman",
-     *       "english_normalization": false,
      *       "pitch": 0
      *     }
      */
@@ -51595,10 +52327,10 @@ export interface MinimaxSpeech28HdInput {
     /**
      * @description Voice configuration settings
      * @default {
+     *       "english_normalization": false,
+     *       "voice_id": "Wise_Woman",
      *       "speed": 1,
      *       "vol": 1,
-     *       "voice_id": "Wise_Woman",
-     *       "english_normalization": false,
      *       "pitch": 0
      *     }
      */
@@ -51689,10 +52421,10 @@ export interface MinimaxSpeech26TurboInput {
     /**
      * @description Voice configuration settings
      * @default {
+     *       "english_normalization": false,
+     *       "voice_id": "Wise_Woman",
      *       "speed": 1,
      *       "vol": 1,
-     *       "voice_id": "Wise_Woman",
-     *       "english_normalization": false,
      *       "pitch": 0
      *     }
      */
@@ -51783,10 +52515,10 @@ export interface MinimaxSpeech26HdInput {
     /**
      * @description Voice configuration settings
      * @default {
+     *       "english_normalization": false,
+     *       "voice_id": "Wise_Woman",
      *       "speed": 1,
      *       "vol": 1,
-     *       "voice_id": "Wise_Woman",
-     *       "english_normalization": false,
      *       "pitch": 0
      *     }
      */
@@ -51808,19 +52540,19 @@ export interface MinimaxSpeech26HdOutput {
     duration_ms: number;
 }
 
-export interface MinimaxSpeech02TurboInput extends SharedType_0cc {}
+export interface MinimaxSpeech02TurboInput extends SharedType_f44 {}
 
 export interface MinimaxSpeech02TurboOutput extends SharedType_f60 {}
 
-export interface MinimaxSpeech02HdInput extends SharedType_0cc {}
+export interface MinimaxSpeech02HdInput extends SharedType_f44 {}
 
 export interface MinimaxSpeech02HdOutput extends SharedType_f60 {}
 
-export interface MinimaxPreviewSpeech25TurboInput extends SharedType_b7c {}
+export interface MinimaxPreviewSpeech25TurboInput extends SharedType_030 {}
 
 export interface MinimaxPreviewSpeech25TurboOutput extends SharedType_f60 {}
 
-export interface MinimaxPreviewSpeech25HdInput extends SharedType_b7c {}
+export interface MinimaxPreviewSpeech25HdInput extends SharedType_030 {}
 
 export interface MinimaxPreviewSpeech25HdOutput extends SharedType_f60 {}
 
@@ -51871,9 +52603,9 @@ export interface MinimaxImage01SubjectReferenceOutput {
      * @example [
      *       {
      *         "url": "https://v3.fal.media/files/lion/1bfHvTwZGzK59EYAi2OG7_image.jpg",
+     *         "file_size": 239709,
      *         "file_name": "image.jpg",
-     *         "content_type": "image/jpeg",
-     *         "file_size": 239709
+     *         "content_type": "image/jpeg"
      *       }
      *     ]
      */
@@ -51921,9 +52653,9 @@ export interface MinimaxImage01Output {
      * @example [
      *       {
      *         "url": "https://v3.fal.media/files/tiger/xLcblZAbiw1kM6ZR_2D-r_image.jpg",
+     *         "file_size": 351366,
      *         "file_name": "image.jpg",
-     *         "content_type": "image/jpeg",
-     *         "file_size": 351366
+     *         "content_type": "image/jpeg"
      *       }
      *     ]
      */
@@ -52655,7 +53387,7 @@ export interface MeshyV6TextTo3dInput {
     topology?: 'quad' | 'triangle';
 }
 
-export interface MeshyV6TextTo3dOutput extends SharedType_79b {}
+export interface MeshyV6TextTo3dOutput extends SharedType_900 {}
 
 export interface MeshyV6ImageTo3dInput {
     /**
@@ -52792,7 +53524,7 @@ export interface MeshyV6ImageTo3dInput {
     topology?: 'quad' | 'triangle';
 }
 
-export interface MeshyV6ImageTo3dOutput extends SharedType_f091 {}
+export interface MeshyV6ImageTo3dOutput extends SharedType_9bd {}
 
 export interface MeshyRiggingMultiAnimationInput extends SharedType_284 {}
 
@@ -53071,14 +53803,14 @@ export interface Ltxv13b098DistilledMulticonditioningInput {
      * @default []
      * @example [
      *       {
-     *         "image_url": "https://storage.googleapis.com/falserverless/model_tests/ltx/NswO1P8sCLzrh1WefqQFK_9a6bdbfa54b944c9a770338159a113fd.jpg",
+     *         "strength": 1,
      *         "start_frame_num": 0,
-     *         "strength": 1
+     *         "image_url": "https://storage.googleapis.com/falserverless/model_tests/ltx/NswO1P8sCLzrh1WefqQFK_9a6bdbfa54b944c9a770338159a113fd.jpg"
      *       },
      *       {
-     *         "image_url": "https://storage.googleapis.com/falserverless/model_tests/ltx/YAPOGvmS2tM_Krdp7q6-d_267c97e017c34f679844a4477dfcec38.jpg",
+     *         "strength": 1,
      *         "start_frame_num": 120,
-     *         "strength": 1
+     *         "image_url": "https://storage.googleapis.com/falserverless/model_tests/ltx/YAPOGvmS2tM_Krdp7q6-d_267c97e017c34f679844a4477dfcec38.jpg"
      *       }
      *     ]
      */
@@ -53298,15 +54030,15 @@ export interface Ltxv13b098DistilledExtendInput {
      * @description Video to be extended.
      * @example {
      *       "max_num_frames": 1441,
-     *       "target_fps": 24,
-     *       "conditioning_type": "rgb",
-     *       "limit_num_frames": false,
-     *       "video_url": "https://storage.googleapis.com/falserverless/web-examples/wan/t2v.mp4",
      *       "start_frame_num": 0,
+     *       "reverse_video": false,
+     *       "video_url": "https://storage.googleapis.com/falserverless/web-examples/wan/t2v.mp4",
      *       "preprocess": false,
+     *       "target_fps": 24,
      *       "strength": 1,
-     *       "resample_fps": false,
-     *       "reverse_video": false
+     *       "limit_num_frames": false,
+     *       "conditioning_type": "rgb",
+     *       "resample_fps": false
      *     }
      */
     video: Components.ExtendVideoConditioningInput;
@@ -55797,13 +56529,13 @@ export interface LtxVideo13bDistilledMulticonditioningInput {
      * @example [
      *       {
      *         "image_url": "https://storage.googleapis.com/falserverless/model_tests/ltx/NswO1P8sCLzrh1WefqQFK_9a6bdbfa54b944c9a770338159a113fd.jpg",
-     *         "strength": 1,
-     *         "start_frame_num": 0
+     *         "start_frame_num": 0,
+     *         "strength": 1
      *       },
      *       {
      *         "image_url": "https://storage.googleapis.com/falserverless/model_tests/ltx/YAPOGvmS2tM_Krdp7q6-d_267c97e017c34f679844a4477dfcec38.jpg",
-     *         "strength": 1,
-     *         "start_frame_num": 120
+     *         "start_frame_num": 120,
+     *         "strength": 1
      *       }
      *     ]
      */
@@ -56022,16 +56754,16 @@ export interface LtxVideo13bDistilledExtendInput {
     /**
      * @description Video to be extended.
      * @example {
-     *       "strength": 1,
-     *       "target_fps": 24,
-     *       "preprocess": false,
      *       "max_num_frames": 1441,
-     *       "reverse_video": false,
-     *       "video_url": "https://storage.googleapis.com/falserverless/web-examples/wan/t2v.mp4",
-     *       "conditioning_type": "rgb",
-     *       "start_frame_num": 0,
+     *       "limit_num_frames": false,
      *       "resample_fps": false,
-     *       "limit_num_frames": false
+     *       "target_fps": 24,
+     *       "start_frame_num": 0,
+     *       "reverse_video": false,
+     *       "conditioning_type": "rgb",
+     *       "video_url": "https://storage.googleapis.com/falserverless/web-examples/wan/t2v.mp4",
+     *       "preprocess": false,
+     *       "strength": 1
      *     }
      */
     video: Components.ExtendVideoConditioningInput;
@@ -59162,7 +59894,7 @@ export interface Ltx2322bVideoToVideoLoraInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bVideoToVideoLoraOutput extends SharedType_a0d {}
+export interface Ltx2322bVideoToVideoLoraOutput extends SharedType_761 {}
 
 export interface Ltx2322bVideoToVideoInput {
     /**
@@ -59409,7 +60141,7 @@ export interface Ltx2322bVideoToVideoInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bVideoToVideoOutput extends SharedType_a0d {}
+export interface Ltx2322bVideoToVideoOutput extends SharedType_761 {}
 
 export interface Ltx2322bTextToVideoLoraInput {
     /**
@@ -59630,7 +60362,7 @@ export interface Ltx2322bTextToVideoLoraInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bTextToVideoLoraOutput extends SharedType_02a {}
+export interface Ltx2322bTextToVideoLoraOutput extends SharedType_906 {}
 
 export interface Ltx2322bTextToVideoInput {
     /**
@@ -59846,7 +60578,7 @@ export interface Ltx2322bTextToVideoInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bTextToVideoOutput extends SharedType_02a {}
+export interface Ltx2322bTextToVideoOutput extends SharedType_906 {}
 
 export interface Ltx2322bReferenceVideoToVideoLoraInput {
     /**
@@ -60128,7 +60860,7 @@ export interface Ltx2322bReferenceVideoToVideoLoraInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bReferenceVideoToVideoLoraOutput extends SharedType_e93 {}
+export interface Ltx2322bReferenceVideoToVideoLoraOutput extends SharedType_d791 {}
 
 export interface Ltx2322bReferenceVideoToVideoInput {
     /**
@@ -60405,7 +61137,7 @@ export interface Ltx2322bReferenceVideoToVideoInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bReferenceVideoToVideoOutput extends SharedType_e93 {}
+export interface Ltx2322bReferenceVideoToVideoOutput extends SharedType_d791 {}
 
 export interface Ltx2322bImageToVideoLoraInput {
     /**
@@ -60657,7 +61389,7 @@ export interface Ltx2322bImageToVideoLoraInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bImageToVideoLoraOutput extends SharedType_611 {}
+export interface Ltx2322bImageToVideoLoraOutput extends SharedType_cbb1 {}
 
 export interface Ltx2322bImageToVideoInput {
     /**
@@ -60904,7 +61636,7 @@ export interface Ltx2322bImageToVideoInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bImageToVideoOutput extends SharedType_611 {}
+export interface Ltx2322bImageToVideoOutput extends SharedType_cbb1 {}
 
 export interface Ltx2322bExtendVideoLoraInput {
     /**
@@ -61174,7 +61906,7 @@ export interface Ltx2322bExtendVideoLoraInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bExtendVideoLoraOutput extends SharedType_37f {}
+export interface Ltx2322bExtendVideoLoraOutput extends SharedType_3ff {}
 
 export interface Ltx2322bExtendVideoInput {
     /**
@@ -61439,7 +62171,7 @@ export interface Ltx2322bExtendVideoInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bExtendVideoOutput extends SharedType_37f {}
+export interface Ltx2322bExtendVideoOutput extends SharedType_3ff {}
 
 export interface Ltx2322bDistilledVideoToVideoLoraInput {
     /**
@@ -61619,7 +62351,7 @@ export interface Ltx2322bDistilledVideoToVideoLoraInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bDistilledVideoToVideoLoraOutput extends SharedType_a0d {}
+export interface Ltx2322bDistilledVideoToVideoLoraOutput extends SharedType_761 {}
 
 export interface Ltx2322bDistilledVideoToVideoInput {
     /**
@@ -61794,7 +62526,7 @@ export interface Ltx2322bDistilledVideoToVideoInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bDistilledVideoToVideoOutput extends SharedType_a0d {}
+export interface Ltx2322bDistilledVideoToVideoOutput extends SharedType_761 {}
 
 export interface Ltx2322bDistilledTextToVideoLoraInput {
     /**
@@ -61943,7 +62675,7 @@ export interface Ltx2322bDistilledTextToVideoLoraInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bDistilledTextToVideoLoraOutput extends SharedType_02a {}
+export interface Ltx2322bDistilledTextToVideoLoraOutput extends SharedType_906 {}
 
 export interface Ltx2322bDistilledTextToVideoInput {
     /**
@@ -62087,7 +62819,7 @@ export interface Ltx2322bDistilledTextToVideoInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bDistilledTextToVideoOutput extends SharedType_02a {}
+export interface Ltx2322bDistilledTextToVideoOutput extends SharedType_906 {}
 
 export interface Ltx2322bDistilledReferenceVideoToVideoLoraInput {
     /**
@@ -62297,7 +63029,7 @@ export interface Ltx2322bDistilledReferenceVideoToVideoLoraInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bDistilledReferenceVideoToVideoLoraOutput extends SharedType_e93 {}
+export interface Ltx2322bDistilledReferenceVideoToVideoLoraOutput extends SharedType_d791 {}
 
 export interface Ltx2322bDistilledReferenceVideoToVideoInput {
     /**
@@ -62502,7 +63234,7 @@ export interface Ltx2322bDistilledReferenceVideoToVideoInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bDistilledReferenceVideoToVideoOutput extends SharedType_e93 {}
+export interface Ltx2322bDistilledReferenceVideoToVideoOutput extends SharedType_d791 {}
 
 export interface Ltx2322bDistilledImageToVideoLoraInput {
     /**
@@ -62682,7 +63414,7 @@ export interface Ltx2322bDistilledImageToVideoLoraInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bDistilledImageToVideoLoraOutput extends SharedType_611 {}
+export interface Ltx2322bDistilledImageToVideoLoraOutput extends SharedType_cbb1 {}
 
 export interface Ltx2322bDistilledImageToVideoInput {
     /**
@@ -62857,7 +63589,7 @@ export interface Ltx2322bDistilledImageToVideoInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bDistilledImageToVideoOutput extends SharedType_611 {}
+export interface Ltx2322bDistilledImageToVideoOutput extends SharedType_cbb1 {}
 
 export interface Ltx2322bDistilledAudioToVideoLoraInput {
     /**
@@ -63048,7 +63780,7 @@ export interface Ltx2322bDistilledAudioToVideoLoraInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bDistilledAudioToVideoLoraOutput extends SharedType_b44 {}
+export interface Ltx2322bDistilledAudioToVideoLoraOutput extends SharedType_25a {}
 
 export interface Ltx2322bDistilledAudioToVideoInput {
     /**
@@ -63234,7 +63966,7 @@ export interface Ltx2322bDistilledAudioToVideoInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bDistilledAudioToVideoOutput extends SharedType_b44 {}
+export interface Ltx2322bDistilledAudioToVideoOutput extends SharedType_25a {}
 
 export interface Ltx2322bAudioToVideoLoraInput {
     /**
@@ -63497,7 +64229,7 @@ export interface Ltx2322bAudioToVideoLoraInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bAudioToVideoLoraOutput extends SharedType_b44 {}
+export interface Ltx2322bAudioToVideoLoraOutput extends SharedType_25a {}
 
 export interface Ltx2322bAudioToVideoInput {
     /**
@@ -63755,7 +64487,7 @@ export interface Ltx2322bAudioToVideoInput {
     video_write_mode?: 'fast' | 'balanced' | 'small';
 }
 
-export interface Ltx2322bAudioToVideoOutput extends SharedType_b44 {}
+export interface Ltx2322bAudioToVideoOutput extends SharedType_25a {}
 
 export interface LoraInpaintInput {
     /**
@@ -63973,8 +64705,8 @@ export interface LoraInpaintInput {
      *                 Defaults to not overriding, in which case the scheduler automatically sets the sigmas based on the `num_inference_steps` parameter.
      *                 If set to a custom sigma schedule, the `num_inference_steps` parameter will be ignored. Cannot be set if `timesteps` is set.
      * @default {
-     *       "method": "default",
-     *       "array": []
+     *       "array": [],
+     *       "method": "default"
      *     }
      */
     sigmas?: Components.SigmasInput;
@@ -64007,8 +64739,8 @@ export interface LoraInpaintInput {
      *                 Defaults to not overriding, in which case the scheduler automatically sets the timesteps based on the `num_inference_steps` parameter.
      *                 If set to a custom timestep schedule, the `num_inference_steps` parameter will be ignored. Cannot be set if `sigmas` is set.
      * @default {
-     *       "method": "default",
-     *       "array": []
+     *       "array": [],
+     *       "method": "default"
      *     }
      */
     timesteps?: Components.TimestepsInput;
@@ -64237,8 +64969,8 @@ export interface LoraImageToImageInput {
      *                 Defaults to not overriding, in which case the scheduler automatically sets the sigmas based on the `num_inference_steps` parameter.
      *                 If set to a custom sigma schedule, the `num_inference_steps` parameter will be ignored. Cannot be set if `timesteps` is set.
      * @default {
-     *       "method": "default",
-     *       "array": []
+     *       "array": [],
+     *       "method": "default"
      *     }
      */
     sigmas?: Components.SigmasInput;
@@ -64271,8 +65003,8 @@ export interface LoraImageToImageInput {
      *                 Defaults to not overriding, in which case the scheduler automatically sets the timesteps based on the `num_inference_steps` parameter.
      *                 If set to a custom timestep schedule, the `num_inference_steps` parameter will be ignored. Cannot be set if `sigmas` is set.
      * @default {
-     *       "method": "default",
-     *       "array": []
+     *       "array": [],
+     *       "method": "default"
      *     }
      */
     timesteps?: Components.TimestepsInput;
@@ -64506,8 +65238,8 @@ export interface LoraInput {
      *                 Defaults to not overriding, in which case the scheduler automatically sets the sigmas based on the `num_inference_steps` parameter.
      *                 If set to a custom sigma schedule, the `num_inference_steps` parameter will be ignored. Cannot be set if `timesteps` is set.
      * @default {
-     *       "method": "default",
-     *       "array": []
+     *       "array": [],
+     *       "method": "default"
      *     }
      */
     sigmas?: Components.SigmasInput;
@@ -64540,8 +65272,8 @@ export interface LoraInput {
      *                 Defaults to not overriding, in which case the scheduler automatically sets the timesteps based on the `num_inference_steps` parameter.
      *                 If set to a custom timestep schedule, the `num_inference_steps` parameter will be ignored. Cannot be set if `sigmas` is set.
      * @default {
-     *       "method": "default",
-     *       "array": []
+     *       "array": [],
+     *       "method": "default"
      *     }
      */
     timesteps?: Components.TimestepsInput;
@@ -66408,10 +67140,10 @@ export interface KlingVideoV3TurboStandardTextToVideoOutput {
     /**
      * @description The generated video
      * @example {
-     *       "file_name": "output.mp4",
      *       "url": "https://v3b.fal.media/files/b/0a9e90b9/yFoK9fyMh8DAnZSkJrrFH_output.mp4",
-     *       "file_size": 11480612,
-     *       "content_type": "video/mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 11480612
      *     }
      */
     video: Components.File;
@@ -66451,7 +67183,7 @@ export interface KlingVideoV3TurboStandardImageToVideoInput {
     prompt?: string;
 }
 
-export interface KlingVideoV3TurboStandardImageToVideoOutput extends SharedType_310 {}
+export interface KlingVideoV3TurboStandardImageToVideoOutput extends SharedType_cdf {}
 
 export interface KlingVideoV3TurboProTextToVideoInput {
     /**
@@ -66488,7 +67220,7 @@ export interface KlingVideoV3TurboProTextToVideoInput {
     prompt?: string;
 }
 
-export interface KlingVideoV3TurboProTextToVideoOutput extends SharedType_310 {}
+export interface KlingVideoV3TurboProTextToVideoOutput extends SharedType_cdf {}
 
 export interface KlingVideoV3TurboProImageToVideoInput {
     /**
@@ -66528,10 +67260,10 @@ export interface KlingVideoV3TurboProImageToVideoOutput {
     /**
      * @description The generated video
      * @example {
-     *       "file_name": "output.mp4",
      *       "url": "https://v3b.fal.media/files/b/0a9ea0cc/u66I5Q5EHikrGF39EEk8t_output.mp4",
-     *       "file_size": 8390943,
-     *       "content_type": "video/mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 8390943
      *     }
      */
     video: Components.File;
@@ -66601,10 +67333,10 @@ export interface KlingVideoV3StandardTextToVideoOutput {
     /**
      * @description The generated video
      * @example {
-     *       "file_name": "output.mp4",
      *       "url": "https://storage.googleapis.com/falserverless/example_outputs/kling-v3/standard-t2v/out.mp4",
-     *       "file_size": 6797486,
-     *       "content_type": "video/mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 6797486
      *     }
      */
     video: Components.File;
@@ -66686,10 +67418,10 @@ export interface KlingVideoV3StandardImageToVideoInput {
      * @description Elements (characters/objects) to include in the video. Each example can either be an image set (frontal + reference images) or a video. Reference in prompt as @Element1, @Element2, etc.
      * @example [
      *       {
+     *         "frontal_image_url": "https://v3b.fal.media/files/b/0a8cfd5f/-kZL-ha3Iuelku5IHXC-A_glasses.png",
      *         "reference_image_urls": [
      *           "https://v3b.fal.media/files/b/0a8cfd62/psPCmzrD1y9vDgdyNfKAL_glasses_back.png"
-     *         ],
-     *         "frontal_image_url": "https://v3b.fal.media/files/b/0a8cfd5f/-kZL-ha3Iuelku5IHXC-A_glasses.png"
+     *         ]
      *       },
      *       {
      *         "video_url": "https://v3b.fal.media/files/b/0a8cfd66/b03SOiQvKLlFx_jqdNZ9z_child_video.mp4"
@@ -66750,10 +67482,10 @@ export interface KlingVideoV3StandardImageToVideoOutput {
     /**
      * @description The generated video
      * @example {
-     *       "file_name": "out.mp4",
      *       "url": "https://storage.googleapis.com/falserverless/example_outputs/kling-v3/standard-i2v/out.mp4",
-     *       "file_size": 3149129,
-     *       "content_type": "video/mp4"
+     *       "file_name": "out.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 3149129
      *     }
      */
     video: Components.File;
@@ -66761,7 +67493,7 @@ export interface KlingVideoV3StandardImageToVideoOutput {
 
 export interface KlingVideoV3ProTextToVideoInput extends SharedType_5a9 {}
 
-export interface KlingVideoV3ProTextToVideoOutput extends SharedType_4dd {}
+export interface KlingVideoV3ProTextToVideoOutput extends SharedType_711 {}
 
 export interface KlingVideoV3ProMotionControlInput {
     /**
@@ -66818,21 +67550,21 @@ export interface KlingVideoV3ProMotionControlOutput {
     video: Components.File;
 }
 
-export interface KlingVideoV3ProImageToVideoInput extends SharedType_a1e {}
+export interface KlingVideoV3ProImageToVideoInput extends SharedType_b5c {}
 
-export interface KlingVideoV3ProImageToVideoOutput extends SharedType_bce {}
+export interface KlingVideoV3ProImageToVideoOutput extends SharedType_77d {}
 
 export interface KlingVideoV34kTextToVideoInput extends SharedType_5a9 {}
 
-export interface KlingVideoV34kTextToVideoOutput extends SharedType_4dd {}
+export interface KlingVideoV34kTextToVideoOutput extends SharedType_711 {}
 
-export interface KlingVideoV34kImageToVideoInput extends SharedType_a1e {}
+export interface KlingVideoV34kImageToVideoInput extends SharedType_b5c {}
 
-export interface KlingVideoV34kImageToVideoOutput extends SharedType_bce {}
+export interface KlingVideoV34kImageToVideoOutput extends SharedType_77d {}
 
 export interface KlingVideoV26StandardMotionControlInput extends SharedType_4a0 {}
 
-export interface KlingVideoV26StandardMotionControlOutput extends SharedType_198 {}
+export interface KlingVideoV26StandardMotionControlOutput extends SharedType_fb8 {}
 
 export interface KlingVideoV26ProTextToVideoInput {
     /**
@@ -66884,10 +67616,10 @@ export interface KlingVideoV26ProTextToVideoOutput {
     /**
      * @description The generated video
      * @example {
-     *       "file_name": "output.mp4",
      *       "url": "https://v3b.fal.media/files/b/0a84ab71/8hPbLs7n59WhWY-BN69yX_output.mp4",
-     *       "file_size": 8195664,
-     *       "content_type": "video/mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 8195664
      *     }
      */
     video: Components.File;
@@ -66895,7 +67627,7 @@ export interface KlingVideoV26ProTextToVideoOutput {
 
 export interface KlingVideoV26ProMotionControlInput extends SharedType_4a0 {}
 
-export interface KlingVideoV26ProMotionControlOutput extends SharedType_198 {}
+export interface KlingVideoV26ProMotionControlOutput extends SharedType_fb8 {}
 
 export interface KlingVideoV26ProImageToVideoInput {
     /**
@@ -66949,10 +67681,10 @@ export interface KlingVideoV26ProImageToVideoOutput {
     /**
      * @description The generated video
      * @example {
-     *       "file_name": "output.mp4",
      *       "url": "https://v3b.fal.media/files/b/0a84ab51/Qr1twf8UgtD5rZHpNXC2P_output.mp4",
-     *       "file_size": 11814817,
-     *       "content_type": "video/mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 11814817
      *     }
      */
     video: Components.File;
@@ -67001,10 +67733,10 @@ export interface KlingVideoV25TurboStandardImageToVideoOutput {
     /**
      * @description The generated video
      * @example {
-     *       "file_name": "output.mp4",
      *       "url": "https://v3b.fal.media/files/b/0a97541e/EiyjY6_Fjf7XPgR7nUli5_output.mp4",
-     *       "file_size": 16536912,
-     *       "content_type": "video/mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 16536912
      *     }
      */
     video: Components.File;
@@ -67200,7 +67932,7 @@ export interface KlingVideoV1TtsOutput {
 
 export interface KlingVideoV1StandardEffectsInput extends SharedType_6f2 {}
 
-export interface KlingVideoV1StandardEffectsOutput extends SharedType_edf {}
+export interface KlingVideoV1StandardEffectsOutput extends SharedType_dea1 {}
 
 export interface KlingVideoV1StandardAiAvatarInput extends SharedType_3a3 {}
 
@@ -67212,15 +67944,15 @@ export interface KlingVideoV1ProAiAvatarOutput extends SharedType_a58 {}
 
 export interface KlingVideoV16StandardEffectsInput extends SharedType_6f2 {}
 
-export interface KlingVideoV16StandardEffectsOutput extends SharedType_edf {}
+export interface KlingVideoV16StandardEffectsOutput extends SharedType_dea1 {}
 
 export interface KlingVideoV16ProEffectsInput extends SharedType_6f2 {}
 
-export interface KlingVideoV16ProEffectsOutput extends SharedType_edf {}
+export interface KlingVideoV16ProEffectsOutput extends SharedType_dea1 {}
 
 export interface KlingVideoV15ProEffectsInput extends SharedType_6f2 {}
 
-export interface KlingVideoV15ProEffectsOutput extends SharedType_edf {}
+export interface KlingVideoV15ProEffectsOutput extends SharedType_dea1 {}
 
 export interface KlingVideoO3StandardVideoToVideoReferenceInput {
     /**
@@ -67242,16 +67974,16 @@ export interface KlingVideoO3StandardVideoToVideoReferenceInput {
      * @description Elements (characters/objects) to include. Reference in prompt as @Element1, @Element2.
      * @example [
      *       {
+     *         "frontal_image_url": "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/standard-v2v-reference/element1_front.png",
      *         "reference_image_urls": [
      *           "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/standard-v2v-reference/element1_reference1.png"
-     *         ],
-     *         "frontal_image_url": "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/standard-v2v-reference/element1_front.png"
+     *         ]
      *       },
      *       {
+     *         "frontal_image_url": "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/standard-v2v-reference/element2_front.png",
      *         "reference_image_urls": [
      *           "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/standard-v2v-reference/element2_reference1.png"
-     *         ],
-     *         "frontal_image_url": "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/standard-v2v-reference/element2_front.png"
+     *         ]
      *       }
      *     ]
      */
@@ -67300,10 +68032,10 @@ export interface KlingVideoO3StandardVideoToVideoReferenceOutput {
     /**
      * @description The generated video.
      * @example {
-     *       "file_name": "output.mp4",
      *       "url": "https://storage.googleapis.com/falserverless/example_outputs/kling-o3/standard-v2v-reference/output.mp4",
-     *       "file_size": 7992288,
-     *       "content_type": "video/mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 7992288
      *     }
      */
     video: Components.File;
@@ -67315,10 +68047,10 @@ export interface KlingVideoO3StandardVideoToVideoEditInput {
      * @description Elements (characters/objects) to include. Reference in prompt as @Element1, @Element2.
      * @example [
      *       {
+     *         "frontal_image_url": "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/standard-v2v-edit/element1_front.jpg",
      *         "reference_image_urls": [
      *           "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/standard-v2v-edit/standard_element1_reference1.jpg"
-     *         ],
-     *         "frontal_image_url": "https://storage.googleapis.com/falserverless/example_inputs/kling-o3/standard-v2v-edit/element1_front.jpg"
+     *         ]
      *       }
      *     ]
      */
@@ -67366,10 +68098,10 @@ export interface KlingVideoO3StandardVideoToVideoEditOutput {
     /**
      * @description The generated video.
      * @example {
-     *       "file_name": "output.mp4",
      *       "url": "https://storage.googleapis.com/falserverless/example_outputs/kling-o3/standard-v2v-edit/output.mp4",
-     *       "file_size": 4322769,
-     *       "content_type": "video/mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 4322769
      *     }
      */
     video: Components.File;
@@ -67377,18 +68109,18 @@ export interface KlingVideoO3StandardVideoToVideoEditOutput {
 
 export interface KlingVideoO3StandardTextToVideoInput extends SharedType_dea {}
 
-export interface KlingVideoO3StandardTextToVideoOutput extends SharedType_93a {}
+export interface KlingVideoO3StandardTextToVideoOutput extends SharedType_a10 {}
 
-export interface KlingVideoO3StandardReferenceToVideoInput extends SharedType_e04 {}
+export interface KlingVideoO3StandardReferenceToVideoInput extends SharedType_bfd {}
 
 export interface KlingVideoO3StandardReferenceToVideoOutput {
     /**
      * @description The generated video.
      * @example {
-     *       "file_name": "output.mp4",
      *       "url": "https://v3b.fal.media/files/b/0a8d200d/ejCxI5DalzOPlP4yf6uP3_output.mp4",
-     *       "file_size": 3192162,
-     *       "content_type": "video/mp4"
+     *       "file_name": "output.mp4",
+     *       "content_type": "video/mp4",
+     *       "file_size": 3192162
      *     }
      */
     video: Components.File;
@@ -67396,39 +68128,39 @@ export interface KlingVideoO3StandardReferenceToVideoOutput {
 
 export interface KlingVideoO3StandardImageToVideoInput extends SharedType_988 {}
 
-export interface KlingVideoO3StandardImageToVideoOutput extends SharedType_62b {}
+export interface KlingVideoO3StandardImageToVideoOutput extends SharedType_198 {}
 
-export interface KlingVideoO3ProVideoToVideoReferenceInput extends SharedType_e19 {}
+export interface KlingVideoO3ProVideoToVideoReferenceInput extends SharedType_c47 {}
 
-export interface KlingVideoO3ProVideoToVideoReferenceOutput extends SharedType_d43 {}
+export interface KlingVideoO3ProVideoToVideoReferenceOutput extends SharedType_725 {}
 
-export interface KlingVideoO3ProVideoToVideoEditInput extends SharedType_100 {}
+export interface KlingVideoO3ProVideoToVideoEditInput extends SharedType_e67 {}
 
-export interface KlingVideoO3ProVideoToVideoEditOutput extends SharedType_a4a {}
+export interface KlingVideoO3ProVideoToVideoEditOutput extends SharedType_521 {}
 
 export interface KlingVideoO3ProTextToVideoInput extends SharedType_dea {}
 
-export interface KlingVideoO3ProTextToVideoOutput extends SharedType_93a {}
+export interface KlingVideoO3ProTextToVideoOutput extends SharedType_a10 {}
 
-export interface KlingVideoO3ProReferenceToVideoInput extends SharedType_e04 {}
+export interface KlingVideoO3ProReferenceToVideoInput extends SharedType_bfd {}
 
-export interface KlingVideoO3ProReferenceToVideoOutput extends SharedType_7ea {}
+export interface KlingVideoO3ProReferenceToVideoOutput extends SharedType_c07 {}
 
 export interface KlingVideoO3ProImageToVideoInput extends SharedType_988 {}
 
-export interface KlingVideoO3ProImageToVideoOutput extends SharedType_62b {}
+export interface KlingVideoO3ProImageToVideoOutput extends SharedType_198 {}
 
-export interface KlingVideoO34kVideoToVideoReferenceInput extends SharedType_e19 {}
+export interface KlingVideoO34kVideoToVideoReferenceInput extends SharedType_c47 {}
 
-export interface KlingVideoO34kVideoToVideoReferenceOutput extends SharedType_d43 {}
+export interface KlingVideoO34kVideoToVideoReferenceOutput extends SharedType_725 {}
 
-export interface KlingVideoO34kVideoToVideoEditInput extends SharedType_100 {}
+export interface KlingVideoO34kVideoToVideoEditInput extends SharedType_e67 {}
 
-export interface KlingVideoO34kVideoToVideoEditOutput extends SharedType_a4a {}
+export interface KlingVideoO34kVideoToVideoEditOutput extends SharedType_521 {}
 
 export interface KlingVideoO34kTextToVideoInput extends SharedType_dea {}
 
-export interface KlingVideoO34kTextToVideoOutput extends SharedType_93a {}
+export interface KlingVideoO34kTextToVideoOutput extends SharedType_a10 {}
 
 export interface KlingVideoO34kReferenceToVideoInput {
     /**
@@ -67503,43 +68235,43 @@ export interface KlingVideoO34kReferenceToVideoInput {
     start_image_url?: string;
 }
 
-export interface KlingVideoO34kReferenceToVideoOutput extends SharedType_7ea {}
+export interface KlingVideoO34kReferenceToVideoOutput extends SharedType_c07 {}
 
 export interface KlingVideoO34kImageToVideoInput extends SharedType_988 {}
 
-export interface KlingVideoO34kImageToVideoOutput extends SharedType_62b {}
+export interface KlingVideoO34kImageToVideoOutput extends SharedType_198 {}
 
-export interface KlingVideoO1VideoToVideoReferenceInput extends SharedType_1bc {}
+export interface KlingVideoO1VideoToVideoReferenceInput extends SharedType_2fa {}
 
-export interface KlingVideoO1VideoToVideoReferenceOutput extends SharedType_bf5 {}
+export interface KlingVideoO1VideoToVideoReferenceOutput extends SharedType_e07 {}
 
-export interface KlingVideoO1VideoToVideoEditInput extends SharedType_d8c {}
+export interface KlingVideoO1VideoToVideoEditInput extends SharedType_eb8 {}
 
-export interface KlingVideoO1VideoToVideoEditOutput extends SharedType_b53 {}
+export interface KlingVideoO1VideoToVideoEditOutput extends SharedType_7c9 {}
 
-export interface KlingVideoO1StandardVideoToVideoReferenceInput extends SharedType_1bc {}
+export interface KlingVideoO1StandardVideoToVideoReferenceInput extends SharedType_2fa {}
 
-export interface KlingVideoO1StandardVideoToVideoReferenceOutput extends SharedType_bf5 {}
+export interface KlingVideoO1StandardVideoToVideoReferenceOutput extends SharedType_e07 {}
 
-export interface KlingVideoO1StandardVideoToVideoEditInput extends SharedType_d8c {}
+export interface KlingVideoO1StandardVideoToVideoEditInput extends SharedType_eb8 {}
 
-export interface KlingVideoO1StandardVideoToVideoEditOutput extends SharedType_b53 {}
+export interface KlingVideoO1StandardVideoToVideoEditOutput extends SharedType_7c9 {}
 
-export interface KlingVideoO1StandardReferenceToVideoInput extends SharedType_620 {}
+export interface KlingVideoO1StandardReferenceToVideoInput extends SharedType_9b6 {}
 
-export interface KlingVideoO1StandardReferenceToVideoOutput extends SharedType_eb1 {}
+export interface KlingVideoO1StandardReferenceToVideoOutput extends SharedType_089 {}
 
 export interface KlingVideoO1StandardImageToVideoInput extends SharedType_252 {}
 
-export interface KlingVideoO1StandardImageToVideoOutput extends SharedType_484 {}
+export interface KlingVideoO1StandardImageToVideoOutput extends SharedType_37b {}
 
-export interface KlingVideoO1ReferenceToVideoInput extends SharedType_620 {}
+export interface KlingVideoO1ReferenceToVideoInput extends SharedType_9b6 {}
 
-export interface KlingVideoO1ReferenceToVideoOutput extends SharedType_eb1 {}
+export interface KlingVideoO1ReferenceToVideoOutput extends SharedType_089 {}
 
 export interface KlingVideoO1ImageToVideoInput extends SharedType_252 {}
 
-export interface KlingVideoO1ImageToVideoOutput extends SharedType_484 {}
+export interface KlingVideoO1ImageToVideoOutput extends SharedType_37b {}
 
 export interface KlingVideoLipsyncTextToVideoInput {
     /**
@@ -67765,9 +68497,9 @@ export interface KlingImageV3TextToImageOutput {
      * @description Generated images
      * @example [
      *       {
+     *         "file_size": 1637946,
      *         "content_type": "image/png",
      *         "url": "https://v3b.fal.media/files/b/0a8d0681/Qos5QbCS93YpsPzZ3i8zT_a889cacced76430d85d08c60ca3d023d.png",
-     *         "file_size": 1637946,
      *         "file_name": "a889cacced76430d85d08c60ca3d023d.png"
      *       }
      *     ]
@@ -67842,9 +68574,9 @@ export interface KlingImageV3ImageToImageOutput {
      * @description Generated images
      * @example [
      *       {
+     *         "file_size": 2085483,
      *         "content_type": "image/png",
      *         "url": "https://v3b.fal.media/files/b/0a8d06c0/PJqs6iVST-NaBlt8uMwVJ_49222c3290cd4cefb3baacac2cb004ce.png",
-     *         "file_size": 2085483,
      *         "file_name": "49222c3290cd4cefb3baacac2cb004ce.png"
      *       }
      *     ]
@@ -67923,9 +68655,9 @@ export interface KlingImageO3TextToImageOutput {
      * @description Generated images
      * @example [
      *       {
+     *         "file_size": 1748857,
      *         "content_type": "image/png",
      *         "url": "https://v3b.fal.media/files/b/0a8d069f/8kVewB_BV3u0f8vORGZYy_4b654d5a07b64b498ebdb091a76611ad.png",
-     *         "file_size": 1748857,
      *         "file_name": "4b654d5a07b64b498ebdb091a76611ad.png"
      *       }
      *     ]
@@ -68012,9 +68744,9 @@ export interface KlingImageO3ImageToImageOutput {
      * @description Generated images
      * @example [
      *       {
+     *         "file_size": 793847,
      *         "content_type": "image/png",
      *         "url": "https://v3b.fal.media/files/b/0a8d06d1/FTrwBsV9WI5twqMPkqvRh_19db9852c5ed4a109d81c52d27c9e433.png",
-     *         "file_size": 793847,
      *         "file_name": "19db9852c5ed4a109d81c52d27c9e433.png"
      *       }
      *     ]
@@ -68098,9 +68830,9 @@ export interface KlingImageO1Output {
      * @description Generated images
      * @example [
      *       {
+     *         "file_size": 1419818,
      *         "content_type": "image/png",
      *         "url": "https://storage.googleapis.com/falserverless/example_outputs/kling-image-o1/output.png",
-     *         "file_size": 1419818,
      *         "file_name": "d4eeaeaeae294a41b0321ba6c99f0f9d.png"
      *       }
      *     ]
@@ -68648,10 +69380,10 @@ export interface Image2svgOutput {
      * @description The converted SVG file
      * @example [
      *       {
-     *         "content_type": "image/svg+xml",
      *         "url": "https://v3.fal.media/files/koala/B31yLkOEc6AVTzgeyr_9K_output.svg",
-     *         "file_name": "output.svg",
-     *         "file_size": 1247850
+     *         "file_size": 1247850,
+     *         "content_type": "image/svg+xml",
+     *         "file_name": "output.svg"
      *       }
      *     ]
      */
@@ -72035,10 +72767,10 @@ export interface IdeogramUpscaleOutput {
      * Images
      * @example [
      *       {
+     *         "file_name": "image.png",
      *         "content_type": "image/png",
      *         "file_size": 6548418,
-     *         "url": "https://fal.media/files/lion/DxTSV6683MLl4VPAVUHR3_image.png",
-     *         "file_name": "image.png"
+     *         "url": "https://fal.media/files/lion/DxTSV6683MLl4VPAVUHR3_image.png"
      *       }
      *     ]
      */
@@ -73265,27 +73997,27 @@ export interface Hyper3dRodinOutput {
 
 export interface Hunyuan3dV2TurboInput extends SharedType_b55 {}
 
-export interface Hunyuan3dV2TurboOutput extends SharedType_2e7 {}
+export interface Hunyuan3dV2TurboOutput extends SharedType_f39 {}
 
 export interface Hunyuan3dV2MultiViewTurboInput extends SharedType_01f {}
 
-export interface Hunyuan3dV2MultiViewTurboOutput extends SharedType_f09 {}
+export interface Hunyuan3dV2MultiViewTurboOutput extends SharedType_3e3 {}
 
 export interface Hunyuan3dV2MultiViewInput extends SharedType_01f {}
 
-export interface Hunyuan3dV2MultiViewOutput extends SharedType_f09 {}
+export interface Hunyuan3dV2MultiViewOutput extends SharedType_3e3 {}
 
 export interface Hunyuan3dV2MiniTurboInput extends SharedType_b55 {}
 
-export interface Hunyuan3dV2MiniTurboOutput extends SharedType_2e7 {}
+export interface Hunyuan3dV2MiniTurboOutput extends SharedType_f39 {}
 
 export interface Hunyuan3dV2MiniInput extends SharedType_b55 {}
 
-export interface Hunyuan3dV2MiniOutput extends SharedType_2e7 {}
+export interface Hunyuan3dV2MiniOutput extends SharedType_f39 {}
 
 export interface Hunyuan3dV2Input extends SharedType_b55 {}
 
-export interface Hunyuan3dV2Output extends SharedType_2e7 {}
+export interface Hunyuan3dV2Output extends SharedType_f39 {}
 
 export interface Hunyuan3dV3TextTo3dInput {
     /**
@@ -73333,9 +74065,9 @@ export interface Hunyuan3dV3TextTo3dOutput {
      * @description Generated 3D object in GLB format.
      * @example {
      *       "file_name": "model.glb",
+     *       "content_type": "model/gltf-binary",
      *       "file_size": 64724836,
-     *       "url": "https://v3b.fal.media/files/b/0a8686a8/1hPquv3AqqkfnqSM9fpmB_model.glb",
-     *       "content_type": "model/gltf-binary"
+     *       "url": "https://v3b.fal.media/files/b/0a8686a8/1hPquv3AqqkfnqSM9fpmB_model.glb"
      *     }
      */
     model_glb: Components.File;
@@ -73344,15 +74076,15 @@ export interface Hunyuan3dV3TextTo3dOutput {
      * @example {
      *       "glb": {
      *         "file_name": "model.glb",
+     *         "content_type": "model/gltf-binary",
      *         "file_size": 64724836,
-     *         "url": "https://v3b.fal.media/files/b/0a8686a8/1hPquv3AqqkfnqSM9fpmB_model.glb",
-     *         "content_type": "model/gltf-binary"
+     *         "url": "https://v3b.fal.media/files/b/0a8686a8/1hPquv3AqqkfnqSM9fpmB_model.glb"
      *       },
      *       "obj": {
      *         "file_name": "model.obj",
+     *         "content_type": "model/obj",
      *         "file_size": 44084728,
-     *         "url": "https://v3b.fal.media/files/b/0a8686a8/AVgdsVFrGAKGAFr4e2g56_model.obj",
-     *         "content_type": "model/obj"
+     *         "url": "https://v3b.fal.media/files/b/0a8686a8/AVgdsVFrGAKGAFr4e2g56_model.obj"
      *       }
      *     }
      */
@@ -73366,9 +74098,9 @@ export interface Hunyuan3dV3TextTo3dOutput {
      * @description Preview thumbnail of the generated model
      * @example {
      *       "file_name": "preview.png",
+     *       "content_type": "image/png",
      *       "file_size": 172757,
-     *       "url": "https://v3b.fal.media/files/b/0a8686a8/khgYO1d6xqWOJPi6_IR_j_preview.png",
-     *       "content_type": "image/png"
+     *       "url": "https://v3b.fal.media/files/b/0a8686a8/khgYO1d6xqWOJPi6_IR_j_preview.png"
      *     }
      */
     thumbnail?: Components.File;
@@ -73435,9 +74167,9 @@ export interface Hunyuan3dV3ImageTo3dOutput {
      * @description Generated 3D object in GLB format.
      * @example {
      *       "content_type": "model/gltf-binary",
-     *       "file_size": 64122888,
      *       "url": "https://v3b.fal.media/files/b/0a8686ae/MQN_KtP32PbqtPr_VLcyp_model.glb",
-     *       "file_name": "model.glb"
+     *       "file_name": "model.glb",
+     *       "file_size": 64122888
      *     }
      */
     model_glb: Components.File;
@@ -73446,15 +74178,15 @@ export interface Hunyuan3dV3ImageTo3dOutput {
      * @example {
      *       "obj": {
      *         "content_type": "model/obj",
-     *         "file_size": 42886419,
      *         "url": "https://v3b.fal.media/files/b/0a8686ad/ifdJskhUfQysq-NN20iQR_model.obj",
-     *         "file_name": "model.obj"
+     *         "file_name": "model.obj",
+     *         "file_size": 42886419
      *       },
      *       "glb": {
      *         "content_type": "model/gltf-binary",
-     *         "file_size": 64122888,
      *         "url": "https://v3b.fal.media/files/b/0a8686ae/MQN_KtP32PbqtPr_VLcyp_model.glb",
-     *         "file_name": "model.glb"
+     *         "file_name": "model.glb",
+     *         "file_size": 64122888
      *       }
      *     }
      */
@@ -73468,9 +74200,9 @@ export interface Hunyuan3dV3ImageTo3dOutput {
      * @description Preview thumbnail of the generated model
      * @example {
      *       "content_type": "image/png",
-     *       "file_size": 74443,
      *       "url": "https://v3b.fal.media/files/b/0a8686ae/sGIaYWOna5Zabtl5PBjDt_preview.png",
-     *       "file_name": "preview.png"
+     *       "file_name": "preview.png",
+     *       "file_size": 74443
      *     }
      */
     thumbnail?: Components.File;
@@ -73570,8 +74302,8 @@ export interface HunyuanImageV3TextToImageOutput {
      * @description A list of the generated images.
      * @example [
      *       {
-     *         "url": "https://v3b.fal.media/files/b/kangaroo/uIKrZHT6LaGqgXoxtBSn7.png",
-     *         "content_type": "image/png"
+     *         "content_type": "image/png",
+     *         "url": "https://v3b.fal.media/files/b/kangaroo/uIKrZHT6LaGqgXoxtBSn7.png"
      *       }
      *     ]
      */
@@ -73656,10 +74388,10 @@ export interface HunyuanImageV3InstructTextToImageOutput {
      * @description A list of the generated images.
      * @example [
      *       {
-     *         "url": "https://v3b.fal.media/files/b/0a8c37ef/niSZAZpVwwixexdtx1AAf.png",
-     *         "content_type": "image/png",
      *         "height": 1024,
-     *         "width": 1024
+     *         "width": 1024,
+     *         "content_type": "image/png",
+     *         "url": "https://v3b.fal.media/files/b/0a8c37ef/niSZAZpVwwixexdtx1AAf.png"
      *       }
      *     ]
      */
@@ -73752,10 +74484,10 @@ export interface HunyuanImageV3InstructEditOutput {
      * @description A list of the generated images.
      * @example [
      *       {
-     *         "url": "https://v3b.fal.media/files/b/0a8c3d5f/K7ecUzkFaxU-5hvzdhvG-_SOvArpR4.png",
-     *         "content_type": "image/png",
      *         "height": 1024,
-     *         "width": 1024
+     *         "width": 1024,
+     *         "content_type": "image/png",
+     *         "url": "https://v3b.fal.media/files/b/0a8c3d5f/K7ecUzkFaxU-5hvzdhvG-_SOvArpR4.png"
      *       }
      *     ]
      */
@@ -73857,8 +74589,8 @@ export interface HunyuanImageV21TextToImageOutput {
      * Images
      * @description A list of the generated images.
      * @example {
-     *       "url": "https://v3.fal.media/files/zebra/WCrMfUTYp6mYCf6yRE3kw_generated_image_0.png",
-     *       "content_type": "image/png"
+     *       "content_type": "image/png",
+     *       "url": "https://v3.fal.media/files/zebra/WCrMfUTYp6mYCf6yRE3kw_generated_image_0.png"
      *     }
      */
     images: Components.Image[];
@@ -73983,8 +74715,8 @@ export interface Hunyuan3dV31RapidImageTo3dOutput {
      * @description MTL material file for the OBJ model.
      * @example {
      *       "url": "https://v3b.fal.media/files/b/0a8c4439/_RhytNH4xZ5EFHr34YzJt_material.mtl",
-     *       "file_size": 88,
      *       "content_type": "text/plain",
+     *       "file_size": 88,
      *       "file_name": "material.mtl"
      *     }
      */
@@ -73993,8 +74725,8 @@ export interface Hunyuan3dV31RapidImageTo3dOutput {
      * @description Generated 3D model file. Contains GLB if available, otherwise OBJ.
      * @example {
      *       "url": "https://v3b.fal.media/files/b/0a8c4439/vj933H8B4W3wbd3e2RNby_8b1dbea208d194b9089a950abc2df426.obj",
-     *       "file_size": 3172659,
      *       "content_type": "model/obj",
+     *       "file_size": 3172659,
      *       "file_name": "8b1dbea208d194b9089a950abc2df426.obj"
      *     }
      */
@@ -74002,23 +74734,23 @@ export interface Hunyuan3dV31RapidImageTo3dOutput {
     /**
      * @description URLs for different 3D model formats.
      * @example {
+     *       "texture": {
+     *         "url": "https://v3b.fal.media/files/b/0a8c4439/_4NXiSoGcZ-GYwmgUTfHZ_texture_20250901.png",
+     *         "content_type": "image/png",
+     *         "file_size": 11728567,
+     *         "file_name": "texture_20250901.png"
+     *       },
      *       "obj": {
      *         "url": "https://v3b.fal.media/files/b/0a8c4439/vj933H8B4W3wbd3e2RNby_8b1dbea208d194b9089a950abc2df426.obj",
-     *         "file_size": 3172659,
      *         "content_type": "model/obj",
+     *         "file_size": 3172659,
      *         "file_name": "8b1dbea208d194b9089a950abc2df426.obj"
      *       },
      *       "mtl": {
      *         "url": "https://v3b.fal.media/files/b/0a8c4439/_RhytNH4xZ5EFHr34YzJt_material.mtl",
-     *         "file_size": 88,
      *         "content_type": "text/plain",
+     *         "file_size": 88,
      *         "file_name": "material.mtl"
-     *       },
-     *       "texture": {
-     *         "url": "https://v3b.fal.media/files/b/0a8c4439/_4NXiSoGcZ-GYwmgUTfHZ_texture_20250901.png",
-     *         "file_size": 11728567,
-     *         "content_type": "image/png",
-     *         "file_name": "texture_20250901.png"
      *       }
      *     }
      */
@@ -74027,8 +74759,8 @@ export interface Hunyuan3dV31RapidImageTo3dOutput {
      * @description Texture image for the 3D model.
      * @example {
      *       "url": "https://v3b.fal.media/files/b/0a8c4439/_4NXiSoGcZ-GYwmgUTfHZ_texture_20250901.png",
-     *       "file_size": 11728567,
      *       "content_type": "image/png",
+     *       "file_size": 11728567,
      *       "file_name": "texture_20250901.png"
      *     }
      */
@@ -74037,8 +74769,8 @@ export interface Hunyuan3dV31RapidImageTo3dOutput {
      * @description Preview thumbnail of the generated model
      * @example {
      *       "url": "https://v3b.fal.media/files/b/0a8c4439/70Sm1pZ16SQP-mEbaKICC_preview.png",
-     *       "file_size": 82521,
      *       "content_type": "image/png",
+     *       "file_size": 82521,
      *       "file_name": "preview.png"
      *     }
      */
@@ -74077,10 +74809,10 @@ export interface Hunyuan3dV31ProTextTo3dOutput {
     /**
      * @description Generated 3D object in GLB format.
      * @example {
+     *       "file_name": "model.glb",
      *       "content_type": "model/gltf-binary",
-     *       "file_size": 35833072,
      *       "url": "https://v3b.fal.media/files/b/0a8c5483/z6sbpr5wBRjqgnQlJM2Ot_model.glb",
-     *       "file_name": "model.glb"
+     *       "file_size": 35833072
      *     }
      */
     model_glb: Components.File;
@@ -74088,28 +74820,28 @@ export interface Hunyuan3dV31ProTextTo3dOutput {
      * @description URLs for different 3D model formats
      * @example {
      *       "texture": {
+     *         "file_name": "texture_20250901.png",
      *         "content_type": "image/png",
-     *         "file_size": 19996580,
      *         "url": "https://v3b.fal.media/files/b/0a8c5482/jOL2nBpcOGspwxQf0_U-z_texture_20250901.png",
-     *         "file_name": "texture_20250901.png"
-     *       },
-     *       "glb": {
-     *         "content_type": "model/gltf-binary",
-     *         "file_size": 35833072,
-     *         "url": "https://v3b.fal.media/files/b/0a8c5483/z6sbpr5wBRjqgnQlJM2Ot_model.glb",
-     *         "file_name": "model.glb"
-     *       },
-     *       "obj": {
-     *         "content_type": "model/obj",
-     *         "file_size": 34755929,
-     *         "url": "https://v3b.fal.media/files/b/0a8c5482/ZzC1xlOftyGQxhDkbZzVW_6168030a8817075aaa55c94cc5145000.obj",
-     *         "file_name": "6168030a8817075aaa55c94cc5145000.obj"
+     *         "file_size": 19996580
      *       },
      *       "mtl": {
+     *         "file_name": "material.mtl",
      *         "content_type": "text/plain",
-     *         "file_size": 88,
      *         "url": "https://v3b.fal.media/files/b/0a8c5482/ZxJepsEkhM67VSugmZ7QT_material.mtl",
-     *         "file_name": "material.mtl"
+     *         "file_size": 88
+     *       },
+     *       "glb": {
+     *         "file_name": "model.glb",
+     *         "content_type": "model/gltf-binary",
+     *         "url": "https://v3b.fal.media/files/b/0a8c5483/z6sbpr5wBRjqgnQlJM2Ot_model.glb",
+     *         "file_size": 35833072
+     *       },
+     *       "obj": {
+     *         "file_name": "6168030a8817075aaa55c94cc5145000.obj",
+     *         "content_type": "model/obj",
+     *         "url": "https://v3b.fal.media/files/b/0a8c5482/ZzC1xlOftyGQxhDkbZzVW_6168030a8817075aaa55c94cc5145000.obj",
+     *         "file_size": 34755929
      *       }
      *     }
      */
@@ -74122,10 +74854,10 @@ export interface Hunyuan3dV31ProTextTo3dOutput {
     /**
      * @description Preview thumbnail of the generated model
      * @example {
+     *       "file_name": "preview.png",
      *       "content_type": "image/png",
-     *       "file_size": 68927,
      *       "url": "https://v3b.fal.media/files/b/0a8c5483/EE97ZV7cM-3UVG4peyWTQ_preview.png",
-     *       "file_name": "preview.png"
+     *       "file_size": 68927
      *     }
      */
     thumbnail?: Components.File;
@@ -74342,8 +75074,8 @@ export interface HidreamO1ImageDevEditInput {
      * Image Size
      * @description Requested output image size. Reference-image outputs use the nearest model-supported resolution up to about 2048x2048 pixels.
      * @default {
-     *       "width": 2048,
-     *       "height": 2048
+     *       "height": 2048,
+     *       "width": 2048
      *     }
      */
     image_size?:
@@ -74427,8 +75159,8 @@ export interface HidreamO1ImageDevInput {
      * Image Size
      * @description Requested output image size. Dimensions are rounded down to a multiple of 32, up to about 2048x2048 pixels.
      * @default {
-     *       "width": 1024,
-     *       "height": 1024
+     *       "height": 1024,
+     *       "width": 1024
      *     }
      */
     image_size?:
@@ -74687,10 +75419,10 @@ export interface HidreamI1FullImageToImageOutput {
      * @description The generated images
      * @example [
      *       {
-     *         "url": "https://v3.fal.media/files/lion/eIyinD1FLsdjjreSZzD6d.jpeg",
+     *         "height": 1024,
      *         "content_type": "image/jpeg",
-     *         "width": 1024,
-     *         "height": 1024
+     *         "url": "https://v3.fal.media/files/lion/eIyinD1FLsdjjreSZzD6d.jpeg",
+     *         "width": 1024
      *       }
      *     ]
      */
@@ -74729,8 +75461,8 @@ export interface HidreamI1FullInput {
      * Image Size
      * @description The size of the generated image.
      * @default {
-     *       "width": 1024,
-     *       "height": 1024
+     *       "height": 1024,
+     *       "width": 1024
      *     }
      */
     image_size?:
@@ -77384,8 +78116,8 @@ export interface HeygenAvatar4ImageToVideoOutput {
      * @description The generated video file
      * @example {
      *       "file_name": "output.mp4",
-     *       "url": "https://v3b.fal.media/files/b/0a900636/DUES0_z4i7FWnife02ieH_output.mp4",
      *       "content_type": "video/mp4",
+     *       "url": "https://v3b.fal.media/files/b/0a900636/DUES0_z4i7FWnife02ieH_output.mp4",
      *       "file_size": 2466524
      *     }
      */
@@ -77595,7 +78327,7 @@ export interface GeminiTtsInput {
      *       }
      *     ]
      */
-    speakers?: Components.SpeakerConfig[];
+    speakers?: Components.SpeakerConfig_1[];
     /**
      * Style Instructions
      * @description Optional style and delivery instructions prepended to the prompt. Controls expressiveness, accent, pace, tone, and emotional expression using natural language. Use this to separate style control from the text content. Examples: 'Speak warmly and slowly', 'Read this as a dramatic newscast', 'Use a British accent with a cheerful tone', 'Whisper mysteriously'.
@@ -77650,196 +78382,27 @@ export interface GeminiTtsInput {
         | 'Zubenelgenubi';
 }
 
-export interface GeminiTtsOutput extends SharedType_41c {}
-
-export interface Gemini31FlashTtsInput {
+export interface GeminiTtsOutput {
     /**
-     * Enable Safety Checker
-     * @description Check input content for safety. Disabling requires account authorization.
-     * @default true
+     * @description The generated audio file.
+     * @example {
+     *       "url": "https://v3b.fal.media/files/b/0a935d4f/Ez4NpcnFTuGsu2FHDaJTR_gemini_tts_output.mp3"
+     *     }
      */
-    enable_safety_checker?: boolean;
-    /**
-     * Language Code
-     * @description Language for multilingual synthesis. When set, steers the model to speak in the specified language. If not set, the model auto-detects the language from the text.
-     * @example English (US)
-     * @example French (France)
-     * @example Japanese (Japan)
-     */
-    language_code?:
-        | 'Arabic (Egypt)'
-        | 'Bangla (Bangladesh)'
-        | 'Dutch (Netherlands)'
-        | 'English (India)'
-        | 'English (US)'
-        | 'French (France)'
-        | 'German (Germany)'
-        | 'Hindi (India)'
-        | 'Indonesian (Indonesia)'
-        | 'Italian (Italy)'
-        | 'Japanese (Japan)'
-        | 'Korean (South Korea)'
-        | 'Marathi (India)'
-        | 'Polish (Poland)'
-        | 'Portuguese (Brazil)'
-        | 'Romanian (Romania)'
-        | 'Russian (Russia)'
-        | 'Spanish (Spain)'
-        | 'Tamil (India)'
-        | 'Telugu (India)'
-        | 'Thai (Thailand)'
-        | 'Turkish (Turkey)'
-        | 'Ukrainian (Ukraine)'
-        | 'Vietnamese (Vietnam)'
-        | 'Afrikaans (South Africa)'
-        | 'Albanian (Albania)'
-        | 'Amharic (Ethiopia)'
-        | 'Arabic (World)'
-        | 'Armenian (Armenia)'
-        | 'Azerbaijani (Azerbaijan)'
-        | 'Basque (Spain)'
-        | 'Belarusian (Belarus)'
-        | 'Bulgarian (Bulgaria)'
-        | 'Burmese (Myanmar)'
-        | 'Catalan (Spain)'
-        | 'Cebuano (Philippines)'
-        | 'Chinese Mandarin (China)'
-        | 'Chinese Mandarin (Taiwan)'
-        | 'Croatian (Croatia)'
-        | 'Czech (Czech Republic)'
-        | 'Danish (Denmark)'
-        | 'English (Australia)'
-        | 'English (UK)'
-        | 'Estonian (Estonia)'
-        | 'Filipino (Philippines)'
-        | 'Finnish (Finland)'
-        | 'French (Canada)'
-        | 'Galician (Spain)'
-        | 'Georgian (Georgia)'
-        | 'Greek (Greece)'
-        | 'Gujarati (India)'
-        | 'Haitian Creole (Haiti)'
-        | 'Hebrew (Israel)'
-        | 'Hungarian (Hungary)'
-        | 'Icelandic (Iceland)'
-        | 'Javanese (Java)'
-        | 'Kannada (India)'
-        | 'Konkani (India)'
-        | 'Lao (Laos)'
-        | 'Latin (Vatican City)'
-        | 'Latvian (Latvia)'
-        | 'Lithuanian (Lithuania)'
-        | 'Luxembourgish (Luxembourg)'
-        | 'Macedonian (North Macedonia)'
-        | 'Maithili (India)'
-        | 'Malagasy (Madagascar)'
-        | 'Malay (Malaysia)'
-        | 'Malayalam (India)'
-        | 'Mongolian (Mongolia)'
-        | 'Nepali (Nepal)'
-        | 'Norwegian Bokmal (Norway)'
-        | 'Norwegian Nynorsk (Norway)'
-        | 'Odia (India)'
-        | 'Pashto (Afghanistan)'
-        | 'Persian (Iran)'
-        | 'Portuguese (Portugal)'
-        | 'Punjabi (India)'
-        | 'Serbian (Serbia)'
-        | 'Sindhi (India)'
-        | 'Sinhala (Sri Lanka)'
-        | 'Slovak (Slovakia)'
-        | 'Slovenian (Slovenia)'
-        | 'Spanish (Latin America)'
-        | 'Spanish (Mexico)'
-        | 'Swahili (Kenya)'
-        | 'Swedish (Sweden)'
-        | 'Urdu (Pakistan)';
-    /**
-     * Output Format
-     * @description Audio output format. mp3: compressed, small file size (recommended). wav: uncompressed PCM wrapped in WAV (24 kHz, 16-bit mono). ogg_opus: Ogg container with Opus codec, good quality-to-size ratio.
-     * @default mp3
-     * @enum {string}
-     */
-    output_format?: 'wav' | 'mp3' | 'ogg_opus';
-    /**
-     * Prompt
-     * @description The text to convert to speech. Gemini 3.1 Flash TTS supports natural-language prompting for style, pace, accent, and emotional expression — include delivery instructions inline with the text (e.g. 'Say cheerfully: Have a wonderful day!'). Supports expressive audio tags like [sigh], [laughing], [whispering], [short pause] for fine-grained control over delivery. For multi-speaker synthesis, prefix lines with speaker aliases defined in the speakers field (e.g. 'Alice: Hello!\nBob: Hi!').
-     * @example I can't believe it worked! [laughing] After all those hours of debugging [sigh] it was just a missing semicolon.
-     */
-    prompt: string;
-    /**
-     * Speakers
-     * @description Multi-speaker voice configuration. When set, enables multi-speaker synthesis where different parts of the text are spoken by different voices. Each speaker needs a voice and a speaker_id (alias) that matches prefixes in the prompt.
-     * @example [
-     *       {
-     *         "speaker_id": "Host",
-     *         "voice": "Charon"
-     *       },
-     *       {
-     *         "speaker_id": "DrChen",
-     *         "voice": "Kore"
-     *       }
-     *     ]
-     */
-    speakers?: Components.SpeakerConfig[] | { [x: string]: any }[];
-    /**
-     * Style Instructions
-     * @description Optional style and delivery instructions prepended to the prompt. Controls expressiveness, accent, pace, tone, and emotional expression using natural language. Use this to separate style control from the text content. Examples: 'Speak warmly and slowly', 'Read this as a dramatic newscast', 'Use a British accent with a cheerful tone', 'Whisper mysteriously'.
-     * @example Say the following in a warm, conversational tone
-     * @example Read this as a dramatic newscast with gravitas
-     * @example Speak with a British accent, cheerfully and energetically
-     */
-    style_instructions?: string;
-    /**
-     * Temperature
-     * @description Controls the randomness of the speech output. Higher values produce more creative and varied delivery, while lower values make the output more predictable and focused.
-     * @default 1
-     */
-    temperature?: number;
-    /**
-     * Voice
-     * @description Voice preset for single-speaker synthesis. 30 distinct voices are available. Ignored when speakers is set. Popular choices: Kore (strong, firm female), Puck (upbeat, lively male), Charon (calm, professional male), Zephyr (bright, clear female), Aoede (warm, melodic female).
-     * @default Kore
-     * @enum {string}
-     */
-    voice?:
-        | 'Achernar'
-        | 'Achird'
-        | 'Algenib'
-        | 'Algieba'
-        | 'Alnilam'
-        | 'Aoede'
-        | 'Autonoe'
-        | 'Callirrhoe'
-        | 'Charon'
-        | 'Despina'
-        | 'Enceladus'
-        | 'Erinome'
-        | 'Fenrir'
-        | 'Gacrux'
-        | 'Iapetus'
-        | 'Kore'
-        | 'Laomedeia'
-        | 'Leda'
-        | 'Orus'
-        | 'Pulcherrima'
-        | 'Puck'
-        | 'Rasalgethi'
-        | 'Sadachbia'
-        | 'Sadaltager'
-        | 'Schedar'
-        | 'Sulafat'
-        | 'Umbriel'
-        | 'Vindemiatrix'
-        | 'Zephyr'
-        | 'Zubenelgenubi';
+    audio: Components.File;
 }
-
-export interface Gemini31FlashTtsOutput extends SharedType_41c {}
 
 export interface Gemini31FlashImagePreviewEditInput extends SharedType_df3 {}
 
-export interface Gemini31FlashImagePreviewEditOutput {
+export interface Gemini31FlashImagePreviewEditOutput extends SharedType_dd7 {}
+
+export interface Gemini31FlashImagePreviewInput extends SharedType_8ce {}
+
+export interface Gemini31FlashImagePreviewOutput extends SharedType_86b {}
+
+export interface Gemini3ProImagePreviewEditInput extends SharedType_94b {}
+
+export interface Gemini3ProImagePreviewEditOutput {
     /**
      * Conversations
      * @description Reusable per-generation conversations, populated only when return_history is true. Retain every part and thought signature when continuing a conversation.
@@ -77860,18 +78423,18 @@ export interface Gemini31FlashImagePreviewEditOutput {
      * @description The edited images.
      * @example [
      *       {
-     *         "content_type": "image/png",
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-2-edit-output.png",
-     *         "file_name": "nano-banana-2-edit-output.png"
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-pro-edit-output.png",
+     *         "file_name": "nano-banana-pro-edit-output.png",
+     *         "content_type": "image/png"
      *       }
      *     ]
      */
     images: Components.ImageFile[];
 }
 
-export interface Gemini31FlashImagePreviewInput extends SharedType_8ce {}
+export interface Gemini3ProImagePreviewInput extends SharedType_909 {}
 
-export interface Gemini31FlashImagePreviewOutput {
+export interface Gemini3ProImagePreviewOutput {
     /**
      * Conversations
      * @description Reusable per-generation conversations, populated only when return_history is true. Retain every part and thought signature when continuing a conversation.
@@ -77892,30 +78455,58 @@ export interface Gemini31FlashImagePreviewOutput {
      * @description The generated images.
      * @example [
      *       {
-     *         "content_type": "image/png",
-     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-2-t2i-output.png",
-     *         "file_name": "nano-banana-2-t2i-output.png"
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-pro-t2i-output.png",
+     *         "file_name": "nano-banana-pro-t2i-output.png",
+     *         "content_type": "image/png"
      *       }
      *     ]
      */
     images: Components.ImageFile[];
 }
 
-export interface Gemini3ProImagePreviewEditInput extends SharedType_94b {}
-
-export interface Gemini3ProImagePreviewEditOutput extends SharedType_00c {}
-
-export interface Gemini3ProImagePreviewInput extends SharedType_909 {}
-
-export interface Gemini3ProImagePreviewOutput extends SharedType_b6d {}
-
 export interface Gemini25FlashImageEditInput extends SharedType_ca4 {}
 
-export interface Gemini25FlashImageEditOutput extends SharedType_dd7 {}
+export interface Gemini25FlashImageEditOutput {
+    /**
+     * Description
+     * @description The description of the generated images.
+     */
+    description: string;
+    /**
+     * Images
+     * @description The edited images.
+     * @example [
+     *       {
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-multi-edit-output.png",
+     *         "file_name": "nano-banana-multi-edit-output.png",
+     *         "content_type": "image/png"
+     *       }
+     *     ]
+     */
+    images: Components.ImageFile[];
+}
 
 export interface Gemini25FlashImageInput extends SharedType_ea4 {}
 
-export interface Gemini25FlashImageOutput extends SharedType_cef {}
+export interface Gemini25FlashImageOutput {
+    /**
+     * Description
+     * @description The description of the generated images.
+     */
+    description: string;
+    /**
+     * Images
+     * @description The generated images.
+     * @example [
+     *       {
+     *         "url": "https://storage.googleapis.com/falserverless/example_outputs/nano-banana-t2i-output.png",
+     *         "file_name": "nano-banana-t2i-output.png",
+     *         "content_type": "image/png"
+     *       }
+     *     ]
+     */
+    images: Components.ImageFile[];
+}
 
 export interface FramepackFlf2vInput {
     /**
@@ -78023,7 +78614,7 @@ export interface FluxSrpoImageToImageOutput extends SharedType_7c6 {}
 
 export interface FluxSrpoInput extends SharedType_394 {}
 
-export interface FluxSrpoOutput extends SharedType_4d6 {}
+export interface FluxSrpoOutput extends SharedType_6df {}
 
 export interface FluxSchnellReduxInput extends SharedType_d7f {}
 
@@ -78035,7 +78626,7 @@ export interface FluxSchnellOutput extends SharedType_7c6 {}
 
 export interface FluxKreaReduxInput extends SharedType_da2 {}
 
-export interface FluxKreaReduxOutput extends SharedType_652 {}
+export interface FluxKreaReduxOutput extends SharedType_fd8 {}
 
 export interface FluxKreaImageToImageInput extends SharedType_9971 {}
 
@@ -78043,7 +78634,7 @@ export interface FluxKreaImageToImageOutput extends SharedType_7c6 {}
 
 export interface FluxKreaInput extends SharedType_05b {}
 
-export interface FluxKreaOutput extends SharedType_eb7 {}
+export interface FluxKreaOutput extends SharedType_6f31 {}
 
 export interface FluxDevReduxInput extends SharedType_71d {}
 
@@ -78775,11 +79366,11 @@ export interface FluxProKontextMaxMultiOutput extends SharedType_7c6 {}
 
 export interface FluxProKontextMaxInput extends SharedType_b35 {}
 
-export interface FluxProKontextMaxOutput extends SharedType_ab1 {}
+export interface FluxProKontextMaxOutput extends SharedType_92f {}
 
 export interface FluxProKontextInput extends SharedType_b35 {}
 
-export interface FluxProKontextOutput extends SharedType_ab1 {}
+export interface FluxProKontextOutput extends SharedType_92f {}
 
 export interface FluxLoraStreamInput extends SharedType_091 {}
 
@@ -79231,7 +79822,7 @@ export interface FluxKontextDevInput {
     sync_mode?: boolean;
 }
 
-export interface FluxKontextDevOutput extends SharedType_b43 {}
+export interface FluxKontextDevOutput extends SharedType_579 {}
 
 export interface FluxKontextLoraTextToImageInput {
     /**
@@ -79328,8 +79919,8 @@ export interface FluxKontextLoraTextToImageOutput {
      *       {
      *         "url": "https://storage.googleapis.com/falserverless/example_outputs/kontext_example_t2i_output.png",
      *         "content_type": "image/jpeg",
-     *         "width": 1024,
-     *         "height": 768
+     *         "height": 768,
+     *         "width": 1024
      *       }
      *     ]
      */
@@ -79454,8 +80045,8 @@ export interface FluxKontextLoraInpaintOutput {
      *       {
      *         "url": "https://storage.googleapis.com/falserverless/example_outputs/kontext_inpaint_output.png",
      *         "content_type": "image/jpeg",
-     *         "width": 1248,
-     *         "height": 832
+     *         "height": 832,
+     *         "width": 1248
      *       }
      *     ]
      */
@@ -79574,7 +80165,7 @@ export interface FluxKontextLoraInput {
     sync_mode?: boolean;
 }
 
-export interface FluxKontextLoraOutput extends SharedType_b43 {}
+export interface FluxKontextLoraOutput extends SharedType_579 {}
 
 export interface FluxGeneralRfInversionInput {
     /**
@@ -84196,7 +84787,7 @@ export interface Flux1SrpoImageToImageOutput extends SharedType_7c6 {}
 
 export interface Flux1SrpoInput extends SharedType_394 {}
 
-export interface Flux1SrpoOutput extends SharedType_4d6 {}
+export interface Flux1SrpoOutput extends SharedType_6df {}
 
 export interface Flux1SchnellReduxInput extends SharedType_d7f {}
 
@@ -84208,7 +84799,7 @@ export interface Flux1SchnellOutput extends SharedType_7c6 {}
 
 export interface Flux1KreaReduxInput extends SharedType_da2 {}
 
-export interface Flux1KreaReduxOutput extends SharedType_652 {}
+export interface Flux1KreaReduxOutput extends SharedType_fd8 {}
 
 export interface Flux1KreaImageToImageInput extends SharedType_9971 {}
 
@@ -84216,7 +84807,7 @@ export interface Flux1KreaImageToImageOutput extends SharedType_7c6 {}
 
 export interface Flux1KreaInput extends SharedType_05b {}
 
-export interface Flux1KreaOutput extends SharedType_eb7 {}
+export interface Flux1KreaOutput extends SharedType_6f31 {}
 
 export interface Flux1DevReduxInput extends SharedType_71d {}
 
@@ -84230,15 +84821,15 @@ export interface Flux1DevInput extends SharedType_b4b {}
 
 export interface Flux1DevOutput extends SharedType_7c6 {}
 
-export interface Florence2LargeRegionToSegmentationInput extends SharedType_477 {}
+export interface Florence2LargeRegionToSegmentationInput extends SharedType_73c {}
 
 export interface Florence2LargeRegionToSegmentationOutput extends SharedType_4aa {}
 
-export interface Florence2LargeRegionToDescriptionInput extends SharedType_477 {}
+export interface Florence2LargeRegionToDescriptionInput extends SharedType_73c {}
 
 export interface Florence2LargeRegionToDescriptionOutput extends SharedType_129 {}
 
-export interface Florence2LargeRegionToCategoryInput extends SharedType_477 {}
+export interface Florence2LargeRegionToCategoryInput extends SharedType_73c {}
 
 export interface Florence2LargeRegionToCategoryOutput extends SharedType_129 {}
 
@@ -84701,8 +85292,8 @@ export interface FfmpegApiMergeAudiosOutput {
      * @description Merged audio file
      * @example {
      *       "url": "https://storage.googleapis.com/falserverless/example_outputs/ffmpeg_api/merge_audios.mp3",
-     *       "file_name": "merged_audios.mp3",
      *       "content_type": "audio/mpeg",
+     *       "file_name": "merged_audios.mp3",
      *       "file_size": 97401
      *     }
      */
@@ -86702,221 +87293,221 @@ export interface ElevenlabsSpeechToTextScribeV2Output {
      * Words
      * @description Word-level transcription details
      * @example {
-     *       "text": "Hey,",
-     *       "start": 0.079,
-     *       "speaker_id": "speaker_0",
+     *       "type": "word",
      *       "end": 0.539,
-     *       "type": "word"
+     *       "start": 0.079,
+     *       "text": "Hey,",
+     *       "speaker_id": "speaker_0"
      *     }
      * @example {
-     *       "text": " ",
-     *       "start": 0.539,
-     *       "speaker_id": "speaker_0",
+     *       "type": "spacing",
      *       "end": 0.599,
-     *       "type": "spacing"
+     *       "start": 0.539,
+     *       "text": " ",
+     *       "speaker_id": "speaker_0"
      *     }
      * @example {
-     *       "text": "this",
-     *       "start": 0.599,
-     *       "speaker_id": "speaker_0",
+     *       "type": "word",
      *       "end": 0.679,
-     *       "type": "word"
+     *       "start": 0.599,
+     *       "text": "this",
+     *       "speaker_id": "speaker_0"
      *     }
      * @example {
-     *       "text": " ",
-     *       "start": 0.679,
-     *       "speaker_id": "speaker_0",
+     *       "type": "spacing",
      *       "end": 0.739,
-     *       "type": "spacing"
+     *       "start": 0.679,
+     *       "text": " ",
+     *       "speaker_id": "speaker_0"
      *     }
      * @example {
-     *       "text": "is",
-     *       "start": 0.739,
-     *       "speaker_id": "speaker_0",
+     *       "type": "word",
      *       "end": 0.799,
-     *       "type": "word"
-     *     }
-     * @example {
-     *       "text": " ",
-     *       "start": 0.799,
-     *       "speaker_id": "speaker_0",
-     *       "end": 0.939,
-     *       "type": "spacing"
-     *     }
-     * @example {
-     *       "text": "a",
-     *       "start": 0.939,
-     *       "speaker_id": "speaker_0",
-     *       "end": 0.939,
-     *       "type": "word"
-     *     }
-     * @example {
-     *       "text": " ",
-     *       "start": 0.939,
-     *       "speaker_id": "speaker_0",
-     *       "end": 0.959,
-     *       "type": "spacing"
-     *     }
-     * @example {
-     *       "text": "test",
-     *       "start": 0.959,
-     *       "speaker_id": "speaker_0",
-     *       "end": 1.179,
-     *       "type": "word"
-     *     }
-     * @example {
-     *       "text": " ",
-     *       "start": 1.179,
-     *       "speaker_id": "speaker_0",
-     *       "end": 1.219,
-     *       "type": "spacing"
-     *     }
-     * @example {
-     *       "text": "recording",
-     *       "start": 1.22,
-     *       "speaker_id": "speaker_0",
-     *       "end": 1.719,
-     *       "type": "word"
-     *     }
-     * @example {
-     *       "text": " ",
-     *       "start": 1.719,
-     *       "speaker_id": "speaker_0",
-     *       "end": 1.719,
-     *       "type": "spacing"
-     *     }
-     * @example {
-     *       "text": "for",
-     *       "start": 1.719,
-     *       "speaker_id": "speaker_0",
-     *       "end": 1.86,
-     *       "type": "word"
-     *     }
-     * @example {
-     *       "text": " ",
-     *       "start": 1.86,
-     *       "speaker_id": "speaker_0",
-     *       "end": 1.879,
-     *       "type": "spacing"
-     *     }
-     * @example {
-     *       "text": "Scribe",
-     *       "start": 1.879,
-     *       "speaker_id": "speaker_0",
-     *       "end": 2.24,
-     *       "type": "word"
-     *     }
-     * @example {
-     *       "text": " ",
-     *       "start": 2.24,
-     *       "speaker_id": "speaker_0",
-     *       "end": 2.319,
-     *       "type": "spacing"
-     *     }
-     * @example {
-     *       "text": "version",
-     *       "start": 2.319,
-     *       "speaker_id": "speaker_0",
-     *       "end": 2.759,
-     *       "type": "word"
-     *     }
-     * @example {
-     *       "text": " ",
-     *       "start": 2.759,
-     *       "speaker_id": "speaker_0",
-     *       "end": 2.779,
-     *       "type": "spacing"
-     *     }
-     * @example {
-     *       "text": "two,",
-     *       "start": 2.779,
-     *       "speaker_id": "speaker_0",
-     *       "end": 3.379,
-     *       "type": "word"
-     *     }
-     * @example {
-     *       "text": " ",
-     *       "start": 3.379,
-     *       "speaker_id": "speaker_0",
-     *       "end": 3.399,
-     *       "type": "spacing"
-     *     }
-     * @example {
-     *       "text": "which",
-     *       "start": 3.399,
-     *       "speaker_id": "speaker_0",
-     *       "end": 3.519,
-     *       "type": "word"
-     *     }
-     * @example {
-     *       "text": " ",
-     *       "start": 3.519,
-     *       "speaker_id": "speaker_0",
-     *       "end": 3.539,
-     *       "type": "spacing"
-     *     }
-     * @example {
+     *       "start": 0.739,
      *       "text": "is",
-     *       "start": 3.539,
-     *       "speaker_id": "speaker_0",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "spacing",
+     *       "end": 0.939,
+     *       "start": 0.799,
+     *       "text": " ",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "word",
+     *       "end": 0.939,
+     *       "start": 0.939,
+     *       "text": "a",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "spacing",
+     *       "end": 0.959,
+     *       "start": 0.939,
+     *       "text": " ",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "word",
+     *       "end": 1.179,
+     *       "start": 0.959,
+     *       "text": "test",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "spacing",
+     *       "end": 1.219,
+     *       "start": 1.179,
+     *       "text": " ",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "word",
+     *       "end": 1.719,
+     *       "start": 1.22,
+     *       "text": "recording",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "spacing",
+     *       "end": 1.719,
+     *       "start": 1.719,
+     *       "text": " ",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "word",
+     *       "end": 1.86,
+     *       "start": 1.719,
+     *       "text": "for",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "spacing",
+     *       "end": 1.879,
+     *       "start": 1.86,
+     *       "text": " ",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "word",
+     *       "end": 2.24,
+     *       "start": 1.879,
+     *       "text": "Scribe",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "spacing",
+     *       "end": 2.319,
+     *       "start": 2.24,
+     *       "text": " ",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "word",
+     *       "end": 2.759,
+     *       "start": 2.319,
+     *       "text": "version",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "spacing",
+     *       "end": 2.779,
+     *       "start": 2.759,
+     *       "text": " ",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "word",
+     *       "end": 3.379,
+     *       "start": 2.779,
+     *       "text": "two,",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "spacing",
+     *       "end": 3.399,
+     *       "start": 3.379,
+     *       "text": " ",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "word",
+     *       "end": 3.519,
+     *       "start": 3.399,
+     *       "text": "which",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "spacing",
+     *       "end": 3.539,
+     *       "start": 3.519,
+     *       "text": " ",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "word",
      *       "end": 3.659,
-     *       "type": "word"
+     *       "start": 3.539,
+     *       "text": "is",
+     *       "speaker_id": "speaker_0"
      *     }
      * @example {
-     *       "text": " ",
-     *       "start": 3.659,
-     *       "speaker_id": "speaker_0",
+     *       "type": "spacing",
      *       "end": 3.699,
-     *       "type": "spacing"
+     *       "start": 3.659,
+     *       "text": " ",
+     *       "speaker_id": "speaker_0"
      *     }
      * @example {
-     *       "text": "now",
+     *       "type": "word",
+     *       "end": 3.839,
      *       "start": 3.699,
-     *       "speaker_id": "speaker_0",
-     *       "end": 3.839,
-     *       "type": "word"
+     *       "text": "now",
+     *       "speaker_id": "speaker_0"
      *     }
      * @example {
+     *       "type": "spacing",
+     *       "end": 3.839,
+     *       "start": 3.839,
      *       "text": " ",
-     *       "start": 3.839,
-     *       "speaker_id": "speaker_0",
-     *       "end": 3.839,
-     *       "type": "spacing"
+     *       "speaker_id": "speaker_0"
      *     }
      * @example {
-     *       "text": "available",
-     *       "start": 3.839,
-     *       "speaker_id": "speaker_0",
+     *       "type": "word",
      *       "end": 4.319,
-     *       "type": "word"
+     *       "start": 3.839,
+     *       "text": "available",
+     *       "speaker_id": "speaker_0"
      *     }
      * @example {
-     *       "text": " ",
-     *       "start": 4.319,
-     *       "speaker_id": "speaker_0",
+     *       "type": "spacing",
      *       "end": 4.339,
-     *       "type": "spacing"
-     *     }
-     * @example {
-     *       "text": "on",
-     *       "start": 4.339,
-     *       "speaker_id": "speaker_0",
-     *       "end": 4.579,
-     *       "type": "word"
-     *     }
-     * @example {
+     *       "start": 4.319,
      *       "text": " ",
-     *       "start": 4.579,
-     *       "speaker_id": "speaker_0",
-     *       "end": 4.599,
-     *       "type": "spacing"
+     *       "speaker_id": "speaker_0"
      *     }
      * @example {
-     *       "text": "fal.ai.",
-     *       "start": 4.599,
-     *       "speaker_id": "speaker_0",
+     *       "type": "word",
+     *       "end": 4.579,
+     *       "start": 4.339,
+     *       "text": "on",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "spacing",
+     *       "end": 4.599,
+     *       "start": 4.579,
+     *       "text": " ",
+     *       "speaker_id": "speaker_0"
+     *     }
+     * @example {
+     *       "type": "word",
      *       "end": 5.699,
-     *       "type": "word"
+     *       "start": 4.599,
+     *       "text": "fal.ai.",
+     *       "speaker_id": "speaker_0"
      *     }
      */
     words: Components.TranscriptionWord[];
@@ -87096,7 +87687,7 @@ export interface ElevenlabsMusicInput {
     respect_sections_durations?: boolean;
 }
 
-export interface ElevenlabsMusicOutput extends SharedType_324 {}
+export interface ElevenlabsMusicOutput extends SharedType_718 {}
 
 export interface ElevenlabsForcedAlignmentInput {
     /**
@@ -87193,9 +87784,9 @@ export interface ElevenlabsDubbingOutput {
      * @description The dubbed video file. Will be populated if video_url was provided in the request.
      * @example {
      *       "content_type": "video/mp4",
-     *       "file_size": 1344041,
+     *       "file_name": "e11_dubbing_out.mp4",
      *       "url": "https://storage.googleapis.com/falserverless/example_outputs/elevenlabs/e11_dubbing_out.mp4",
-     *       "file_name": "e11_dubbing_out.mp4"
+     *       "file_size": 1344041
      *     }
      */
     video?: Components.File;
@@ -87453,13 +88044,13 @@ export interface Deepfilternet3Output {
     /**
      * @description The audio file that was enhanced.
      * @example {
-     *       "file_name": "-2cD9CyGEjYsyVQ5lEERh_9qwIkJjf.mp3",
-     *       "bitrate": "192k",
+     *       "url": "https://v3b.fal.media/files/b/0a8a4024/-2cD9CyGEjYsyVQ5lEERh_9qwIkJjf.mp3",
      *       "sample_rate": 48000,
      *       "content_type": "audio/mpeg",
-     *       "duration": 6.9544375,
-     *       "url": "https://v3b.fal.media/files/b/0a8a4024/-2cD9CyGEjYsyVQ5lEERh_9qwIkJjf.mp3",
-     *       "channels": 1
+     *       "channels": 1,
+     *       "bitrate": "192k",
+     *       "file_name": "-2cD9CyGEjYsyVQ5lEERh_9qwIkJjf.mp3",
+     *       "duration": 6.9544375
      *     }
      */
     audio_file: Components.AudioFile;
@@ -87484,11 +88075,11 @@ export interface DdcolorOutput {
     /**
      * @description The generated image file info.
      * @example {
-     *       "height": 512,
-     *       "content_type": "image/png",
-     *       "url": "https://storage.googleapis.com/falserverless/gallery/5fcaaac6d1344d998ebb9703102c6c63.png",
      *       "file_name": "36d3ca4791a647678b2ff01a35c87f5a.png",
      *       "file_size": 423052,
+     *       "content_type": "image/png",
+     *       "url": "https://storage.googleapis.com/falserverless/gallery/5fcaaac6d1344d998ebb9703102c6c63.png",
+     *       "height": 512,
      *       "width": 512
      *     }
      */
@@ -87734,12 +88325,12 @@ export interface CodeformerOutput {
     /**
      * @description The generated image file info.
      * @example {
-     *       "url": "https://storage.googleapis.com/falserverless/model_tests/codeformer/codeformer_restored_1.jpeg",
      *       "file_size": 423052,
-     *       "content_type": "image/png",
+     *       "url": "https://storage.googleapis.com/falserverless/model_tests/codeformer/codeformer_restored_1.jpeg",
      *       "file_name": "36d3ca4791a647678b2ff01a35c87f5a.png",
-     *       "height": 512,
-     *       "width": 512
+     *       "content_type": "image/png",
+     *       "width": 512,
+     *       "height": 512
      *     }
      */
     image: Components.Image;
@@ -88745,7 +89336,7 @@ export interface BytedanceUpscalerUpscaleVideoOutput {
 
 export interface BriaTextToImageHdInput extends SharedType_ece {}
 
-export interface BriaTextToImageHdOutput extends SharedType_da0 {}
+export interface BriaTextToImageHdOutput extends SharedType_a1f1 {}
 
 export interface BriaTextToImageFastInput {
     /**
@@ -88817,11 +89408,11 @@ export interface BriaTextToImageFastInput {
     sync_mode?: boolean;
 }
 
-export interface BriaTextToImageFastOutput extends SharedType_da0 {}
+export interface BriaTextToImageFastOutput extends SharedType_a1f1 {}
 
 export interface BriaTextToImageBaseInput extends SharedType_ece {}
 
-export interface BriaTextToImageBaseOutput extends SharedType_da0 {}
+export interface BriaTextToImageBaseOutput extends SharedType_a1f1 {}
 
 export interface BriaReimagineInput {
     /**
@@ -89050,12 +89641,12 @@ export interface BriaGenfillOutput {
      * @description Generated Images
      * @example [
      *       {
+     *         "url": "https://storage.googleapis.com/falserverless/bria/bria_genfill_res.png",
+     *         "file_size": 1064550,
+     *         "file_name": "a0d138e6820c4ad58f1fd3c758f16047.png",
      *         "height": 768,
      *         "width": 1024,
-     *         "url": "https://storage.googleapis.com/falserverless/bria/bria_genfill_res.png",
-     *         "content_type": "image/png",
-     *         "file_size": 1064550,
-     *         "file_name": "a0d138e6820c4ad58f1fd3c758f16047.png"
+     *         "content_type": "image/png"
      *       }
      *     ]
      */
@@ -89135,12 +89726,12 @@ export interface BriaExpandOutput {
     /**
      * @description The generated image
      * @example {
+     *       "url": "https://v3.fal.media/files/koala/8np-spgxxG-I1r3cjthRV_afa402a35ea742cdb5c3e219b2b19bfb.png",
+     *       "file_size": 1471342,
+     *       "file_name": "afa402a35ea742cdb5c3e219b2b19bfb.png",
      *       "height": 674,
      *       "width": 1200,
-     *       "url": "https://v3.fal.media/files/koala/8np-spgxxG-I1r3cjthRV_afa402a35ea742cdb5c3e219b2b19bfb.png",
-     *       "content_type": "image/png",
-     *       "file_size": 1471342,
-     *       "file_name": "afa402a35ea742cdb5c3e219b2b19bfb.png"
+     *       "content_type": "image/png"
      *     }
      */
     image: Components.Image;
@@ -89298,12 +89889,12 @@ export interface BriaBackgroundRemoveOutput {
     /**
      * @description The generated image
      * @example {
+     *       "url": "https://v3.fal.media/files/tiger/GQEMNjRyxSoza7N8LPPqb_070c731993e949d993c10ef6283d335d.png",
+     *       "file_size": 1076276,
+     *       "file_name": "070c731993e949d993c10ef6283d335d.png",
      *       "height": 1024,
      *       "width": 1024,
-     *       "url": "https://v3.fal.media/files/tiger/GQEMNjRyxSoza7N8LPPqb_070c731993e949d993c10ef6283d335d.png",
-     *       "content_type": "image/png",
-     *       "file_size": 1076276,
-     *       "file_name": "070c731993e949d993c10ef6283d335d.png"
+     *       "content_type": "image/png"
      *     }
      */
     image: Components.Image;
@@ -89405,7 +89996,7 @@ export interface BooguImageEditInput {
     sync_mode?: boolean;
 }
 
-export interface BooguImageEditOutput extends SharedType_da6 {}
+export interface BooguImageEditOutput extends SharedType_63a {}
 
 export interface BooguImageInput {
     /**
@@ -89492,7 +90083,7 @@ export interface BooguImageInput {
     sync_mode?: boolean;
 }
 
-export interface BooguImageOutput extends SharedType_da6 {}
+export interface BooguImageOutput extends SharedType_63a {}
 
 export interface BirefnetV2VideoInput {
     /**
@@ -89582,14 +90173,14 @@ export interface BirefnetV2VideoOutput {
     /**
      * @description Video with background removed
      * @example {
-     *       "duration": 8,
-     *       "height": 1080,
-     *       "content_type": "video/webm",
+     *       "fps": 24,
      *       "url": "https://storage.googleapis.com/falserverless/example_outputs/birefnet-video-output.webm",
      *       "num_frames": 192,
+     *       "height": 1080,
      *       "file_name": "birefnet-video-output.webm",
-     *       "fps": 24,
-     *       "width": 1920
+     *       "content_type": "video/webm",
+     *       "width": 1920,
+     *       "duration": 8
      *     }
      */
     video: Components.VideoFile;
@@ -89674,10 +90265,10 @@ export interface BirefnetV2Output {
     /**
      * @description Image with background removed. When `mask_only` is `True`, this contains the segmentation mask instead.
      * @example {
-     *       "file_name": "birefnet-output.png",
-     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/birefnet-output.png",
-     *       "content_type": "image/png",
      *       "height": 1024,
+     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/birefnet-output.png",
+     *       "file_name": "birefnet-output.png",
+     *       "content_type": "image/png",
      *       "width": 1024
      *     }
      */
@@ -89746,10 +90337,10 @@ export interface BirefnetOutput {
     /**
      * @description Image with background removed
      * @example {
-     *       "file_name": "birefnet-output.png",
-     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/birefnet-output.png",
-     *       "content_type": "image/png",
      *       "height": 1024,
+     *       "url": "https://storage.googleapis.com/falserverless/example_outputs/birefnet-output.png",
+     *       "file_name": "birefnet-output.png",
+     *       "content_type": "image/png",
      *       "width": 1024
      *     }
      */
@@ -89820,10 +90411,10 @@ export interface BenV2ImageOutput {
      * @example {
      *       "url": "https://storage.googleapis.com/falserverless/gallery/Ben2/zrZNETpI_ul2jonraqpxN_a57c3f3825d9418f8b3d39cde87c3310.png",
      *       "content_type": "image/png",
-     *       "height": 512,
-     *       "file_name": "zrZNETpI_ul2jonraqpxN_a57c3f3825d9418f8b3d39cde87c3310.png",
      *       "file_size": 423052,
-     *       "width": 512
+     *       "width": 512,
+     *       "file_name": "zrZNETpI_ul2jonraqpxN_a57c3f3825d9418f8b3d39cde87c3310.png",
+     *       "height": 512
      *     }
      */
     image: Components.Image;
@@ -90636,11 +91227,11 @@ export interface ElevenlabsSoundEffectsV3Output extends SharedType_a3f {}
 
 export interface ElevenlabsMusicV25Input extends SharedType_175 {}
 
-export interface ElevenlabsMusicV25Output extends SharedType_324 {}
+export interface ElevenlabsMusicV25Output extends SharedType_718 {}
 
 export interface ElevenlabsMusicV2Input extends SharedType_175 {}
 
-export interface ElevenlabsMusicV2Output extends SharedType_324 {}
+export interface ElevenlabsMusicV2Output extends SharedType_718 {}
 
 export interface DescriptLipsyncV25Input {
     /**
@@ -90676,8 +91267,8 @@ export interface DescriptLipsyncV25Output {
      * @description The lip-synced video: MP4 (H.264, AAC audio) at 24 fps, at the source frame size (an odd side comes back 1 px larger), with the source's color tags.
      * @example {
      *       "url": "https://v3.fal.media/files/<sample>/out.mp4",
-     *       "content_type": "video/mp4",
      *       "file_name": "out.mp4",
+     *       "content_type": "video/mp4",
      *       "file_size": 9876543
      *     }
      */
@@ -90709,9 +91300,9 @@ export interface ClarityaiCrystalVideoUpscalerOutput {
     /**
      * @description URL to the upscaled video
      * @example {
-     *       "content_type": "video/mp4",
-     *       "height": 2160,
      *       "duration": 13.056527,
+     *       "height": 2160,
+     *       "content_type": "video/mp4",
      *       "url": "https://storage.googleapis.com/falserverless/example_outputs/crystal_upscaler/video_upscaling/video_out.mp4",
      *       "num_frames": 302,
      *       "file_name": "w0VQQvPdwvV2GSCtRTMzh_hDH8SPrB.mp4",
@@ -94148,7 +94739,7 @@ export interface BriaUpscaleImageExactInput {
     image_url: string;
     /**
      * Input Sharpness
-     * @description How sharp the image really is, as its real resolution relative to its size: 1 for a sharp image, 0.5 for one enlarged 2x before it got here. Lower values make the model draw more of the detail itself, and limit the result's size: the model draws 4x the real resolution, or about 4K if that is larger, and the result is never bigger. So 2000 x 2000 at upscale_factor 4 and input_sharpness 0.5 comes back at 4000 x 4000, not 8000 x 8000. From 0.95 up, sizes are the same as at 1. With upscale_factor empty, the default size counts from the real resolution too.
+     * @description How sharp the image really is, as its real resolution relative to its size: 1 for a sharp image, 0.5 for one enlarged 2x before it got here. Lower values make the model draw more of the detail itself, and limit the result's size: the model draws 4x the real resolution, or about 4K if that is larger, and the result is at most twice that. So 3000 x 2000 at upscale_factor 3.4 and input_sharpness 0.4 comes back at 9600 x 6400, not 10200 x 6800. From 0.95 up, sizes are the same as at 1. With upscale_factor empty, the default size counts from the real resolution too.
      * @default 1
      */
     input_sharpness?: number;
@@ -94157,6 +94748,16 @@ export interface BriaUpscaleImageExactInput {
      * @description png or jpeg. Leave it empty to keep the image's format: a JPEG comes back as a JPEG, anything else as a PNG. A JPEG has no transparency, so jpeg returns the image as preserve_alpha false does.
      */
     output_format?: 'png' | 'jpeg';
+    /**
+     * Output Height
+     * @description The result's exact height in px, set with output_width (see output_width).
+     */
+    output_height?: number;
+    /**
+     * Output Width
+     * @description The result's exact width in px, set with output_height instead of upscale_factor. The size must be at least the image's own, at most 8x it (about 4K for images under 1 megapixel when that is larger, twice the size the model draws for a soft image) and 70 megapixels, and its width:height within 2% of the image's. Leave both empty to use upscale_factor.
+     */
+    output_width?: number;
     /**
      * Preserve Alpha
      * @description Re-attach the image's transparency, resized to the result.
@@ -94177,7 +94778,7 @@ export interface BriaUpscaleImageExactInput {
     sync_mode?: boolean;
     /**
      * Upscale Factor
-     * @description How many times larger each side gets, from 1 to 4: 2 doubles the width and height. Leave it empty for about 4K: about 16.8 megapixels from images up to 3.8 megapixels, 2x from larger ones. Empty is not 2x: a 512 x 512 image comes back at 4096 x 4096, 8x larger; set 2 to double it. A result past 70 megapixels is lowered to fit. With input_sharpness below 1, a factor above about 4 x input_sharpness can come back smaller (see input_sharpness).
+     * @description How many times larger each side gets, from 1 to 8: 2 doubles the width and height. Past 4x, a second round of the model redraws the result. Leave it empty for about 4K: about 16.8 megapixels from images up to 3.8 megapixels, 2x from larger ones. Empty is not 2x: a 512 x 512 image comes back at 4096 x 4096, 8x larger; set 2 to double it. A result past 70 megapixels is lowered to fit. With input_sharpness below 1, a factor above about 8 x input_sharpness can come back smaller (see input_sharpness). For an exact size, leave it empty and set output_width and output_height.
      */
     upscale_factor?: number;
 }
@@ -96684,12 +97285,12 @@ export interface BlackforestlabsFlux3KeyframesToVideoDraftInput {
      * @description Keyframe images pinned to frame positions in the generated draft. Up to 10 keyframes with unique `frame_index` values.
      * @example [
      *       {
-     *         "image_url": "https://storage.googleapis.com/falserverless/example_inputs/veo31-flf2v-input-1.jpeg",
-     *         "frame_index": 0
+     *         "frame_index": 0,
+     *         "image_url": "https://storage.googleapis.com/falserverless/example_inputs/veo31-flf2v-input-1.jpeg"
      *       },
      *       {
-     *         "image_url": "https://storage.googleapis.com/falserverless/example_inputs/veo31-flf2v-input-2.jpeg",
-     *         "frame_index": 120
+     *         "frame_index": 120,
+     *         "image_url": "https://storage.googleapis.com/falserverless/example_inputs/veo31-flf2v-input-2.jpeg"
      *       }
      *     ]
      */
@@ -96736,12 +97337,12 @@ export interface BlackforestlabsFlux3KeyframesToVideoInput {
      * @description Keyframe images pinned to frame positions in the generated video. Up to 10 keyframes with unique `frame_index` values.
      * @example [
      *       {
-     *         "image_url": "https://storage.googleapis.com/falserverless/example_inputs/veo31-flf2v-input-1.jpeg",
-     *         "frame_index": 0
+     *         "frame_index": 0,
+     *         "image_url": "https://storage.googleapis.com/falserverless/example_inputs/veo31-flf2v-input-1.jpeg"
      *       },
      *       {
-     *         "image_url": "https://storage.googleapis.com/falserverless/example_inputs/veo31-flf2v-input-2.jpeg",
-     *         "frame_index": 120
+     *         "frame_index": 120,
+     *         "image_url": "https://storage.googleapis.com/falserverless/example_inputs/veo31-flf2v-input-2.jpeg"
      *       }
      *     ]
      */
@@ -97288,13 +97889,13 @@ export interface BlackforestlabsFlux3MaxTextToVideoOutput {
     /**
      * @description The generated video.
      * @example {
-     *       "height": 704,
-     *       "content_type": "video/mp4",
-     *       "url": "https://v3b.fal.media/files/b/0aad95e5/Yk8T8_MXiLBhuphmPfeqR_alligator.mp4",
-     *       "fps": 24,
-     *       "duration": 5.041666666666667,
      *       "num_frames": 121,
-     *       "width": 1280
+     *       "height": 704,
+     *       "width": 1280,
+     *       "url": "https://v3b.fal.media/files/b/0aad95e5/Yk8T8_MXiLBhuphmPfeqR_alligator.mp4",
+     *       "content_type": "video/mp4",
+     *       "duration": 5.041666666666667,
+     *       "fps": 24
      *     }
      */
     video: Components.VideoFile;
@@ -97379,13 +97980,13 @@ export interface BlackforestlabsFlux3MaxKeyframesToVideoOutput {
     /**
      * @description The generated video.
      * @example {
-     *       "height": 1088,
-     *       "content_type": "video/mp4",
-     *       "url": "https://v3b.fal.media/files/b/0aad95e6/8CP6rEBGhIRsmaiPP1Y9Q_alligator.mp4",
-     *       "fps": 24,
-     *       "duration": 5.041666666666667,
      *       "num_frames": 121,
-     *       "width": 800
+     *       "height": 1088,
+     *       "width": 800,
+     *       "url": "https://v3b.fal.media/files/b/0aad95e6/8CP6rEBGhIRsmaiPP1Y9Q_alligator.mp4",
+     *       "content_type": "video/mp4",
+     *       "duration": 5.041666666666667,
+     *       "fps": 24
      *     }
      */
     video: Components.VideoFile;
@@ -97466,13 +98067,13 @@ export interface BlackforestlabsFlux3MaxImageToVideoOutput {
     /**
      * @description The generated video.
      * @example {
-     *       "height": 704,
-     *       "content_type": "video/mp4",
-     *       "url": "https://v3b.fal.media/files/b/0aad95e6/ESYZjWfb88A3PeyaAqCbD_alligator.mp4",
-     *       "fps": 24,
-     *       "duration": 5.041666666666667,
      *       "num_frames": 121,
-     *       "width": 1280
+     *       "height": 704,
+     *       "width": 1280,
+     *       "url": "https://v3b.fal.media/files/b/0aad95e6/ESYZjWfb88A3PeyaAqCbD_alligator.mp4",
+     *       "content_type": "video/mp4",
+     *       "duration": 5.041666666666667,
+     *       "fps": 24
      *     }
      */
     video: Components.VideoFile;
@@ -97836,7 +98437,7 @@ export interface AlibabaQwenAudio31TtsPlusInput {
     voice?: 'longanhuan_v3.1' | 'longanlingxin_v3.1' | 'longanfengyue_v3.1' | 'xunanchuan_v3.1';
 }
 
-export interface AlibabaQwenAudio31TtsPlusOutput extends SharedType_4ed {}
+export interface AlibabaQwenAudio31TtsPlusOutput extends SharedType_683 {}
 
 export interface AlibabaQwenAudio31TtsFlashInput {
     /**
@@ -97997,7 +98598,7 @@ export interface AlibabaQwenAudio31TtsFlashInput {
         | 'qwen-audio-3.1-tts-flash-hiraya_tl';
 }
 
-export interface AlibabaQwenAudio31TtsFlashOutput extends SharedType_4ed {}
+export interface AlibabaQwenAudio31TtsFlashOutput extends SharedType_683 {}
 
 export interface AlibabaQwenAudio3TtsInput {
     /**
@@ -98091,11 +98692,11 @@ export interface AlibabaQwenAudio3TtsOutput {
      * @description The generated speech audio file.
      * @example {
      *       "url": "https://v3b.fal.media/files/b/0aa31e93/W1mDF9_5NWnOPVZzccqP2_njpi6QRK.wav",
-     *       "duration": 3.44,
      *       "sample_rate": 24000,
-     *       "content_type": "audio/wav",
      *       "file_name": "W1mDF9_5NWnOPVZzccqP2_njpi6QRK.wav",
-     *       "channels": 1
+     *       "channels": 1,
+     *       "content_type": "audio/wav",
+     *       "duration": 3.44
      *     }
      */
     audio: Components.AudioFile;
@@ -98125,23 +98726,284 @@ export interface AlibabaHappyWanReferenceToVideoInput extends SharedType_35e {}
 
 export interface AlibabaHappyWanReferenceToVideoOutput extends SharedType_564 {}
 
-export interface AlibabaHappyWanPrimeTextToVideoInput extends SharedType_803 {}
+export interface AlibabaHappyWanPrimeTextToVideoInput {
+    /**
+     * Aspect Ratio
+     * @description Output aspect ratio. Adaptive follows the input media when there is any.
+     * @default adaptive
+     * @enum {string}
+     */
+    aspect_ratio?: 'adaptive' | '21:9' | '16:9' | '4:3' | '1:1' | '3:4' | '9:16';
+    /**
+     * Audio
+     * @description Include an audio track on the output video.
+     * @default true
+     */
+    audio?: boolean;
+    /**
+     * Duration
+     * @description Output duration in seconds. Null lets the model choose a length from the prompt and any reference media.
+     * @default 5
+     */
+    duration?: number;
+    /**
+     * Enable Safety Checker
+     * @description Enable fal content moderation for input and output. Disabling it requires account authorization; unauthorized requests are always checked. The upstream safety check cannot be disabled.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * HDR
+     * @description Output HDR video. Requires 4k resolution.
+     * @default false
+     */
+    hdr?: boolean;
+    /**
+     * Prompt
+     * @description Text prompt for the generated video.
+     * @example A small kitten runs across a rooftop under the moonlight, neon lights of the city flickering in the distance.
+     */
+    prompt: string;
+    /**
+     * Resolution
+     * @description Output video resolution tier. HDR requires 4k.
+     * @default 1080p
+     * @enum {string}
+     */
+    resolution?: '480p' | '720p' | '1080p' | '4k';
+}
 
 export interface AlibabaHappyWanPrimeTextToVideoOutput extends SharedType_564 {}
 
-export interface AlibabaHappyWanPrimeReferenceToVideoInput extends SharedType_35e {}
+export interface AlibabaHappyWanPrimeReferenceToVideoInput {
+    /**
+     * Aspect Ratio
+     * @description Output aspect ratio. Adaptive follows the input media when there is any.
+     * @default adaptive
+     * @enum {string}
+     */
+    aspect_ratio?: 'adaptive' | '21:9' | '16:9' | '4:3' | '1:1' | '3:4' | '9:16';
+    /**
+     * Audio
+     * @description Include an audio track on the output video.
+     * @default true
+     */
+    audio?: boolean;
+    /**
+     * Duration
+     * @description Output duration in seconds. Null lets the model choose a length from the prompt and any reference media.
+     * @default 5
+     */
+    duration?: number;
+    /**
+     * Enable Safety Checker
+     * @description Enable fal content moderation for input and output. Disabling it requires account authorization; unauthorized requests are always checked. The upstream safety check cannot be disabled.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * HDR
+     * @description Output HDR video. Requires 4k resolution.
+     * @default false
+     */
+    hdr?: boolean;
+    /**
+     * Prompt
+     * @description How to use the reference media. Address items in list order, for example 'the subject in Image 1 walks past Video 1'.
+     * @example Image 1 walks through the scene in Video 1 and waves at the camera.
+     */
+    prompt: string;
+    /**
+     * Reference Audio URLs
+     * @description Up to 10 reference audio URLs (wav or mp3), each 2-45 seconds and at most 15 MB, totaling at most 45 seconds. Audio 1 is the first URL.
+     */
+    reference_audio_urls?: string[];
+    /**
+     * Reference Image URLs
+     * @description Up to 50 reference image URLs. Image 1 is the first URL.
+     */
+    reference_image_urls?: string[];
+    /**
+     * Reference Video URLs
+     * @description Up to 10 reference video URLs totaling at most 45 seconds. Each clip must be 2-45 seconds, 24-60 fps, and at most 100 MB. Input video duration is billed in addition to the output.
+     */
+    reference_video_urls?: string[];
+    /**
+     * Resolution
+     * @description Output video resolution tier. HDR requires 4k.
+     * @default 1080p
+     * @enum {string}
+     */
+    resolution?: '480p' | '720p' | '1080p' | '4k';
+}
 
 export interface AlibabaHappyWanPrimeReferenceToVideoOutput extends SharedType_564 {}
 
-export interface AlibabaHappyWanPrimeImageToVideoInput extends SharedType_c85 {}
+export interface AlibabaHappyWanPrimeImageToVideoInput {
+    /**
+     * Aspect Ratio
+     * @description Output aspect ratio. Adaptive follows the input media when there is any.
+     * @default adaptive
+     * @enum {string}
+     */
+    aspect_ratio?: 'adaptive' | '21:9' | '16:9' | '4:3' | '1:1' | '3:4' | '9:16';
+    /**
+     * Audio
+     * @description Include an audio track on the output video.
+     * @default true
+     */
+    audio?: boolean;
+    /**
+     * Duration
+     * @description Output duration in seconds. Null lets the model choose a length from the prompt and any reference media.
+     * @default 5
+     */
+    duration?: number;
+    /**
+     * Enable Safety Checker
+     * @description Enable fal content moderation for input and output. Disabling it requires account authorization; unauthorized requests are always checked. The upstream safety check cannot be disabled.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * End Image URL
+     * @description Last frame of the generated video.
+     */
+    end_image_url?: string;
+    /**
+     * HDR
+     * @description Output HDR video. Requires 4k resolution.
+     * @default false
+     */
+    hdr?: boolean;
+    /**
+     * Prompt
+     * @description Text prompt describing the motion to generate.
+     * @example The warrior raises their sword as embers drift past
+     */
+    prompt: string;
+    /**
+     * Resolution
+     * @description Output video resolution tier. HDR requires 4k.
+     * @default 1080p
+     * @enum {string}
+     */
+    resolution?: '480p' | '720p' | '1080p' | '4k';
+    /**
+     * Start Image URL
+     * @description First frame of the generated video.
+     * @example https://storage.googleapis.com/falserverless/model_tests/wan/dragon-warrior.jpg
+     */
+    start_image_url?: string;
+}
 
 export interface AlibabaHappyWanPrimeImageToVideoOutput extends SharedType_564 {}
 
-export interface AlibabaHappyWanPrimeExtendVideoInput extends SharedType_55b {}
+export interface AlibabaHappyWanPrimeExtendVideoInput {
+    /**
+     * Audio
+     * @description Include an audio track on the output video.
+     * @default true
+     */
+    audio?: boolean;
+    /**
+     * Duration
+     * @description Length of the new segment in seconds. Null lets the model choose. The original clip is not included in the output, but its duration is still billed.
+     * @default 5
+     */
+    duration?: number;
+    /**
+     * Enable Safety Checker
+     * @description Enable fal content moderation for input and output. Disabling it requires account authorization; unauthorized requests are always checked. The upstream safety check cannot be disabled.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * HDR
+     * @description Output HDR video. Requires 4k resolution.
+     * @default false
+     */
+    hdr?: boolean;
+    /**
+     * Prompt
+     * @description How to continue the video. The result is only the new segment, not the original clip.
+     * @example Extend Video 1: the camera follows the subject indoors.
+     */
+    prompt: string;
+    /**
+     * Reference Video URLs
+     * @description Extra reference videos. Video 1 is video_url; these continue from Video 2. All clips together must total at most 45 seconds.
+     */
+    reference_video_urls?: string[];
+    /**
+     * Resolution
+     * @description Output video resolution tier. HDR requires 4k.
+     * @default 1080p
+     * @enum {string}
+     */
+    resolution?: '480p' | '720p' | '1080p' | '4k';
+    /**
+     * Video URL
+     * @description Video to extend. This is Video 1. The original clip is billed, and the output is only the newly generated segment.
+     */
+    video_url: string;
+}
 
 export interface AlibabaHappyWanPrimeExtendVideoOutput extends SharedType_564 {}
 
-export interface AlibabaHappyWanPrimeEditVideoInput extends SharedType_931 {}
+export interface AlibabaHappyWanPrimeEditVideoInput {
+    /**
+     * Audio
+     * @description Include an audio track on the output video.
+     * @default true
+     */
+    audio?: boolean;
+    /**
+     * Enable Safety Checker
+     * @description Enable fal content moderation for input and output. Disabling it requires account authorization; unauthorized requests are always checked. The upstream safety check cannot be disabled.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * HDR
+     * @description Output HDR video. Requires 4k resolution.
+     * @default false
+     */
+    hdr?: boolean;
+    /**
+     * Prompt
+     * @description What to change. For example, 'convert the scene to claymation'.
+     * @example Convert the entire scene to a clay style
+     */
+    prompt: string;
+    /**
+     * Reference Audio URLs
+     * @description Up to 10 reference audio URLs (wav or mp3), each 2-45 seconds and at most 15 MB, totaling at most 45 seconds. Audio 1 is the first URL.
+     */
+    reference_audio_urls?: string[];
+    /**
+     * Reference Image URLs
+     * @description Up to 50 reference image URLs. Image 1 is the first URL.
+     */
+    reference_image_urls?: string[];
+    /**
+     * Reference Video URLs
+     * @description Extra reference videos. Video 1 is video_url; these continue from Video 2. All clips together must total at most 45 seconds.
+     */
+    reference_video_urls?: string[];
+    /**
+     * Resolution
+     * @description Output video resolution tier. HDR requires 4k.
+     * @default 1080p
+     * @enum {string}
+     */
+    resolution?: '480p' | '720p' | '1080p' | '4k';
+    /**
+     * Video URL
+     * @description Video to edit. This is Video 1 in the prompt. Its duration is billed in addition to the output, which follows the source length.
+     */
+    video_url: string;
+}
 
 export interface AlibabaHappyWanPrimeEditVideoOutput extends SharedType_564 {}
 
@@ -98153,7 +99015,53 @@ export interface AlibabaHappyWanExtendVideoInput extends SharedType_55b {}
 
 export interface AlibabaHappyWanExtendVideoOutput extends SharedType_564 {}
 
-export interface AlibabaHappyWanEditVideoInput extends SharedType_931 {}
+export interface AlibabaHappyWanEditVideoInput {
+    /**
+     * Audio
+     * @description Include an audio track on the output video.
+     * @default true
+     */
+    audio?: boolean;
+    /**
+     * Enable Safety Checker
+     * @description Enable fal content moderation for input and output. Disabling it requires account authorization; unauthorized requests are always checked. The upstream safety check cannot be disabled.
+     * @default true
+     */
+    enable_safety_checker?: boolean;
+    /**
+     * Prompt
+     * @description What to change. For example, 'convert the scene to claymation'.
+     * @example Convert the entire scene to a clay style
+     */
+    prompt: string;
+    /**
+     * Reference Audio URLs
+     * @description Up to 10 reference audio URLs (wav or mp3), each 2-45 seconds and at most 15 MB, totaling at most 45 seconds. Audio 1 is the first URL.
+     */
+    reference_audio_urls?: string[];
+    /**
+     * Reference Image URLs
+     * @description Up to 50 reference image URLs. Image 1 is the first URL.
+     */
+    reference_image_urls?: string[];
+    /**
+     * Reference Video URLs
+     * @description Extra reference videos. Video 1 is video_url; these continue from Video 2. All clips together must total at most 45 seconds.
+     */
+    reference_video_urls?: string[];
+    /**
+     * Resolution
+     * @description Output video resolution tier.
+     * @default 1080p
+     * @enum {string}
+     */
+    resolution?: '480p' | '720p' | '1080p';
+    /**
+     * Video URL
+     * @description Video to edit. This is Video 1 in the prompt. Its duration is billed in addition to the output, which follows the source length.
+     */
+    video_url: string;
+}
 
 export interface AlibabaHappyWanEditVideoOutput extends SharedType_564 {}
 
